@@ -182,6 +182,8 @@ Las excepciones especialmente significativas entre dos cartas concretas se defin
 
 La imagen no es obligatoria mientras se define el contenido interpretativo.
 
+La baraja actual asocia las 78 cartas con escaneos Rider–Waite–Smith de Pamela Colman Smith alojados en Wikimedia Commons. El campo `artwork` conserva la URL, el texto alternativo, el crédito y la marca de dominio público; la interfaz carga únicamente las cinco imágenes seleccionadas.
+
 ### Fuentes
 
 `sourceRefs` contiene identificadores hacia un futuro registro común de fuentes. Así evitamos repetir en cada carta los mismos datos bibliográficos.

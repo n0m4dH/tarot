@@ -206,6 +206,12 @@
       "ace-swords-stagnation"
     ]
   },
+  "artwork": {
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Swords01.jpg?width=330",
+    "alt": "As de Espadas, baraja Rider–Waite–Smith",
+    "credit": "Pamela Colman Smith · Rider–Waite–Smith (1910) · Wikimedia Commons",
+    "license": "Public Domain Mark 1.0"
+  },
   "sourceRefs": [
     "waite-pictorial-key-1910"
   ],

@@ -1,4 +1,4 @@
-# Tarot
+# NHT — Tarot
 
 Webapp experimental para explorar la lectura de una combinación de cartas mediante dos lenguajes interpretativos complementarios: **canónico** y **energético**.
 
@@ -121,6 +121,8 @@ La primera interfaz permite trasladar a la webapp una tirada realizada con una b
 4. obtener una lectura canónica y otra energética.
 
 La aplicación no extrae cartas automáticamente, no necesita cuenta y no envía la consulta ni la tirada a servicios externos.
+
+Al seleccionar una carta, la cruz muestra su imagen Rider–Waite–Smith y respeta visualmente la orientación derecha o invertida. Las 78 ilustraciones de Pamela Colman Smith proceden de Wikimedia Commons y están identificadas como dominio público.
 
 ### Ejecución local
 

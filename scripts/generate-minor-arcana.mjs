@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from "node:fs/promises";
+import { artworkForCard } from "./artwork-map.mjs";
 
 const OUTPUT = new URL("../data/cards/", import.meta.url);
 
@@ -617,7 +618,7 @@ function makeCard(suitKey, definition, order) {
   const shadowTag = `${definition.rank}-${suitKey}-shadow`;
   const reversalModes = ["blockage", "excess", "internalization", "distortion"];
 
-  return {
+  const card = {
     schemaVersion: "1.2.0",
     id: `minor-${suitKey}-${definition.rank}`,
     order,
@@ -699,6 +700,7 @@ function makeCard(suitKey, definition, order) {
       challenges: unique([...suit.challenges, shadowTag]),
       resolves: unique([...suit.resolves, `${definition.rank}-${suitKey}-stagnation`])
     },
+    artwork: null,
     sourceRefs: ["waite-pictorial-key-1910"],
     review: {
       status: "draft",
@@ -706,6 +708,8 @@ function makeCard(suitKey, definition, order) {
       notes: "Borrador de arcano menor pendiente de revisión y validación por Arya."
     }
   };
+  card.artwork = artworkForCard(card);
+  return card;
 }
 
 await mkdir(OUTPUT, { recursive: true });

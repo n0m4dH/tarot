@@ -10,6 +10,7 @@ const resultsSection = document.querySelector("#results");
 const submitButton = form.querySelector("button[type='submit']");
 
 let cards = [];
+let cardById = new Map();
 let spread = null;
 
 const roman = ["0", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"];
@@ -44,6 +45,7 @@ async function loadData() {
   ]);
   cards = await Promise.all(manifest.cards.map((filename) => loadJson(`data/cards/${filename}`)));
   cards.sort((left, right) => left.order - right.order);
+  cardById = new Map(cards.map((card) => [card.id, card]));
   spread = spreadData;
   renderSpreadInputs();
   submitButton.disabled = false;
@@ -61,6 +63,9 @@ function renderSpreadInputs() {
     const description = fragment.querySelector(".position-description");
     const cardSelect = fragment.querySelector(".card-select");
     const orientationSelect = fragment.querySelector(".orientation-select");
+    const preview = fragment.querySelector(".card-preview");
+    const previewImage = fragment.querySelector(".card-preview__image");
+    const previewPlaceholder = fragment.querySelector(".card-preview__placeholder");
 
     fieldset.dataset.position = position.id;
     legend.textContent = `Carta ${position.number}: ${position.label}`;
@@ -88,14 +93,59 @@ function renderSpreadInputs() {
       cardSelect.append(optgroup);
     }
 
+    previewImage.addEventListener("load", () => {
+      preview.dataset.state = "ready";
+      previewImage.hidden = false;
+      previewPlaceholder.hidden = true;
+    });
+    previewImage.addEventListener("error", () => {
+      preview.dataset.state = "error";
+      previewImage.hidden = true;
+      previewPlaceholder.hidden = false;
+      previewPlaceholder.querySelector("small").textContent = "Imagen no disponible";
+    });
+
     cardSelect.addEventListener("change", () => {
       fieldset.dataset.filled = cardSelect.value ? "true" : "false";
+      updateCardPreview(fieldset, cardSelect.value, orientationSelect.value);
       syncDuplicateOptions();
       clearMessage();
     });
-    orientationSelect.addEventListener("change", clearMessage);
+    orientationSelect.addEventListener("change", () => {
+      updateCardPreview(fieldset, cardSelect.value, orientationSelect.value);
+      clearMessage();
+    });
     spreadGrid.append(fragment);
   }
+}
+
+function updateCardPreview(fieldset, cardId, orientation) {
+  const preview = fieldset.querySelector(".card-preview");
+  const image = fieldset.querySelector(".card-preview__image");
+  const placeholder = fieldset.querySelector(".card-preview__placeholder");
+  const placeholderText = placeholder.querySelector("small");
+  const caption = fieldset.querySelector(".card-preview__caption");
+  const card = cardById.get(cardId);
+
+  image.classList.toggle("is-reversed", orientation === "reversed");
+  if (!card) {
+    preview.dataset.state = "empty";
+    image.hidden = true;
+    image.removeAttribute("src");
+    image.alt = "";
+    placeholder.hidden = false;
+    placeholderText.textContent = "Selecciona una carta";
+    caption.textContent = "Sin carta seleccionada";
+    return;
+  }
+
+  preview.dataset.state = "loading";
+  placeholder.hidden = false;
+  placeholderText.textContent = "Cargando imagen…";
+  image.hidden = false;
+  image.alt = card.artwork.alt;
+  image.src = card.artwork.src;
+  caption.textContent = `${card.names.es} · ${orientation === "reversed" ? "invertida" : "derecha"}`;
 }
 
 function syncDuplicateOptions() {
@@ -240,6 +290,10 @@ resetButton.addEventListener("click", () => {
   questionInput.value = "";
   resultsSection.hidden = true;
   clearMessage();
+  for (const fieldset of spreadGrid.querySelectorAll(".card-input")) {
+    fieldset.dataset.filled = "false";
+    updateCardPreview(fieldset, "", "upright");
+  }
   syncDuplicateOptions();
   spreadGrid.querySelector(".card-select")?.focus();
 });

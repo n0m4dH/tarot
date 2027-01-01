@@ -208,6 +208,12 @@
       "four-wands-stagnation"
     ]
   },
+  "artwork": {
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Wands04.jpg?width=330",
+    "alt": "Cuatro de Bastos, baraja Rider–Waite–Smith",
+    "credit": "Pamela Colman Smith · Rider–Waite–Smith (1910) · Wikimedia Commons",
+    "license": "Public Domain Mark 1.0"
+  },
   "sourceRefs": [
     "waite-pictorial-key-1910"
   ],

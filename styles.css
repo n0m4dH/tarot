@@ -386,6 +386,88 @@ select {
   line-height: 1.35;
 }
 
+.card-preview {
+  display: grid;
+  gap: 7px;
+  justify-items: center;
+  margin: 4px 0 16px;
+}
+
+.card-preview__stage {
+  position: relative;
+  width: min(72%, 158px);
+  aspect-ratio: 0.58;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background:
+    radial-gradient(circle at center, rgba(215, 181, 109, 0.13), transparent 40%),
+    linear-gradient(145deg, #1d1728, #0d0a14);
+  box-shadow: 0 13px 30px rgba(0, 0, 0, 0.28);
+}
+
+.card-preview__stage::after {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(215, 181, 109, 0.17);
+  border-radius: 5px;
+  content: "";
+  pointer-events: none;
+}
+
+.card-preview__placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  gap: 7px;
+  place-content: center;
+  padding: 10px;
+  color: var(--gold);
+  text-align: center;
+}
+
+.card-preview__placeholder[hidden],
+.card-preview__image[hidden] {
+  display: none;
+}
+
+.card-preview__placeholder strong {
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.card-preview__placeholder small {
+  color: var(--muted);
+  font-size: 0.62rem;
+  line-height: 1.25;
+}
+
+.card-preview__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 180ms ease, transform 260ms ease;
+}
+
+.card-preview[data-state="loading"] .card-preview__image {
+  opacity: 0.22;
+}
+
+.card-preview__image.is-reversed {
+  transform: rotate(180deg);
+}
+
+.card-preview__caption {
+  overflow: hidden;
+  width: 100%;
+  color: var(--muted);
+  font-size: 0.64rem;
+  line-height: 1.25;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .field-label {
   margin-top: 10px;
 }
@@ -793,6 +875,21 @@ footer {
 
   .field-label {
     margin-top: 6px;
+  }
+
+  .card-preview {
+    gap: 4px;
+    margin: 1px 0 8px;
+  }
+
+  .card-preview__stage {
+    width: min(100%, 92px);
+    border-radius: 5px;
+  }
+
+  .card-preview__placeholder small,
+  .card-preview__caption {
+    font-size: 0.5rem;
   }
 
   select {

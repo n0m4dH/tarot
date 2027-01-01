@@ -209,6 +209,12 @@
       "knight-pentacles-stagnation"
     ]
   },
+  "artwork": {
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pents12.jpg?width=330",
+    "alt": "Caballero de Oros, baraja Rider–Waite–Smith",
+    "credit": "Pamela Colman Smith · Rider–Waite–Smith (1910) · Wikimedia Commons",
+    "license": "Public Domain Mark 1.0"
+  },
   "sourceRefs": [
     "waite-pictorial-key-1910"
   ],

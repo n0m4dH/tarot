@@ -31,6 +31,24 @@ test("the manifest contains the complete and unique 78-card deck", () => {
   }
 });
 
+test("every card has unique public-domain Rider–Waite–Smith artwork", () => {
+  const artworkUrls = cards.map((card) => card.artwork?.src);
+  assert.equal(artworkUrls.filter(Boolean).length, 78);
+  assert.equal(new Set(artworkUrls).size, 78);
+  for (const card of cards) {
+    assert.match(card.artwork.src, /^https:\/\/commons\.wikimedia\.org\/wiki\/Special:Redirect\/file\//);
+    assert.ok(card.artwork.alt.includes(card.names.es));
+    assert.ok(card.artwork.credit.includes("Pamela Colman Smith"));
+    assert.equal(card.artwork.license, "Public Domain Mark 1.0");
+  }
+});
+
+test("the browser tab identifies the project as NHT Tarot", async () => {
+  const html = await readFile(new URL("index.html", root), "utf8");
+  assert.ok(html.includes("<title>NHT | Tarot</title>"));
+  assert.ok(html.includes('class="card-preview__image"'));
+});
+
 test("a complete physical spread produces both readings", () => {
   const reading = interpretSpread({
     cards,
