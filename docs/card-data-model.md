@@ -61,11 +61,11 @@ Los identificadores técnicos y las etiquetas usan minúsculas ASCII en formato 
 | `archetypes` | Figuras o funciones arquetípicas representadas |
 | `themes` | Temas principales de la carta |
 | `symbols` | Elementos visuales relevantes y su significado |
-| `correspondences.element` | Correspondencia elemental |
+| `correspondences.element` | Atribución elemental directa; queda en `null` cuando la atribución primaria es planetaria o zodiacal |
 | `correspondences.astrology` | Correspondencia planetaria, zodiacal o elemental |
 | `correspondences.numerology` | Claves numerológicas útiles para relacionar cartas |
 
-Esta información permite explicar la carta y detectar afinidades o contrastes sin depender únicamente de textos preescritos.
+Esta información permite explicar la carta y detectar afinidades o contrastes sin depender únicamente de textos preescritos. La versión `1.2.0` permite que la atribución elemental quede vacía: no se fuerza un elemento secundario cuando la tradición asigna directamente un planeta o signo.
 
 ## 3. Lectura canónica
 
