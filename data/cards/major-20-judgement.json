@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-20",
+  "order": 20,
+  "slug": "judgement",
+  "names": {
+    "es": "El Juicio",
+    "en": "Judgement"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "awakener",
+    "caller",
+    "resurrector",
+    "evaluator"
+  ],
+  "themes": [
+    "awakening",
+    "renewal",
+    "calling",
+    "reckoning",
+    "decision",
+    "release",
+    "transformation"
+  ],
+  "symbols": [
+    {
+      "name": "El ángel y la trompeta",
+      "meaning": "La llamada que atraviesa defensas y activa una respuesta desde el interior."
+    },
+    {
+      "name": "Las figuras que se levantan",
+      "meaning": "El retorno a la vida de capacidades, identidades o verdades que permanecían dormidas."
+    },
+    {
+      "name": "Los sepulcros abiertos",
+      "meaning": "La salida de una forma anterior que ya no puede contener el nuevo estado."
+    },
+    {
+      "name": "La bandera con la cruz",
+      "meaning": "La orientación común que reúne transformación individual y colectiva."
+    },
+    {
+      "name": "El paisaje de agua y montañas",
+      "meaning": "La amplitud y profundidad del proceso de renovación que se extiende más allá de un único acontecimiento."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "twenty",
+      "awakening",
+      "renewal",
+      "reckoning"
+    ]
+  },
+  "canonical": {
+    "core": "La llamada interior que exige responder, revisar la vida anterior y levantarse hacia una forma renovada de existencia.",
+    "upright": {
+      "keywords": [
+        "awakening",
+        "renewal",
+        "calling",
+        "reckoning",
+        "decision",
+        "release"
+      ],
+      "meaning": "Una comprensión o acontecimiento reúne el pasado y exige una respuesta. La renovación llega al asumir lo vivido, decidir y abandonar una identidad que ya no puede permanecer cerrada.",
+      "opportunity": "Responder a una vocación, realizar una revisión honesta y actuar desde una conciencia más integrada.",
+      "warning": "El despertar no concede superioridad ni borra consecuencias; necesita responsabilidad, reparación y continuidad."
+    },
+    "reversed": {
+      "keywords": [
+        "self-doubt",
+        "indecision",
+        "harsh-judgement",
+        "avoidance",
+        "weakness",
+        "deliberation"
+      ],
+      "meaning": "La llamada se oye, pero no recibe respuesta clara. Puede haber miedo a decidir, autojuicio paralizante o evaluación repetida que sustituye a la renovación.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La duda o el miedo a cambiar de identidad impiden responder a una llamada reconocida."
+        },
+        {
+          "type": "excess",
+          "text": "La evaluación se convierte en condena total y no deja espacio para aprendizaje o reparación."
+        },
+        {
+          "type": "internalization",
+          "text": "El despertar ocurre dentro y reorganiza el sentido antes de hacerse visible."
+        },
+        {
+          "type": "distortion",
+          "text": "Se juzga a las demás para evitar revisar la propia participación y responsabilidad."
+        },
+        {
+          "type": "delay",
+          "text": "La deliberación continúa después de que la decisión esencial ya está comprendida."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente ascendente atraviesa capas antiguas y convoca a todo el sistema a responder desde un nivel renovado.",
+      "potential": "Integrar pasado, recuperar una capacidad dormida y realizar una transición consciente.",
+      "tension": "La intensidad de la llamada puede activar culpa, urgencia o deseo de renacer sin elaborar lo anterior.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": 0,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "awaken",
+          "transform"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La llamada resuena, pero la energía queda detenida entre reconocimiento y respuesta.",
+          "potential": "Elegir una acción que confirme la decisión sin exigir una transformación total inmediata.",
+          "tension": "La demora aumenta autojuicio y sensación de haber perdido la oportunidad.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "awaken"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía evaluadora se intensifica y clasifica la experiencia en absolución o condena.",
+          "potential": "Sustituir sentencia total por responsabilidad, reparación y aprendizaje específico.",
+          "tension": "El juicio extremo puede bloquear precisamente la renovación que busca producir.",
+          "vector": {
+            "activation": 2,
+            "expansion": 0,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "direct",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La conciencia se reorganiza en profundidad mientras el exterior todavía no registra el despertar.",
+          "potential": "Permitir que la nueva comprensión madure y encuentre una forma de respuesta coherente.",
+          "tension": "La transformación puede permanecer como revelación privada si no se encarna en decisiones.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "incubate",
+              "awaken"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "transformer",
+      "threshold",
+      "closer",
+      "guide"
+    ],
+    "amplifies": [
+      "awakening",
+      "renewal",
+      "calling",
+      "decision",
+      "accountability"
+    ],
+    "challenges": [
+      "avoidance",
+      "self-deception",
+      "inertia",
+      "unfinished-past"
+    ],
+    "resolves": [
+      "unanswered-calling",
+      "identity-stagnation",
+      "unintegrated-past"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-19",
+  "order": 19,
+  "slug": "the-sun",
+  "names": {
+    "es": "El Sol",
+    "en": "The Sun"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "child",
+    "illuminator",
+    "life-giver",
+    "revealer"
+  ],
+  "themes": [
+    "clarity",
+    "joy",
+    "vitality",
+    "success",
+    "innocence",
+    "visibility",
+    "integration"
+  ],
+  "symbols": [
+    {
+      "name": "El sol radiante",
+      "meaning": "La conciencia directa que ilumina sin depender de reflejos o intermediarios."
+    },
+    {
+      "name": "La criatura sobre el caballo blanco",
+      "meaning": "La vitalidad sencilla, confiada y capaz de avanzar en relación con su naturaleza."
+    },
+    {
+      "name": "La bandera roja",
+      "meaning": "La vida expresada con presencia, deseo y visibilidad."
+    },
+    {
+      "name": "Los girasoles",
+      "meaning": "El crecimiento orientado hacia una fuente clara de energía."
+    },
+    {
+      "name": "El muro",
+      "meaning": "El límite ya atravesado que separaba la vida protegida de una expresión más abierta."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "sun"
+    },
+    "numerology": [
+      "nineteen",
+      "clarity",
+      "vitality",
+      "restoration"
+    ]
+  },
+  "canonical": {
+    "core": "La claridad vital que hace visible lo verdadero, integra la experiencia y permite expresarse con sencillez.",
+    "upright": {
+      "keywords": [
+        "clarity",
+        "joy",
+        "vitality",
+        "success",
+        "visibility",
+        "innocence"
+      ],
+      "meaning": "La situación se vuelve más comprensible y disponible para la acción. Hay energía, apertura y posibilidad de compartir un resultado sin ocultamiento innecesario.",
+      "opportunity": "Hacer visible lo logrado, disfrutar de la vitalidad recuperada y actuar desde una comprensión directa.",
+      "warning": "La luz intensa también expone; el entusiasmo puede minimizar complejidad, cansancio o necesidades de protección."
+    },
+    "reversed": {
+      "keywords": [
+        "diminished-joy",
+        "delay",
+        "overexposure",
+        "burnout",
+        "naivety",
+        "blocked-vitality"
+      ],
+      "meaning": "La claridad y la alegría existen, pero llegan atenuadas, bloqueadas o acompañadas de sobreexposición. También puede haber exigencia de positividad o desgaste por mantener una imagen luminosa.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El agotamiento o la vergüenza impiden recibir una alegría o reconocimiento disponibles."
+        },
+        {
+          "type": "excess",
+          "text": "La necesidad de visibilidad y optimismo ocupa todo el espacio y niega sombra, límite o descanso."
+        },
+        {
+          "type": "internalization",
+          "text": "La claridad se experimenta dentro antes de poder mostrarse públicamente."
+        },
+        {
+          "type": "distortion",
+          "text": "La ingenuidad o la imagen de éxito ocultan información que necesita ser reconocida."
+        },
+        {
+          "type": "delay",
+          "text": "El resultado favorable está presente, pero todavía requiere tiempo o condiciones para expresarse plenamente."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente cálida, directa y expansiva aumenta visibilidad, vitalidad y coherencia en todo el campo.",
+      "potential": "Integrar experiencia, celebrar un resultado y actuar con sencillez desde lo que ya está claro.",
+      "tension": "La intensidad luminosa puede sobreexponer, acelerar o excluir aquello que aún necesita sombra.",
+      "vector": {
+        "activation": 2,
+        "expansion": 2,
+        "stability": 2,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "fast",
+        "movement": [
+          "reveal",
+          "restore",
+          "advance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía vital está disponible, pero no logra atravesar agotamiento, vergüenza o miedo a ocupar espacio.",
+          "potential": "Aceptar una forma pequeña de disfrute, visibilidad o reconocimiento.",
+          "tension": "La desconexión de la alegría puede convertirse en una identidad de incapacidad.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "restore",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La luz se intensifica hasta eliminar descanso, intimidad y matiz.",
+          "potential": "Introducir sombra, pausa y protección sin renunciar a la claridad.",
+          "tension": "La sobreexposición puede producir agotamiento, simplificación o quemadura.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "fast",
+            "movement": [
+              "reveal",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La claridad ha aparecido dentro, pero todavía no busca o no tolera una expresión externa completa.",
+          "potential": "Consolidar la comprensión y elegir una forma segura de compartirla.",
+          "tension": "Mantener la luz solo en el interior puede retrasar un paso ya preparado.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "incubate",
+              "reveal"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "guide",
+      "stabilizer"
+    ],
+    "amplifies": [
+      "clarity",
+      "joy",
+      "vitality",
+      "success",
+      "visibility"
+    ],
+    "challenges": [
+      "concealment",
+      "confusion",
+      "pessimism",
+      "depletion"
+    ],
+    "resolves": [
+      "lack-of-clarity",
+      "blocked-vitality",
+      "hidden-success"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-09",
+  "order": 9,
+  "slug": "the-hermit",
+  "names": {
+    "es": "El Ermitaño",
+    "en": "The Hermit"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "sage",
+    "guide",
+    "seeker",
+    "solitary"
+  ],
+  "themes": [
+    "introspection",
+    "prudence",
+    "solitude",
+    "wisdom",
+    "guidance",
+    "discernment",
+    "withdrawal"
+  ],
+  "symbols": [
+    {
+      "name": "La lámpara con la estrella",
+      "meaning": "Una verdad interior que ilumina solo el tramo que puede recorrerse conscientemente."
+    },
+    {
+      "name": "El bastón",
+      "meaning": "La experiencia acumulada que sostiene el avance lento y deliberado."
+    },
+    {
+      "name": "La cumbre",
+      "meaning": "La perspectiva obtenida tras atravesar un camino de separación y búsqueda."
+    },
+    {
+      "name": "El manto",
+      "meaning": "La protección de la vida interior frente al ruido y la exposición innecesaria."
+    },
+    {
+      "name": "La figura que eleva la luz",
+      "meaning": "La sabiduría que no se limita a ocultarse y puede orientar a quienes están preparadas para verla."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "virgo"
+    },
+    "numerology": [
+      "nine",
+      "completion-within",
+      "discernment",
+      "wisdom"
+    ]
+  },
+  "canonical": {
+    "core": "La retirada consciente que reduce el ruido, permite discernir y convierte experiencia en una luz compartible.",
+    "upright": {
+      "keywords": [
+        "introspection",
+        "prudence",
+        "solitude",
+        "wisdom",
+        "discernment",
+        "guidance"
+      ],
+      "meaning": "Es necesario disminuir exposición y actividad para escuchar una verdad propia. La soledad es funcional cuando produce claridad y puede devolver orientación al mundo.",
+      "opportunity": "Revisar la experiencia, separar lo esencial de lo accesorio y encontrar una guía interior o experta.",
+      "warning": "La protección puede convertirse en aislamiento, ocultación o convicción de que nadie más puede comprender."
+    },
+    "reversed": {
+      "keywords": [
+        "isolation",
+        "concealment",
+        "fear",
+        "avoidance",
+        "dissimulation",
+        "overcaution"
+      ],
+      "meaning": "La retirada deja de clarificar. Puede existir miedo a regresar, ocultación, cautela desproporcionada o desconexión de una guía interior que se buscaba proteger.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El ruido interno persiste incluso en soledad y dificulta encontrar una orientación."
+        },
+        {
+          "type": "excess",
+          "text": "La retirada se prolonga hasta convertirse en aislamiento y pérdida de vínculo."
+        },
+        {
+          "type": "internalization",
+          "text": "La luz se conserva solo para una misma y no encuentra forma de acompañar o comunicar."
+        },
+        {
+          "type": "distortion",
+          "text": "La prudencia encubre miedo, desconfianza o una estrategia de ocultación."
+        },
+        {
+          "type": "delay",
+          "text": "Se continúa buscando una certeza perfecta para evitar volver a actuar."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente lenta se repliega hacia un centro interior y concentra la luz sobre lo esencial.",
+      "potential": "Transformar experiencia en discernimiento y ofrecer orientación sin imponerla.",
+      "tension": "La distancia protectora puede cortar intercambio, apoyo y contraste.",
+      "vector": {
+        "activation": -1,
+        "expansion": -1,
+        "stability": 2,
+        "direction": -2,
+        "intensity": 3,
+        "rhythm": "slow",
+        "movement": [
+          "withdraw",
+          "reveal"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía se retira, pero no encuentra centro y queda girando alrededor de la duda.",
+          "potential": "Introducir una pregunta concreta, una guía externa o un límite temporal a la búsqueda.",
+          "tension": "La introspección sin orientación puede intensificar rumiación y confusión.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "withdraw",
+              "obscure"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La retirada se vuelve una estructura cerrada que rechaza contacto y reciprocidad.",
+          "potential": "Abrir una conexión pequeña y segura sin abandonar el espacio propio.",
+          "tension": "El aislamiento puede presentarse como autosuficiencia mientras reduce perspectiva y apoyo.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "withdraw",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La cautela y el ocultamiento administran la información para evitar exposición o responsabilidad.",
+          "potential": "Distinguir privacidad legítima de evasión y devolver claridad al vínculo.",
+          "tension": "La luz usada selectivamente puede desorientar a las demás y a una misma.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "obscure",
+              "withdraw"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "guide",
+      "mirror",
+      "stabilizer"
+    ],
+    "amplifies": [
+      "wisdom",
+      "prudence",
+      "solitude",
+      "discernment",
+      "guidance"
+    ],
+    "challenges": [
+      "noise",
+      "haste",
+      "exposure",
+      "dependency"
+    ],
+    "resolves": [
+      "confusion",
+      "lack-of-perspective",
+      "reactive-action"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

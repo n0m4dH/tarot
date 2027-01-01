@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-11",
+  "order": 11,
+  "slug": "justice",
+  "names": {
+    "es": "La Justicia",
+    "en": "Justice"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "judge",
+    "arbiter",
+    "witness",
+    "balancer"
+  ],
+  "themes": [
+    "fairness",
+    "accountability",
+    "truth",
+    "consequence",
+    "decision",
+    "balance",
+    "law"
+  ],
+  "symbols": [
+    {
+      "name": "La balanza",
+      "meaning": "La evaluación proporcional de hechos, necesidades, responsabilidades y consecuencias."
+    },
+    {
+      "name": "La espada erguida",
+      "meaning": "La decisión que corta ambigüedad y convierte criterio en acción ejecutiva."
+    },
+    {
+      "name": "Los pilares",
+      "meaning": "El marco estable dentro del cual puede distinguirse derecho, obligación y límite."
+    },
+    {
+      "name": "El velo",
+      "meaning": "La profundidad que permanece detrás de toda formulación legal o moral."
+    },
+    {
+      "name": "La corona",
+      "meaning": "La autoridad que debe responder ante el mismo principio que aplica."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "libra"
+    },
+    "numerology": [
+      "eleven",
+      "balance",
+      "accountability",
+      "decision"
+    ]
+  },
+  "canonical": {
+    "core": "La evaluación responsable que relaciona hechos, decisiones y consecuencias para restaurar una proporción justa.",
+    "upright": {
+      "keywords": [
+        "justice",
+        "fairness",
+        "truth",
+        "accountability",
+        "decision",
+        "consequence"
+      ],
+      "meaning": "La situación pide claridad, evidencia y responsabilidad. Lo importante no es parecer neutral, sino aplicar un criterio coherente y aceptar las consecuencias de la decisión.",
+      "opportunity": "Corregir un desequilibrio, formalizar una decisión y actuar de manera compatible con los valores declarados.",
+      "warning": "La búsqueda de exactitud puede ignorar contexto, desigualdad o humanidad si se convierte en aplicación mecánica."
+    },
+    "reversed": {
+      "keywords": [
+        "bias",
+        "unfairness",
+        "severity",
+        "avoidance",
+        "legal-complication",
+        "double-standard"
+      ],
+      "meaning": "El criterio se inclina, se evita o se aplica con severidad desigual. Puede haber falta de responsabilidad, prejuicio, complicación normativa o castigo desproporcionado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "Se evita una decisión porque asumirla obligaría a reconocer consecuencias o responsabilidad."
+        },
+        {
+          "type": "excess",
+          "text": "La norma se aplica sin proporción, contexto ni posibilidad de reparación."
+        },
+        {
+          "type": "internalization",
+          "text": "El juicio se vuelve contra una misma como culpa o exigencia imposible."
+        },
+        {
+          "type": "distortion",
+          "text": "El criterio cambia según quién resulte beneficiada, produciendo sesgo o doble vara."
+        },
+        {
+          "type": "delay",
+          "text": "La resolución se prolonga entre procedimientos, pruebas o argumentos que no alteran el núcleo del asunto."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente equilibradora compara fuerzas y devuelve cada acción al campo de sus consecuencias.",
+      "potential": "Restablecer proporción, responsabilidad y claridad mediante una decisión ejecutable.",
+      "tension": "La precisión puede endurecerse y perder contacto con diferencia, vulnerabilidad y reparación.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 0,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "balance",
+          "direct"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía queda suspendida porque ninguna parte acepta el peso completo de decidir.",
+          "potential": "Definir el criterio central y separar incertidumbre real de evitación.",
+          "tension": "La falta de resolución mantiene el desequilibrio activo.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "balance"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La fuerza normativa se concentra y actúa con severidad superior a la necesidad del campo.",
+          "potential": "Introducir proporcionalidad, contexto y vías de reparación.",
+          "tension": "El castigo puede reproducir la injusticia que pretende corregir.",
+          "vector": {
+            "activation": 2,
+            "expansion": -1,
+            "stability": 2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "fast",
+            "movement": [
+              "direct",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La balanza se inclina mediante sesgo, privilegio o selección interesada de los hechos.",
+          "potential": "Hacer visible el criterio aplicado y comprobar si se mantiene cuando cambian las personas implicadas.",
+          "tension": "La apariencia de legalidad puede estabilizar una desigualdad.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "balance"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "challenger",
+      "mirror",
+      "guide"
+    ],
+    "amplifies": [
+      "truth",
+      "accountability",
+      "fairness",
+      "decision",
+      "consequence"
+    ],
+    "challenges": [
+      "bias",
+      "avoidance",
+      "impunity",
+      "ambiguity"
+    ],
+    "resolves": [
+      "unfairness",
+      "lack-of-accountability",
+      "unresolved-decision"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

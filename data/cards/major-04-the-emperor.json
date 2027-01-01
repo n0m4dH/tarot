@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-04",
+  "order": 4,
+  "slug": "the-emperor",
+  "names": {
+    "es": "El Emperador",
+    "en": "The Emperor"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "ruler",
+    "protector",
+    "architect",
+    "lawgiver"
+  ],
+  "themes": [
+    "structure",
+    "authority",
+    "stability",
+    "boundary",
+    "reason",
+    "responsibility",
+    "realization"
+  ],
+  "symbols": [
+    {
+      "name": "El trono de piedra",
+      "meaning": "La estructura resistente que sostiene autoridad, permanencia y decisión."
+    },
+    {
+      "name": "Las cabezas de carnero",
+      "meaning": "El impulso directo, la iniciativa y la fuerza de afirmación."
+    },
+    {
+      "name": "El cetro con forma de anj",
+      "meaning": "La responsabilidad de organizar poder y vida dentro de un orden."
+    },
+    {
+      "name": "El globo",
+      "meaning": "El ámbito concreto sobre el que se ejerce dirección y custodia."
+    },
+    {
+      "name": "Las montañas áridas",
+      "meaning": "La claridad y dureza de una estructura que protege, pero puede quedar separada de la sensibilidad."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "aries"
+    },
+    "numerology": [
+      "four",
+      "structure",
+      "stability",
+      "foundation"
+    ]
+  },
+  "canonical": {
+    "core": "La capacidad de establecer una estructura estable, asumir autoridad y convertir intención en orden realizable.",
+    "upright": {
+      "keywords": [
+        "authority",
+        "structure",
+        "stability",
+        "protection",
+        "reason",
+        "responsibility"
+      ],
+      "meaning": "La situación necesita límites claros, organización y una decisión sostenida. La autoridad es útil cuando ofrece dirección, protección y responsabilidad verificable.",
+      "opportunity": "Construir un marco sólido, distribuir funciones y proteger lo esencial mediante reglas comprensibles.",
+      "warning": "La estabilidad puede endurecerse como rigidez, control o incapacidad para escuchar aquello que no encaja en el sistema."
+    },
+    "reversed": {
+      "keywords": [
+        "rigidity",
+        "domination",
+        "obstruction",
+        "immaturity",
+        "instability",
+        "control"
+      ],
+      "meaning": "La autoridad pierde legitimidad o función: puede bloquearse por falta de estructura y madurez, o volverse excesiva, defensiva y dominante.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "Falta una decisión, límite o responsabilidad capaz de ordenar el campo."
+        },
+        {
+          "type": "excess",
+          "text": "La estructura se impone sobre las personas y convierte protección en dominio."
+        },
+        {
+          "type": "internalization",
+          "text": "La necesidad de control se dirige hacia una autoexigencia rígida y permanente."
+        },
+        {
+          "type": "distortion",
+          "text": "La autoridad se usa para conservar posición o apariencia en vez de sostener una función real."
+        },
+        {
+          "type": "delay",
+          "text": "La indecisión se oculta detrás de planificación, normas o requisitos que nunca terminan."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente firme desciende hacia la materia y delimita un espacio donde la acción puede sostenerse.",
+      "potential": "Convertir dispersión en estructura, responsabilidad y continuidad.",
+      "tension": "El orden puede volverse impermeable y tratar toda variación como amenaza.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "structure",
+          "direct"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía no encuentra eje ni autoridad funcional y se fragmenta entre decisiones incompletas.",
+          "potential": "Nombrar una responsabilidad central y establecer un límite aplicable.",
+          "tension": "La ausencia de estructura permite que la urgencia o la fuerza ajena ocupen el centro.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "structure"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La estructura se comprime y expande su control para impedir cualquier desviación.",
+          "potential": "Transformar mando en responsabilidad y permitir margen de autonomía.",
+          "tension": "La rigidez consume adaptación, vínculo y aprendizaje.",
+          "vector": {
+            "activation": 2,
+            "expansion": -1,
+            "stability": 2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "slow",
+            "movement": [
+              "structure",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La apariencia de orden encubre inseguridad, inmadurez o protección de privilegios.",
+          "potential": "Separar la función necesaria del símbolo de poder y revisar su legitimidad.",
+          "tension": "Las reglas pueden volverse instrumentos selectivos que ya no sostienen el conjunto.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "bind"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "guide",
+      "challenger"
+    ],
+    "amplifies": [
+      "structure",
+      "authority",
+      "stability",
+      "responsibility",
+      "boundary"
+    ],
+    "challenges": [
+      "chaos",
+      "indecision",
+      "dependency",
+      "instability"
+    ],
+    "resolves": [
+      "lack-of-structure",
+      "diffuse-responsibility",
+      "unsafe-boundaries"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-18",
+  "order": 18,
+  "slug": "the-moon",
+  "names": {
+    "es": "La Luna",
+    "en": "The Moon"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "dreamer",
+    "wanderer",
+    "shapeshifter",
+    "gatekeeper"
+  ],
+  "themes": [
+    "uncertainty",
+    "imagination",
+    "fear",
+    "illusion",
+    "unconscious",
+    "ambiguity",
+    "intuition"
+  ],
+  "symbols": [
+    {
+      "name": "La luna creciente",
+      "meaning": "Una luz reflejada que permite avanzar, pero no ofrece la claridad completa del día."
+    },
+    {
+      "name": "El sendero entre dos torres",
+      "meaning": "La entrada hacia lo desconocido y la necesidad de atravesar ambigüedad."
+    },
+    {
+      "name": "El perro y el lobo",
+      "meaning": "Las respuestas domesticadas y salvajes de la mente ante miedo e incertidumbre."
+    },
+    {
+      "name": "El animal que emerge del agua",
+      "meaning": "Un contenido profundo y todavía sin forma que intenta alcanzar la conciencia."
+    },
+    {
+      "name": "Las gotas descendentes",
+      "meaning": "La influencia sutil de imágenes, pensamientos y percepciones sobre el campo emocional."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "pisces"
+    },
+    "numerology": [
+      "eighteen",
+      "uncertainty",
+      "imagination",
+      "threshold"
+    ]
+  },
+  "canonical": {
+    "core": "El tránsito por una realidad ambigua donde imaginación, miedo e intuición se mezclan bajo una luz incompleta.",
+    "upright": {
+      "keywords": [
+        "uncertainty",
+        "imagination",
+        "illusion",
+        "fear",
+        "intuition",
+        "unknown"
+      ],
+      "meaning": "No toda la información está disponible y la percepción puede deformarse por miedo, deseo o memoria. La carta pide avanzar despacio, atender señales y evitar convertir una impresión en hecho.",
+      "opportunity": "Explorar el mundo interior, reconocer proyecciones y desarrollar tolerancia a la incertidumbre.",
+      "warning": "La imaginación puede producir amenazas, certezas o narrativas que el terreno real no confirma."
+    },
+    "reversed": {
+      "keywords": [
+        "instability",
+        "confusion",
+        "partial-revelation",
+        "silence",
+        "deception-fading",
+        "disorientation"
+      ],
+      "meaning": "La niebla comienza a moverse, aunque persisten inestabilidad y confusión. Una ilusión puede debilitarse o un contenido oculto acercarse a la conciencia sin estar todavía integrado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El miedo impide avanzar y mantiene la atención fijada en amenazas posibles."
+        },
+        {
+          "type": "excess",
+          "text": "La imaginación se expande hasta sustituir hechos, vínculos y referencias compartidas."
+        },
+        {
+          "type": "internalization",
+          "text": "La incertidumbre se procesa en sueños, imágenes o sensaciones difíciles de comunicar."
+        },
+        {
+          "type": "distortion",
+          "text": "La proyección se interpreta como percepción objetiva y organiza decisiones alrededor de una sombra."
+        },
+        {
+          "type": "release",
+          "text": "Una ilusión pierde consistencia y deja aparecer información antes oculta."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente nocturna vuelve permeables los límites entre percepción, memoria, instinto e imaginación.",
+      "potential": "Escuchar el inconsciente, reconocer temor y desarrollar orientación dentro de la ambigüedad.",
+      "tension": "La falta de contraste puede intensificar proyección, engaño y desregulación.",
+      "vector": {
+        "activation": -1,
+        "expansion": 0,
+        "stability": -2,
+        "direction": -1,
+        "intensity": 4,
+        "rhythm": "slow",
+        "movement": [
+          "obscure",
+          "incubate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía se concentra alrededor del miedo y detiene el paso hacia lo desconocido.",
+          "potential": "Volver al cuerpo, comprobar un hecho y recorrer solo el siguiente tramo visible.",
+          "tension": "La evitación confirma la amenaza imaginada al impedir obtener nueva información.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "obscure"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "Las imágenes y emociones se multiplican y ocupan todo el campo interpretativo.",
+          "potential": "Reducir estímulos, registrar patrones y buscar contraste externo fiable.",
+          "tension": "La imaginación desbordada puede convertir incertidumbre en certeza falsa.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "fast",
+            "movement": [
+              "obscure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "release",
+          "current": "La niebla pierde densidad y una forma antes confusa comienza a distinguirse.",
+          "potential": "Aceptar la revelación gradual sin forzar todavía una conclusión total.",
+          "tension": "La primera claridad puede ser parcial y provocar una nueva interpretación precipitada.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "gradual",
+            "movement": [
+              "reveal",
+              "restore"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "mirror",
+      "threshold",
+      "challenger"
+    ],
+    "amplifies": [
+      "imagination",
+      "fear",
+      "intuition",
+      "ambiguity",
+      "unconscious"
+    ],
+    "challenges": [
+      "certainty",
+      "literalism",
+      "haste",
+      "overconfidence"
+    ],
+    "resolves": [
+      "denied-fear",
+      "unseen-projection",
+      "suppressed-imagination"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

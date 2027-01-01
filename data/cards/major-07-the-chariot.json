@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-07",
+  "order": 7,
+  "slug": "the-chariot",
+  "names": {
+    "es": "El Carro",
+    "en": "The Chariot"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "warrior",
+    "driver",
+    "victor",
+    "strategist"
+  ],
+  "themes": [
+    "direction",
+    "victory",
+    "control",
+    "will",
+    "movement",
+    "ambition",
+    "integration-of-opposites"
+  ],
+  "symbols": [
+    {
+      "name": "El conductor erguido",
+      "meaning": "La voluntad consciente que asume dirección y se responsabiliza del movimiento."
+    },
+    {
+      "name": "Las esfinges blanca y negra",
+      "meaning": "Fuerzas opuestas que no avanzan por inercia y deben coordinarse dentro de un mismo propósito."
+    },
+    {
+      "name": "El dosel estrellado",
+      "meaning": "Una orientación superior que acompaña el avance material."
+    },
+    {
+      "name": "La ciudad detrás",
+      "meaning": "El ámbito conocido que se abandona al emprender una conquista o desplazamiento."
+    },
+    {
+      "name": "La armadura",
+      "meaning": "La protección y disciplina necesarias para sostener exposición, conflicto y esfuerzo."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "cancer"
+    },
+    "numerology": [
+      "seven",
+      "direction",
+      "trial",
+      "advance"
+    ]
+  },
+  "canonical": {
+    "core": "La voluntad que reúne fuerzas opuestas, establece una dirección y avanza mediante disciplina y dominio consciente.",
+    "upright": {
+      "keywords": [
+        "direction",
+        "victory",
+        "willpower",
+        "discipline",
+        "movement",
+        "determination"
+      ],
+      "meaning": "Existe capacidad de avanzar y superar obstáculos si las fuerzas implicadas se coordinan bajo una dirección clara. La victoria depende menos de la velocidad que del gobierno del conjunto.",
+      "opportunity": "Definir destino, sostener disciplina y convertir tensiones contradictorias en impulso coordinado.",
+      "warning": "La conquista externa puede ocultar desorden interno; avanzar sin escucha puede producir presunción, conflicto o desgaste."
+    },
+    "reversed": {
+      "keywords": [
+        "loss-of-direction",
+        "defeat",
+        "aggression",
+        "conflict",
+        "presumption",
+        "disorder"
+      ],
+      "meaning": "Las fuerzas dejan de responder a una dirección común. El movimiento puede bloquearse, fragmentarse en conflicto o acelerarse como una lucha por vencer sin comprender el terreno.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La falta de dirección compartida hace que cada fuerza tire hacia un lugar distinto."
+        },
+        {
+          "type": "excess",
+          "text": "La voluntad se convierte en presión, competitividad o necesidad de victoria a cualquier precio."
+        },
+        {
+          "type": "internalization",
+          "text": "El conflicto se libra dentro y consume la energía que debería sostener el avance."
+        },
+        {
+          "type": "distortion",
+          "text": "La velocidad y la imagen de triunfo sustituyen a una dirección realmente elegida."
+        },
+        {
+          "type": "delay",
+          "text": "El movimiento se aplaza porque no se ha resuelto qué parte debe conducir y cuál debe cooperar."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente intensa reúne tensiones divergentes y las proyecta hacia un objetivo definido.",
+      "potential": "Atravesar resistencia, ganar autonomía y producir avance visible.",
+      "tension": "La fuerza direccional puede reducir toda diferencia a obstáculo y convertir el trayecto en combate permanente.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "fast",
+        "movement": [
+          "advance",
+          "direct",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "Las fuerzas se neutralizan entre sí y el campo pierde tracción.",
+          "potential": "Reformular el destino y asignar una función clara a cada impulso en conflicto.",
+          "tension": "Insistir sin coordinación aumenta cansancio y sensación de derrota.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "integrate"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "El movimiento se acelera y transforma toda fricción en una llamada a intensificar el control.",
+          "potential": "Reducir velocidad y distinguir avance de conquista compulsiva.",
+          "tension": "La presión puede desencadenar choque, agresividad o pérdida súbita de gobierno.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "advance",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La energía conserva impulso, pero se orienta hacia demostrar victoria más que hacia alcanzar un destino significativo.",
+          "potential": "Reconectar la acción con el propósito y revisar qué se está intentando vencer.",
+          "tension": "La apariencia de progreso puede alejar del objetivo real.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "fast",
+            "movement": [
+              "advance",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "amplifier",
+      "challenger"
+    ],
+    "amplifies": [
+      "movement",
+      "will",
+      "victory",
+      "direction",
+      "ambition"
+    ],
+    "challenges": [
+      "passivity",
+      "indecision",
+      "fragmentation",
+      "delay"
+    ],
+    "resolves": [
+      "lack-of-direction",
+      "stalled-action",
+      "divided-effort"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

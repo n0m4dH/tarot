@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-08",
+  "order": 8,
+  "slug": "strength",
+  "names": {
+    "es": "La Fuerza",
+    "en": "Strength"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "guardian",
+    "compassionate-warrior",
+    "regulator",
+    "tamer"
+  ],
+  "themes": [
+    "courage",
+    "inner-strength",
+    "gentleness",
+    "self-regulation",
+    "compassion",
+    "vitality",
+    "integration-of-instinct"
+  ],
+  "symbols": [
+    {
+      "name": "La mujer y el león",
+      "meaning": "La relación entre conciencia e instinto, regulada mediante presencia antes que violencia."
+    },
+    {
+      "name": "El signo del infinito",
+      "meaning": "La continuidad de una fuerza interior que no depende de una demostración puntual."
+    },
+    {
+      "name": "La cadena de flores",
+      "meaning": "El vínculo suave que contiene la potencia sin destruirla."
+    },
+    {
+      "name": "El vestido blanco",
+      "meaning": "La claridad de intención que permite acercarse a una fuerza intensa sin reproducirla."
+    },
+    {
+      "name": "El paisaje abierto",
+      "meaning": "La vitalidad integrada que puede habitar el mundo sin quedar encerrada en defensa."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "leo"
+    },
+    "numerology": [
+      "eight",
+      "power",
+      "regulation",
+      "continuity"
+    ]
+  },
+  "canonical": {
+    "core": "La fuerza interior que reconoce el instinto, lo contiene con firmeza amable y transforma potencia en capacidad consciente.",
+    "upright": {
+      "keywords": [
+        "courage",
+        "inner-strength",
+        "compassion",
+        "self-control",
+        "vitality",
+        "magnanimity"
+      ],
+      "meaning": "La situación necesita presencia sostenida y regulación, no una victoria violenta sobre aquello que resulta intenso. El valor consiste en acercarse a la fuerza sin quedar gobernada por ella.",
+      "opportunity": "Convertir miedo, deseo o ira en energía disponible mediante paciencia, cuidado y límites firmes.",
+      "warning": "La suavidad no debe confundirse con permisividad; contener una fuerza requiere reconocer también su capacidad de daño."
+    },
+    "reversed": {
+      "keywords": [
+        "weakness",
+        "abuse-of-power",
+        "self-doubt",
+        "despotism",
+        "discord",
+        "repression"
+      ],
+      "meaning": "La relación con la propia potencia se rompe: puede aparecer debilitamiento y miedo, o una compensación autoritaria que intenta dominar lo que no sabe regular.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La duda o el agotamiento impiden acceder a una fuerza que existe pero no se siente disponible."
+        },
+        {
+          "type": "excess",
+          "text": "La potencia se impone mediante presión, despotismo o abuso de poder."
+        },
+        {
+          "type": "internalization",
+          "text": "La fuerza se utiliza contra una misma como represión, autoexigencia o vergüenza del instinto."
+        },
+        {
+          "type": "distortion",
+          "text": "La agresividad se presenta como coraje y la dominación como protección."
+        },
+        {
+          "type": "delay",
+          "text": "El conflicto se prolonga porque se intenta eliminar la emoción en vez de aprender a regularla."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente firme y cálida contiene una potencia instintiva sin interrumpir su vitalidad.",
+      "potential": "Transformar intensidad en coraje, resistencia y capacidad de cuidado activo.",
+      "tension": "La regulación puede convertirse en represión si solo busca que la fuerza deje de incomodar.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 0,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "regulate",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía vital se retrae y la persona pierde acceso subjetivo a su propia capacidad.",
+          "potential": "Recuperar fuerza mediante descanso, apoyo y una acción que no exija demostrar nada.",
+          "tension": "La debilidad percibida puede alimentar dependencia o evitación.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "withdraw",
+              "restore"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La potencia desborda la capacidad de regulación y busca imponerse sobre el entorno.",
+          "potential": "Reintroducir pausa, vínculo y responsabilidad antes de actuar.",
+          "tension": "El dominio puede producir daño, ruptura y vergüenza posterior.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La fuerza se vuelve hacia dentro y mantiene al instinto bajo vigilancia constante.",
+          "potential": "Escuchar la necesidad que contiene la emoción y permitirle una expresión segura.",
+          "tension": "La represión consume vitalidad y puede reaparecer como estallido o somatización.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "bind",
+              "incubate"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "integrator",
+      "guide",
+      "challenger"
+    ],
+    "amplifies": [
+      "courage",
+      "vitality",
+      "compassion",
+      "self-regulation",
+      "resilience"
+    ],
+    "challenges": [
+      "fear",
+      "aggression",
+      "repression",
+      "powerlessness"
+    ],
+    "resolves": [
+      "emotional-overload",
+      "loss-of-confidence",
+      "unregulated-force"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

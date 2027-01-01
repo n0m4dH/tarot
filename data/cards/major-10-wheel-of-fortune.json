@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-10",
+  "order": 10,
+  "slug": "wheel-of-fortune",
+  "names": {
+    "es": "La Rueda de la Fortuna",
+    "en": "Wheel of Fortune"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "cycle",
+    "turning-point",
+    "witness",
+    "change-agent"
+  ],
+  "themes": [
+    "change",
+    "cycles",
+    "fortune",
+    "movement",
+    "timing",
+    "contingency",
+    "equilibrium"
+  ],
+  "symbols": [
+    {
+      "name": "La rueda",
+      "meaning": "El movimiento continuo que cambia posiciones, condiciones y perspectivas."
+    },
+    {
+      "name": "La esfinge en la parte superior",
+      "meaning": "El punto de equilibrio y conciencia que puede mantenerse mientras todo gira."
+    },
+    {
+      "name": "La serpiente descendente",
+      "meaning": "La fuerza que entra en manifestación y participa en el descenso del ciclo."
+    },
+    {
+      "name": "La figura ascendente",
+      "meaning": "El retorno, aprendizaje y elevación que emergen del movimiento."
+    },
+    {
+      "name": "Los cuatro seres alados",
+      "meaning": "La continuidad de principios estables alrededor de un campo cambiante."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "jupiter"
+    },
+    "numerology": [
+      "ten",
+      "cycle",
+      "turning-point",
+      "renewal"
+    ]
+  },
+  "canonical": {
+    "core": "El cambio de ciclo que redistribuye posiciones y oportunidades, recordando que ninguna configuración permanece fija.",
+    "upright": {
+      "keywords": [
+        "change",
+        "fortune",
+        "cycle",
+        "opportunity",
+        "timing",
+        "turning-point"
+      ],
+      "meaning": "La situación entra en movimiento y puede ofrecer una apertura favorable. La carta no garantiza control sobre el giro, pero sí capacidad para reconocer el momento y responder.",
+      "opportunity": "Adaptarse con rapidez, aprovechar una transición y comprender el patrón mayor en el que ocurre.",
+      "warning": "Confundir oportunidad con garantía puede llevar a depender de la suerte o repetir un ciclo sin aprender de él."
+    },
+    "reversed": {
+      "keywords": [
+        "resistance-to-change",
+        "repetition",
+        "excess",
+        "instability",
+        "fatalism",
+        "misalignment"
+      ],
+      "meaning": "El ciclo se atasca, se repite o produce más movimiento del que puede integrarse. También puede señalar resistencia a una transición inevitable o crecimiento sin medida.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La resistencia intenta mantener una posición que el ciclo ya está modificando."
+        },
+        {
+          "type": "excess",
+          "text": "La expansión o el cambio se multiplican más rápido de lo que pueden ser integrados."
+        },
+        {
+          "type": "internalization",
+          "text": "La transformación ocurre como cambio de perspectiva antes de hacerse visible en el entorno."
+        },
+        {
+          "type": "distortion",
+          "text": "El azar o el destino se utilizan para evitar reconocer decisiones y patrones repetidos."
+        },
+        {
+          "type": "delay",
+          "text": "El giro necesita condiciones que aún no han coincidido y exige preparación en vez de fuerza."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente circular acelera la redistribución del campo y abre una ventana de cambio.",
+      "potential": "Moverse con el ciclo, aprovechar sincronías y abandonar una posición agotada.",
+      "tension": "La velocidad del giro puede generar dependencia de circunstancias externas o pérdida de centro.",
+      "vector": {
+        "activation": 1,
+        "expansion": 2,
+        "stability": -1,
+        "direction": 0,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "change",
+          "advance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La rueda encuentra resistencia y repite el mismo tramo sin completar el giro.",
+          "potential": "Identificar qué apego mantiene el patrón y permitir una modificación concreta.",
+          "tension": "El esfuerzo por conservar estabilidad puede aumentar la sensación de estancamiento.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "change"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "El cambio se expande en varias direcciones y supera la capacidad de integración.",
+          "potential": "Priorizar, cerrar ciclos secundarios y conservar un eje durante la transición.",
+          "tension": "La abundancia de movimiento puede convertirse en caos, superfluidad o agotamiento.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 0,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "change",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La energía gira alrededor de una narrativa de destino que oculta elecciones repetidas.",
+          "potential": "Reconocer la parte de agencia existente dentro de condiciones no controlables.",
+          "tension": "El fatalismo puede perpetuar el ciclo que pretende explicar.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "change"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "transformer",
+      "threshold"
+    ],
+    "amplifies": [
+      "change",
+      "opportunity",
+      "movement",
+      "timing",
+      "fortune"
+    ],
+    "challenges": [
+      "fixity",
+      "control",
+      "stagnation",
+      "certainty"
+    ],
+    "resolves": [
+      "stalled-cycle",
+      "rigid-position",
+      "lack-of-momentum"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-12",
+  "order": 12,
+  "slug": "the-hanged-man",
+  "names": {
+    "es": "El Colgado",
+    "en": "The Hanged Man"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "suspended-one",
+    "mystic",
+    "witness",
+    "sacrificer"
+  ],
+  "themes": [
+    "suspension",
+    "surrender",
+    "perspective",
+    "sacrifice",
+    "awakening",
+    "waiting",
+    "reversal"
+  ],
+  "symbols": [
+    {
+      "name": "El árbol vivo",
+      "meaning": "La suspensión ocurre dentro de un proceso que conserva vida, crecimiento y posibilidad."
+    },
+    {
+      "name": "El halo",
+      "meaning": "La comprensión que puede aparecer cuando cesa el movimiento habitual."
+    },
+    {
+      "name": "La pierna cruzada",
+      "meaning": "La inversión del punto de vista y la creación de un orden distinto dentro de la quietud."
+    },
+    {
+      "name": "El rostro sereno",
+      "meaning": "La diferencia entre pausa consciente y sufrimiento impuesto."
+    },
+    {
+      "name": "La figura invertida",
+      "meaning": "La renuncia temporal a la orientación ordinaria para percibir otra relación entre las cosas."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "twelve",
+      "suspension",
+      "reversal",
+      "awakening"
+    ]
+  },
+  "canonical": {
+    "core": "La suspensión consciente que interrumpe el movimiento habitual para permitir una transformación de perspectiva.",
+    "upright": {
+      "keywords": [
+        "suspension",
+        "surrender",
+        "perspective",
+        "sacrifice",
+        "intuition",
+        "awakening"
+      ],
+      "meaning": "El avance directo no es ahora la vía principal. La pausa, la entrega de una expectativa o la inversión del punto de vista pueden revelar una comprensión inaccesible desde la acción ordinaria.",
+      "opportunity": "Dejar de forzar una resolución, observar desde otro ángulo y permitir que una comprensión reorganice la situación.",
+      "warning": "La entrega pierde sentido si se convierte en pasividad indefinida, martirio o renuncia a toda capacidad de elección."
+    },
+    "reversed": {
+      "keywords": [
+        "resistance",
+        "stagnation",
+        "martyrdom",
+        "selfishness",
+        "conformity",
+        "meaningless-sacrifice"
+      ],
+      "meaning": "La suspensión deja de transformar. Puede existir resistencia a soltar, sacrificio sin propósito, inmovilidad o adaptación a la presión colectiva en lugar de una elección consciente.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La resistencia mantiene la situación inmóvil porque ninguna expectativa está dispuesta a ceder."
+        },
+        {
+          "type": "excess",
+          "text": "El sacrificio se convierte en identidad y exige permanecer suspendida incluso cuando ya no produce comprensión."
+        },
+        {
+          "type": "internalization",
+          "text": "El cambio de perspectiva ocurre en silencio y todavía no modifica decisiones externas."
+        },
+        {
+          "type": "distortion",
+          "text": "La pasividad o el conformismo se presentan como entrega espiritual o prudencia."
+        },
+        {
+          "type": "delay",
+          "text": "La pausa continúa más allá de su función porque se espera una certeza imposible."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente descendente retira impulso del exterior y lo concentra en un punto de suspensión fértil.",
+      "potential": "Reorganizar la percepción, abandonar una posición agotada y preparar un despertar.",
+      "tension": "La quietud puede perder dirección y convertirse en inmovilidad autorreforzada.",
+      "vector": {
+        "activation": -2,
+        "expansion": 0,
+        "stability": 1,
+        "direction": -2,
+        "intensity": 4,
+        "rhythm": "suspended",
+        "movement": [
+          "suspend",
+          "awaken"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía queda detenida por resistencia y no puede completar ni el avance ni la entrega.",
+          "potential": "Nombrar qué debe soltarse para que la pausa vuelva a tener función.",
+          "tension": "La oposición interna consume energía sin producir cambio de perspectiva.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La suspensión se estabiliza como identidad, deber o sacrificio permanente.",
+          "potential": "Recuperar elección y establecer un límite al coste asumido.",
+          "tension": "El martirio puede ocultar miedo al movimiento o necesidad de reconocimiento.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 5,
+            "rhythm": "slow",
+            "movement": [
+              "suspend",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La inmovilidad adopta un lenguaje elevado mientras reproduce conformidad, miedo o evasión.",
+          "potential": "Contrastar la comprensión con una acción pequeña y observable.",
+          "tension": "La apariencia de profundidad puede proteger una situación que ya no transforma.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "obscure",
+              "suspend"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "threshold",
+      "mirror",
+      "transformer",
+      "guide"
+    ],
+    "amplifies": [
+      "suspension",
+      "perspective",
+      "surrender",
+      "awakening",
+      "sacrifice"
+    ],
+    "challenges": [
+      "haste",
+      "control",
+      "attachment",
+      "conformity"
+    ],
+    "resolves": [
+      "fixed-perspective",
+      "forced-action",
+      "unexamined-sacrifice"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

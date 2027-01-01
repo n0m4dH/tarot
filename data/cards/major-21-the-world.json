@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-21",
+  "order": 21,
+  "slug": "the-world",
+  "names": {
+    "es": "El Mundo",
+    "en": "The World"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "completer",
+    "dancer",
+    "whole",
+    "traveler"
+  ],
+  "themes": [
+    "completion",
+    "integration",
+    "success",
+    "wholeness",
+    "transition",
+    "mastery",
+    "arrival"
+  ],
+  "symbols": [
+    {
+      "name": "La corona oval",
+      "meaning": "El ciclo completo que contiene y celebra el movimiento realizado."
+    },
+    {
+      "name": "La figura danzante",
+      "meaning": "La integración viva que permanece en movimiento incluso al alcanzar totalidad."
+    },
+    {
+      "name": "Las dos varas",
+      "meaning": "El dominio equilibrado de fuerzas que antes aparecían separadas."
+    },
+    {
+      "name": "Los cuatro seres",
+      "meaning": "La presencia coordinada de perspectivas y principios alrededor de un centro integrado."
+    },
+    {
+      "name": "El velo en movimiento",
+      "meaning": "La apertura entre final y comienzo, mostrando que completar no significa quedar inmóvil."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "saturn"
+    },
+    "numerology": [
+      "twenty-one",
+      "completion",
+      "integration",
+      "wholeness"
+    ]
+  },
+  "canonical": {
+    "core": "La culminación de un ciclo en la que experiencia, aprendizaje y acción se integran como una totalidad disponible para el siguiente tránsito.",
+    "upright": {
+      "keywords": [
+        "completion",
+        "integration",
+        "success",
+        "wholeness",
+        "mastery",
+        "arrival"
+      ],
+      "meaning": "Un proceso alcanza una forma completa y puede ser reconocido, celebrado o cerrado. La carta muestra integración, no perfección absoluta: las partes ya pueden habitar un mismo conjunto.",
+      "opportunity": "Concluir, recoger aprendizaje, recibir el resultado y atravesar conscientemente hacia un nuevo ciclo.",
+      "warning": "La satisfacción puede transformarse en inmovilidad si completar se interpreta como no necesitar cambiar nunca más."
+    },
+    "reversed": {
+      "keywords": [
+        "incompletion",
+        "stagnation",
+        "fixity",
+        "delay",
+        "perfectionism",
+        "unfinished-cycle"
+      ],
+      "meaning": "El ciclo no termina de cerrarse o la culminación queda retenida por detalle, miedo al tránsito o exigencia de perfección. También puede existir permanencia después de que la función ya se ha cumplido.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "Falta integrar una parte concreta antes de poder reconocer el proceso como completo."
+        },
+        {
+          "type": "excess",
+          "text": "La búsqueda de totalidad se convierte en perfeccionismo y nunca permite declarar un cierre suficiente."
+        },
+        {
+          "type": "internalization",
+          "text": "La culminación se siente dentro, aunque todavía no tenga reconocimiento o forma externa."
+        },
+        {
+          "type": "distortion",
+          "text": "La apariencia de éxito encubre una parte excluida que continúa reclamando integración."
+        },
+        {
+          "type": "delay",
+          "text": "El cierre está preparado, pero se pospone por miedo al vacío o al siguiente comienzo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente envolvente reúne las partes del proceso, cierra el circuito y devuelve una imagen de totalidad.",
+      "potential": "Integrar aprendizaje, celebrar resultado y liberar energía para un nuevo ciclo.",
+      "tension": "La plenitud puede cristalizarse y convertir culminación en apego a una forma terminada.",
+      "vector": {
+        "activation": 1,
+        "expansion": 2,
+        "stability": 2,
+        "direction": 0,
+        "intensity": 5,
+        "rhythm": "gradual",
+        "movement": [
+          "complete",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía circula casi por completo, pero queda atrapada en una parte no integrada.",
+          "potential": "Identificar el elemento pendiente y cerrar con un criterio de suficiencia explícito.",
+          "tension": "El ciclo incompleto sigue consumiendo atención y retrasa el siguiente movimiento.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "integrate"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La exigencia de totalidad se expande y añade condiciones nuevas cada vez que el cierre se aproxima.",
+          "potential": "Aceptar una culminación imperfecta y separar mejora futura de finalización presente.",
+          "tension": "El perfeccionismo transforma maestría en estancamiento.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": 1,
+            "direction": 0,
+            "intensity": 5,
+            "rhythm": "slow",
+            "movement": [
+              "bind",
+              "complete"
+            ]
+          }
+        },
+        {
+          "mode": "delay",
+          "current": "La energía permanece en el umbral entre final y comienzo, sin abandonar la forma conocida.",
+          "potential": "Celebrar, documentar y realizar un gesto explícito de transición.",
+          "tension": "El miedo al vacío puede prolongar una etapa que ya ha cumplido su función.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "suspend",
+              "complete"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "closer",
+      "integrator",
+      "stabilizer",
+      "threshold"
+    ],
+    "amplifies": [
+      "completion",
+      "success",
+      "integration",
+      "wholeness",
+      "mastery"
+    ],
+    "challenges": [
+      "fragmentation",
+      "unfinished-work",
+      "perfectionism",
+      "stagnation"
+    ],
+    "resolves": [
+      "incomplete-cycle",
+      "lack-of-integration",
+      "unrecognized-achievement"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-14",
+  "order": 14,
+  "slug": "temperance",
+  "names": {
+    "es": "La Templanza",
+    "en": "Temperance"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "alchemist",
+    "mediator",
+    "healer",
+    "integrator"
+  ],
+  "themes": [
+    "balance",
+    "integration",
+    "moderation",
+    "harmony",
+    "adaptation",
+    "healing",
+    "synthesis"
+  ],
+  "symbols": [
+    {
+      "name": "Las dos copas",
+      "meaning": "El intercambio continuo mediante el que sustancias o experiencias distintas encuentran una nueva proporción."
+    },
+    {
+      "name": "Un pie en tierra y otro en agua",
+      "meaning": "La integración de realidad material, emoción e intuición sin abandonar ninguno de los planos."
+    },
+    {
+      "name": "El ángel andrógino",
+      "meaning": "La síntesis que supera oposiciones rígidas sin borrar sus diferencias."
+    },
+    {
+      "name": "El sendero hacia la luz",
+      "meaning": "El progreso gradual que emerge de ajustes sostenidos y no de un único salto."
+    },
+    {
+      "name": "El triángulo dentro del cuadrado",
+      "meaning": "La relación entre conciencia, materia y una organización capaz de contener ambas."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "sagittarius"
+    },
+    "numerology": [
+      "fourteen",
+      "integration",
+      "moderation",
+      "synthesis"
+    ]
+  },
+  "canonical": {
+    "core": "La combinación consciente de fuerzas diferentes hasta encontrar una proporción nueva, estable y viva.",
+    "upright": {
+      "keywords": [
+        "balance",
+        "moderation",
+        "integration",
+        "harmony",
+        "healing",
+        "adaptation"
+      ],
+      "meaning": "La situación necesita ajuste, mezcla y cooperación gradual. No se trata de elegir un extremo, sino de crear una tercera forma capaz de contener diferencias sin anularlas.",
+      "opportunity": "Regular ritmos, integrar recursos y construir una solución sostenible mediante pequeñas correcciones.",
+      "warning": "La armonía puede convertirse en evitación del conflicto o diluir diferencias que necesitan ser reconocidas."
+    },
+    "reversed": {
+      "keywords": [
+        "disunion",
+        "imbalance",
+        "competing-interests",
+        "excess",
+        "poor-combination",
+        "fragmentation"
+      ],
+      "meaning": "Las partes no encuentran proporción o compiten por dominar el conjunto. Puede haber mezcla incompatible, exceso, fragmentación o una paz aparente que no integra el conflicto.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "Las partes permanecen separadas y ninguna acepta modificar su forma para crear una síntesis."
+        },
+        {
+          "type": "excess",
+          "text": "El ajuste continuo elimina dirección, intensidad o identidad y produce una solución diluida."
+        },
+        {
+          "type": "internalization",
+          "text": "La integración ocurre dentro, pero aún no se refleja en hábitos, vínculos o estructuras."
+        },
+        {
+          "type": "distortion",
+          "text": "La conciliación encubre una desigualdad o combina elementos que necesitan primero separarse."
+        },
+        {
+          "type": "delay",
+          "text": "La mezcla requiere más tiempo, prueba y regulación antes de estabilizarse."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente reguladora circula entre polos distintos y redistribuye intensidad hasta crear equilibrio dinámico.",
+      "potential": "Sanar fragmentación, combinar capacidades y sostener un cambio gradual.",
+      "tension": "La búsqueda de armonía puede reducir una señal necesaria de conflicto o urgencia.",
+      "vector": {
+        "activation": 0,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 0,
+        "intensity": 3,
+        "rhythm": "gradual",
+        "movement": [
+          "integrate",
+          "balance",
+          "regulate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "Las corrientes dejan de intercambiarse y se acumulan en compartimentos enfrentados.",
+          "potential": "Abrir un canal mínimo de traducción y ajustar una variable cada vez.",
+          "tension": "La separación rígida intensifica incompatibilidad y desgaste.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "integrate"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La regulación absorbe tanta energía que el sistema pierde impulso, diferencia y orientación.",
+          "potential": "Aceptar una dosis de tensión y devolver prioridad a lo esencial.",
+          "tension": "La moderación indiscriminada puede convertirse en neutralización.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": 0,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "regulate",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La combinación produce una apariencia de armonía que no corresponde a la relación real entre las partes.",
+          "potential": "Separar componentes, reconocer asimetrías y recomponer desde condiciones explícitas.",
+          "tension": "La mezcla puede estabilizar un acuerdo inviable o injusto.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "integrate"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "integrator",
+      "stabilizer",
+      "guide"
+    ],
+    "amplifies": [
+      "balance",
+      "healing",
+      "adaptation",
+      "harmony",
+      "synthesis"
+    ],
+    "challenges": [
+      "extremism",
+      "fragmentation",
+      "haste",
+      "incompatibility"
+    ],
+    "resolves": [
+      "competing-interests",
+      "poor-regulation",
+      "divided-system"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

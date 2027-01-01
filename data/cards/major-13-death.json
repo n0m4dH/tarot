@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-13",
+  "order": 13,
+  "slug": "death",
+  "names": {
+    "es": "La Muerte",
+    "en": "Death"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "transformer",
+    "harvester",
+    "threshold",
+    "renewer"
+  ],
+  "themes": [
+    "ending",
+    "transformation",
+    "transition",
+    "renewal",
+    "impermanence",
+    "release",
+    "rebirth"
+  ],
+  "symbols": [
+    {
+      "name": "El jinete esquelético",
+      "meaning": "La transformación impersonal que atraviesa posiciones, identidades y jerarquías."
+    },
+    {
+      "name": "La bandera negra con rosa blanca",
+      "meaning": "La vida que permanece como principio dentro del final y el cambio de forma."
+    },
+    {
+      "name": "Las figuras caídas",
+      "meaning": "La imposibilidad de excluir del cambio a una categoría, poder o etapa vital."
+    },
+    {
+      "name": "El sol entre las torres",
+      "meaning": "La continuidad y renovación que aparecen detrás del cierre visible."
+    },
+    {
+      "name": "El caballo blanco",
+      "meaning": "El movimiento claro e inevitable que conduce de una forma de existencia a otra."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "scorpio"
+    },
+    "numerology": [
+      "thirteen",
+      "ending",
+      "transformation",
+      "renewal"
+    ]
+  },
+  "canonical": {
+    "core": "El final irreversible de una forma que libera materia, identidad y energía para una transformación profunda.",
+    "upright": {
+      "keywords": [
+        "ending",
+        "transformation",
+        "transition",
+        "release",
+        "renewal",
+        "impermanence"
+      ],
+      "meaning": "Una etapa, vínculo, identidad o estructura ha llegado a su límite y necesita terminar para que el proceso continúe bajo otra forma. La carta habla de cambio esencial, no necesariamente de muerte física.",
+      "opportunity": "Cerrar con claridad, elaborar la pérdida y permitir que la energía deje de sostener una forma agotada.",
+      "warning": "Intentar acelerar el renacimiento puede evitar el duelo y reproducir dentro de lo nuevo aquello que no se terminó."
+    },
+    "reversed": {
+      "keywords": [
+        "inertia",
+        "resistance",
+        "lethargy",
+        "petrification",
+        "stagnation",
+        "fear-of-ending"
+      ],
+      "meaning": "El final no puede completarse. La resistencia, la inercia o el apego mantienen activa una forma sin vida y bloquean la transición hacia otra etapa.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El miedo a perder identidad o seguridad impide cerrar una etapa ya terminada."
+        },
+        {
+          "type": "excess",
+          "text": "La necesidad de cortar destruye también elementos que podrían transformarse o conservarse."
+        },
+        {
+          "type": "internalization",
+          "text": "La transformación ocurre en la conciencia antes de que el entorno reconozca el cambio."
+        },
+        {
+          "type": "distortion",
+          "text": "Se presenta como renovación un cambio superficial que mantiene intacto el patrón anterior."
+        },
+        {
+          "type": "delay",
+          "text": "La transición permanece detenida entre un final reconocido y una despedida no realizada."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente profunda descompone una forma agotada y desplaza su energía hacia otro estado.",
+      "potential": "Liberar recursos retenidos, completar un ciclo y permitir una renovación auténtica.",
+      "tension": "La intensidad del final puede activar miedo, negación o deseo de reemplazo inmediato.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": -1,
+        "direction": 1,
+        "intensity": 5,
+        "rhythm": "gradual",
+        "movement": [
+          "transform",
+          "complete"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía permanece adherida a una estructura que ya no puede sostener vida ni desarrollo.",
+          "potential": "Realizar un cierre concreto y reconocer qué identidad se está intentando conservar.",
+          "tension": "La inmovilidad prolonga desgaste, duelo y pérdida de recursos.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "suspended",
+            "movement": [
+              "bind",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La fuerza de corte se expande y busca eliminar todo rastro de la etapa anterior.",
+          "potential": "Distinguir lo que debe terminar de lo que puede ser integrado en la transición.",
+          "tension": "La destrucción indiscriminada puede producir una pérdida mayor que la necesaria.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "complete"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La forma antigua ya ha muerto en el interior, aunque la realidad externa continúe igual.",
+          "potential": "Preparar una expresión segura y coherente del cambio ya ocurrido.",
+          "tension": "La distancia entre transformación interna y vida visible puede volverse insostenible.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "transform",
+              "incubate"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "transformer",
+      "closer",
+      "threshold"
+    ],
+    "amplifies": [
+      "ending",
+      "transformation",
+      "release",
+      "impermanence",
+      "renewal"
+    ],
+    "challenges": [
+      "attachment",
+      "stagnation",
+      "denial",
+      "false-continuity"
+    ],
+    "resolves": [
+      "unfinished-ending",
+      "obsolete-identity",
+      "blocked-transition"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

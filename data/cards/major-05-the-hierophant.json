@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-05",
+  "order": 5,
+  "slug": "the-hierophant",
+  "names": {
+    "es": "El Hierofante",
+    "en": "The Hierophant"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "teacher",
+    "mediator",
+    "initiator",
+    "keeper-of-tradition"
+  ],
+  "themes": [
+    "tradition",
+    "institution",
+    "teaching",
+    "ritual",
+    "belonging",
+    "transmission",
+    "shared-values"
+  ],
+  "symbols": [
+    {
+      "name": "La triple corona",
+      "meaning": "La autoridad que articula varios niveles de doctrina, experiencia y representación."
+    },
+    {
+      "name": "Las llaves cruzadas",
+      "meaning": "El acceso regulado a un conocimiento transmitido mediante una institución o linaje."
+    },
+    {
+      "name": "Las dos figuras arrodilladas",
+      "meaning": "La relación entre enseñanza, aprendizaje, pertenencia y reconocimiento de una autoridad."
+    },
+    {
+      "name": "El gesto de bendición",
+      "meaning": "La distinción entre lo manifiesto y lo reservado, y la transmisión formal de sentido."
+    },
+    {
+      "name": "Los pilares",
+      "meaning": "La estructura institucional que contiene y ordena una tradición compartida."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "taurus"
+    },
+    "numerology": [
+      "five",
+      "mediation",
+      "adaptation",
+      "tradition"
+    ]
+  },
+  "canonical": {
+    "core": "La transmisión de valores, conocimiento y pertenencia mediante una tradición, institución o relación de enseñanza.",
+    "upright": {
+      "keywords": [
+        "tradition",
+        "teaching",
+        "ritual",
+        "institution",
+        "belonging",
+        "guidance"
+      ],
+      "meaning": "La situación se beneficia de un marco compartido, una enseñanza contrastada o una persona capaz de transmitir experiencia. También pregunta qué autoridad se reconoce y por qué.",
+      "opportunity": "Aprender dentro de una tradición, formalizar un compromiso o encontrar lenguaje común para sostener una comunidad.",
+      "warning": "La pertenencia puede exigir conformidad, y la enseñanza puede endurecerse como dogma o dependencia de autoridad."
+    },
+    "reversed": {
+      "keywords": [
+        "dogma",
+        "conformity",
+        "rebellion",
+        "weakness",
+        "overkindness",
+        "misguidance"
+      ],
+      "meaning": "La relación con la tradición se desequilibra: puede existir sometimiento, pérdida de criterio o rechazo automático de todo marco, pero también una apertura hacia valores propios.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "Falta un marco común o una referencia fiable capaz de orientar el aprendizaje."
+        },
+        {
+          "type": "excess",
+          "text": "La norma ocupa el lugar de la experiencia y convierte pertenencia en obediencia."
+        },
+        {
+          "type": "internalization",
+          "text": "La autoridad externa se instala como una voz interior que juzga incluso cuando ya no es útil."
+        },
+        {
+          "type": "distortion",
+          "text": "La enseñanza se utiliza para legitimar jerarquías, dependencia o superioridad moral."
+        },
+        {
+          "type": "release",
+          "text": "La persona recupera criterio propio y conserva de la tradición solo aquello que sigue vivo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente vertical transmite sentido desde un cuerpo de experiencia hacia quienes buscan orientación y pertenencia.",
+      "potential": "Crear continuidad, lenguaje común y aprendizaje acumulativo.",
+      "tension": "El canal puede cerrarse y confundir estabilidad colectiva con uniformidad.",
+      "vector": {
+        "activation": 0,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "slow",
+        "movement": [
+          "transmit",
+          "structure",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La transmisión se interrumpe y deja a la experiencia sin un marco donde ser comprendida o compartida.",
+          "potential": "Encontrar una referencia provisional y contrastable sin entregar el propio criterio.",
+          "tension": "La ausencia de orientación puede aumentar dependencia de voces improvisadas.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La estructura doctrinal se densifica y ocupa todo el espacio interpretativo.",
+          "potential": "Separar principio, costumbre y poder para recuperar una tradición flexible.",
+          "tension": "La obediencia sustituye a la comprensión y penaliza la diferencia.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": 2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "slow",
+            "movement": [
+              "transmit",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "release",
+          "current": "La energía sale de una forma institucional que ya no puede contenerla y busca una relación más directa con el sentido.",
+          "potential": "Construir valores propios sin perder memoria, comunidad ni aprendizaje histórico.",
+          "tension": "La liberación puede convertirse en rechazo indiscriminado o aislamiento.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "reveal",
+              "transform"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "guide",
+      "stabilizer",
+      "threshold"
+    ],
+    "amplifies": [
+      "tradition",
+      "teaching",
+      "belonging",
+      "ritual",
+      "shared-values"
+    ],
+    "challenges": [
+      "individualism",
+      "improvisation",
+      "rebellion",
+      "isolation"
+    ],
+    "resolves": [
+      "lack-of-guidance",
+      "fragmented-values",
+      "absence-of-ritual"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

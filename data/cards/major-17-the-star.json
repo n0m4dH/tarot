@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-17",
+  "order": 17,
+  "slug": "the-star",
+  "names": {
+    "es": "La Estrella",
+    "en": "The Star"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "healer",
+    "beacon",
+    "truth-bearer",
+    "renewer"
+  ],
+  "themes": [
+    "hope",
+    "renewal",
+    "openness",
+    "inspiration",
+    "truth",
+    "generosity",
+    "vulnerability"
+  ],
+  "symbols": [
+    {
+      "name": "La gran estrella y las siete menores",
+      "meaning": "Una orientación central acompañada por múltiples luces que ordenan y amplían la percepción."
+    },
+    {
+      "name": "La figura desnuda",
+      "meaning": "La verdad sin defensa ni artificio, visible en su vulnerabilidad."
+    },
+    {
+      "name": "Las dos jarras",
+      "meaning": "La entrega de recursos vitales tanto al mundo emocional como al terreno material."
+    },
+    {
+      "name": "Un pie en agua y otro en tierra",
+      "meaning": "La conexión entre intuición, cuerpo y realidad concreta."
+    },
+    {
+      "name": "El ave sobre el árbol",
+      "meaning": "La conciencia que encuentra lugar de reposo y perspectiva dentro de un entorno renovado."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "aquarius"
+    },
+    "numerology": [
+      "seventeen",
+      "hope",
+      "renewal",
+      "guidance"
+    ]
+  },
+  "canonical": {
+    "core": "La recuperación de esperanza, verdad y orientación después de una ruptura, mediante apertura y restitución de energía.",
+    "upright": {
+      "keywords": [
+        "hope",
+        "renewal",
+        "inspiration",
+        "openness",
+        "healing",
+        "truth"
+      ],
+      "meaning": "Después de una etapa de pérdida o exposición aparece una corriente de claridad y recuperación. La esperanza no niega lo ocurrido: permite volver a ofrecer energía a la vida.",
+      "opportunity": "Restaurar confianza, mostrarse con honestidad y seguir una orientación sencilla que pueda sostenerse en el tiempo.",
+      "warning": "La apertura necesita límites; la esperanza puede convertirse en idealización o promesa sin condiciones materiales."
+    },
+    "reversed": {
+      "keywords": [
+        "hopelessness",
+        "arrogance",
+        "impotence",
+        "disconnection",
+        "idealization",
+        "depletion"
+      ],
+      "meaning": "La conexión con la esperanza se debilita o se distorsiona. Puede existir agotamiento, pérdida de orientación, idealización excesiva o una imagen de pureza que evita reconocer límites.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La pérdida o el agotamiento impiden percibir recursos y posibilidades todavía presentes."
+        },
+        {
+          "type": "excess",
+          "text": "La confianza se expande como optimismo abstracto y deja de atender realidad, límite o reparación."
+        },
+        {
+          "type": "internalization",
+          "text": "La esperanza existe como una luz privada que aún no puede sostener exposición o entrega."
+        },
+        {
+          "type": "distortion",
+          "text": "La vulnerabilidad se convierte en imagen, superioridad moral o exigencia de transparencia total."
+        },
+        {
+          "type": "delay",
+          "text": "La recuperación necesita más tiempo y reposición antes de poder orientar acciones."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente limpia y suave devuelve energía al campo después de una descarga o pérdida.",
+      "potential": "Restaurar confianza, verdad y capacidad de imaginar futuro sin negar la herida.",
+      "tension": "La apertura puede exponer recursos frágiles antes de que exista suficiente sostén.",
+      "vector": {
+        "activation": 0,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "gradual",
+        "movement": [
+          "restore",
+          "reveal"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de renovación no logra entrar porque el sistema permanece agotado o cerrado.",
+          "potential": "Reconocer una fuente mínima de apoyo y reducir la expectativa de recuperación inmediata.",
+          "tension": "La ausencia de esperanza puede presentarse como certeza sobre el futuro.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "withdraw",
+              "restore"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía esperanzada se expande sin integrar pérdida, límites ni evidencia.",
+          "potential": "Convertir inspiración en una práctica concreta y revisable.",
+          "tension": "La idealización puede producir nueva decepción o exposición innecesaria.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "fast",
+            "movement": [
+              "restore",
+              "advance"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La imagen de claridad y pureza ocupa el lugar de una verdad compleja y vulnerable.",
+          "potential": "Aceptar contradicción, límite y necesidad de protección dentro de la apertura.",
+          "tension": "La superioridad o la apariencia de transparencia pueden aislar y agotar.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "reveal"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "guide",
+      "stabilizer"
+    ],
+    "amplifies": [
+      "hope",
+      "healing",
+      "truth",
+      "inspiration",
+      "openness"
+    ],
+    "challenges": [
+      "despair",
+      "cynicism",
+      "concealment",
+      "depletion"
+    ],
+    "resolves": [
+      "loss-of-hope",
+      "post-crisis-exhaustion",
+      "lack-of-orientation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

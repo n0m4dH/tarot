@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-03",
+  "order": 3,
+  "slug": "the-empress",
+  "names": {
+    "es": "La Emperatriz",
+    "en": "The Empress"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "mother",
+    "creator",
+    "nurturer",
+    "sovereign-of-life"
+  ],
+  "themes": [
+    "fertility",
+    "growth",
+    "embodiment",
+    "abundance",
+    "care",
+    "creativity",
+    "sensuality"
+  ],
+  "symbols": [
+    {
+      "name": "La corona de doce estrellas",
+      "meaning": "La conexión entre los ciclos amplios y la capacidad de dar forma concreta a la vida."
+    },
+    {
+      "name": "El escudo de Venus",
+      "meaning": "El principio de atracción, vínculo, belleza y fecundidad."
+    },
+    {
+      "name": "El campo de trigo",
+      "meaning": "La abundancia que surge de cuidar procesos durante el tiempo necesario."
+    },
+    {
+      "name": "La corriente de agua",
+      "meaning": "La emoción y la vitalidad que alimentan el crecimiento visible."
+    },
+    {
+      "name": "El cetro con el globo",
+      "meaning": "La soberanía ejercida mediante creación, acogida y presencia encarnada."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "venus"
+    },
+    "numerology": [
+      "three",
+      "creation",
+      "growth",
+      "expression"
+    ]
+  },
+  "canonical": {
+    "core": "La vida que adquiere forma y crece cuando recibe cuerpo, tiempo, cuidado y condiciones fértiles.",
+    "upright": {
+      "keywords": [
+        "fertility",
+        "abundance",
+        "creativity",
+        "care",
+        "growth",
+        "embodiment"
+      ],
+      "meaning": "Una situación puede desarrollarse mediante nutrición, presencia y continuidad. La carta favorece crear, cuidar y permitir que algo pase de posibilidad a organismo vivo.",
+      "opportunity": "Dar cuerpo a una idea o vínculo, atender sus necesidades reales y disfrutar del proceso de crecimiento.",
+      "warning": "Cuidar no significa absorberlo todo; la abundancia puede transformarse en sobreprotección, dependencia o exceso."
+    },
+    "reversed": {
+      "keywords": [
+        "creative-block",
+        "overprotection",
+        "dependence",
+        "neglect",
+        "vacillation",
+        "disembodiment"
+      ],
+      "meaning": "El crecimiento pierde condiciones de sostén o se deforma por exceso de cuidado, desconexión corporal o dificultad para decidir qué merece ser alimentado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La creatividad o la vitalidad no encuentran un medio seguro donde desarrollarse."
+        },
+        {
+          "type": "excess",
+          "text": "El cuidado ocupa todo el espacio e impide autonomía, límite y diferenciación."
+        },
+        {
+          "type": "internalization",
+          "text": "La capacidad creadora permanece como deseo íntimo sin recibir tiempo, materia o atención."
+        },
+        {
+          "type": "distortion",
+          "text": "La abundancia se confunde con acumulación o la entrega con abandono de las propias necesidades."
+        },
+        {
+          "type": "release",
+          "text": "Una verdad se hace visible y permite abandonar una forma de cuidado que ya no nutre."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente cálida y expansiva reúne recursos, cuerpo y afecto alrededor de un proceso de crecimiento.",
+      "potential": "Convertir una posibilidad en algo habitable, fértil y sostenible mediante atención continuada.",
+      "tension": "La expansión puede invadir límites o mantener dependencias bajo la apariencia de protección.",
+      "vector": {
+        "activation": 1,
+        "expansion": 2,
+        "stability": 1,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "nurture",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía fértil no encuentra suelo, tiempo o permiso para desarrollarse.",
+          "potential": "Identificar una necesidad concreta y reconstruir las condiciones mínimas de nutrición.",
+          "tension": "La falta de sostén puede sentirse como esterilidad personal cuando en realidad es ambiental.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "incubate"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía nutritiva se expande sin límite y rodea al proceso hasta impedirle respirar por sí mismo.",
+          "potential": "Introducir separación, reciprocidad y autonomía dentro del cuidado.",
+          "tension": "La protección puede convertirse en control afectivo o agotamiento.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "gradual",
+            "movement": [
+              "nurture",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "release",
+          "current": "Una forma antigua de cuidado se abre y deja escapar una verdad que había quedado contenida.",
+          "potential": "Redistribuir energía hacia aquello que sí puede crecer y devolver presencia al propio cuerpo.",
+          "tension": "La liberación puede vivirse inicialmente como pérdida de identidad o de función.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "reveal",
+              "transform"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "stabilizer",
+      "integrator"
+    ],
+    "amplifies": [
+      "growth",
+      "abundance",
+      "creativity",
+      "care",
+      "embodiment"
+    ],
+    "challenges": [
+      "scarcity",
+      "neglect",
+      "disembodiment",
+      "isolation"
+    ],
+    "resolves": [
+      "creative-block",
+      "lack-of-support",
+      "emotional-dryness"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

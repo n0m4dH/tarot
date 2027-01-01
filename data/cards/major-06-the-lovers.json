@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-06",
+  "order": 6,
+  "slug": "the-lovers",
+  "names": {
+    "es": "Los Enamorados",
+    "en": "The Lovers"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "partners",
+    "chooser",
+    "witness",
+    "union"
+  ],
+  "themes": [
+    "love",
+    "choice",
+    "alignment",
+    "relationship",
+    "desire",
+    "reciprocity",
+    "values"
+  ],
+  "symbols": [
+    {
+      "name": "La pareja desnuda",
+      "meaning": "La posibilidad de mostrarse sin máscara y construir vínculo desde reconocimiento mutuo."
+    },
+    {
+      "name": "La figura alada",
+      "meaning": "Una dimensión de sentido que supera la atracción inmediata y observa la alianza."
+    },
+    {
+      "name": "Los dos árboles",
+      "meaning": "La tensión entre vida, conocimiento, deseo y consecuencias."
+    },
+    {
+      "name": "La serpiente",
+      "meaning": "La atracción hacia una experiencia que transforma la conciencia y exige elección."
+    },
+    {
+      "name": "El sol y la montaña",
+      "meaning": "La claridad del vínculo y la dificultad real que debe atravesarse para sostenerlo."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "gemini"
+    },
+    "numerology": [
+      "six",
+      "relationship",
+      "choice",
+      "integration"
+    ]
+  },
+  "canonical": {
+    "core": "La elección de vincularse desde valores compatibles, aceptando que toda unión transforma y excluye otras posibilidades.",
+    "upright": {
+      "keywords": [
+        "love",
+        "choice",
+        "alignment",
+        "reciprocity",
+        "attraction",
+        "union"
+      ],
+      "meaning": "La situación exige una elección relacional y ética, no solo una preferencia. Existe potencial de unión cuando deseo, valores y responsabilidad pueden reconocerse mutuamente.",
+      "opportunity": "Elegir con presencia, expresar lo verdadero y construir una alianza donde la diferencia no destruya la reciprocidad.",
+      "warning": "La atracción puede ocultar incompatibilidades o convertir la decisión en dependencia de aprobación."
+    },
+    "reversed": {
+      "keywords": [
+        "misalignment",
+        "conflict",
+        "failed-choice",
+        "dependency",
+        "disharmony",
+        "avoidance"
+      ],
+      "meaning": "Deseo, valores y acción dejan de apuntar en la misma dirección. La relación puede fragmentarse por contradicción, falta de elección o intento de conservar posibilidades incompatibles.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El miedo a perder una opción impide elegir y mantiene el vínculo en suspensión."
+        },
+        {
+          "type": "excess",
+          "text": "La unión absorbe la autonomía y convierte atracción en fusión o dependencia."
+        },
+        {
+          "type": "internalization",
+          "text": "El conflicto relacional refleja una división interna entre deseo, valores y responsabilidad."
+        },
+        {
+          "type": "distortion",
+          "text": "La conexión se sostiene mediante idealización, ocultación o acuerdos que ninguna parte puede cumplir."
+        },
+        {
+          "type": "delay",
+          "text": "Una conversación o decisión necesaria se aplaza mientras aumenta la distancia entre las partes."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Dos corrientes diferenciadas se aproximan y crean un campo común que exige elección, transparencia y reciprocidad.",
+      "potential": "Integrar deseo y valores en una alianza capaz de aumentar la capacidad de ambas partes.",
+      "tension": "La intensidad del vínculo puede borrar límites o delegar en la otra parte una decisión propia.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 0,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "choose",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "Las corrientes se atraen pero no logran formar una dirección compartida.",
+          "potential": "Nombrar la decisión evitada y diferenciar deseo, miedo y compromiso.",
+          "tension": "La indecisión prolonga una unión ambigua que consume energía sin transformarla.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "choose"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía relacional se expande hasta absorber espacio, identidad y criterio propio.",
+          "potential": "Restablecer diferencia y convertir fusión en reciprocidad.",
+          "tension": "La necesidad de unión puede sostener dependencia, control o renuncia personal.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 5,
+            "rhythm": "fast",
+            "movement": [
+              "integrate",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La imagen del vínculo y su realidad circulan en direcciones distintas.",
+          "potential": "Alinear palabra, deseo, límites y consecuencias observables.",
+          "tension": "La idealización o el ocultamiento pueden hacer parecer armónico lo que está fracturado.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "choose"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "mirror",
+      "integrator",
+      "threshold",
+      "guide"
+    ],
+    "amplifies": [
+      "love",
+      "choice",
+      "reciprocity",
+      "alignment",
+      "relationship"
+    ],
+    "challenges": [
+      "isolation",
+      "indecision",
+      "incompatibility",
+      "self-deception"
+    ],
+    "resolves": [
+      "relational-distance",
+      "unspoken-choice",
+      "value-conflict"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

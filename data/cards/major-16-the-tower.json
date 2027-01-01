@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-16",
+  "order": 16,
+  "slug": "the-tower",
+  "names": {
+    "es": "La Torre",
+    "en": "The Tower"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "disruptor",
+    "truth-breaker",
+    "liberator",
+    "destroyer-of-forms"
+  ],
+  "themes": [
+    "rupture",
+    "collapse",
+    "revelation",
+    "upheaval",
+    "false-structure",
+    "shock",
+    "liberation"
+  ],
+  "symbols": [
+    {
+      "name": "El rayo",
+      "meaning": "La irrupción de una verdad o fuerza que atraviesa una estructura sin seguir sus canales."
+    },
+    {
+      "name": "La corona expulsada",
+      "meaning": "La caída de una autoridad, certeza o identidad que se consideraba superior e intocable."
+    },
+    {
+      "name": "Las figuras que caen",
+      "meaning": "El impacto humano y material de una estructura que pierde súbitamente su capacidad de sostén."
+    },
+    {
+      "name": "La torre aislada",
+      "meaning": "Una construcción rígida separada del terreno vivo y vulnerable a su propia falsedad."
+    },
+    {
+      "name": "Las llamas",
+      "meaning": "La energía liberada cuando un sistema cerrado se rompe."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "mars"
+    },
+    "numerology": [
+      "sixteen",
+      "rupture",
+      "revelation",
+      "collapse"
+    ]
+  },
+  "canonical": {
+    "core": "La ruptura súbita de una estructura falsa, agotada o incapaz de contener la realidad que pretendía organizar.",
+    "upright": {
+      "keywords": [
+        "rupture",
+        "collapse",
+        "shock",
+        "revelation",
+        "upheaval",
+        "liberation"
+      ],
+      "meaning": "Una certeza, institución, vínculo o identidad pierde su forma de manera intensa. El acontecimiento revela una inestabilidad previa y libera una verdad que ya no podía mantenerse dentro.",
+      "opportunity": "Reconocer qué ha quedado expuesto, proteger lo esencial y reconstruir desde fundamentos más reales.",
+      "warning": "La revelación no elimina el daño. Es necesario atender pérdidas, seguridad y consecuencias antes de convertir la crisis en relato de crecimiento."
+    },
+    "reversed": {
+      "keywords": [
+        "oppression",
+        "delayed-collapse",
+        "internal-crisis",
+        "containment",
+        "tyranny",
+        "fear-of-change"
+      ],
+      "meaning": "La ruptura se contiene, se interioriza o se aplaza. La estructura puede seguir en pie mediante presión y control, aunque la inestabilidad continúe acumulándose.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El miedo al colapso mantiene una estructura inviable mediante reparaciones temporales."
+        },
+        {
+          "type": "excess",
+          "text": "La fuerza destructiva se expande y derriba también aquello que podía protegerse o repararse."
+        },
+        {
+          "type": "internalization",
+          "text": "La torre cae dentro como crisis de identidad, creencia o sentido sin expresión externa inmediata."
+        },
+        {
+          "type": "distortion",
+          "text": "La opresión se presenta como estabilidad necesaria y convierte el encierro en protección."
+        },
+        {
+          "type": "delay",
+          "text": "La ruptura inevitable se aplaza mientras aumenta la presión acumulada."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una descarga abrupta atraviesa el campo, rompe una estructura cerrada y libera energía retenida.",
+      "potential": "Revelar la falsedad, terminar una arquitectura inviable y abrir espacio para una reconstrucción real.",
+      "tension": "La violencia del cambio puede superar capacidad de regulación, seguridad y elaboración.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": -2,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "disrupt",
+          "reveal"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La descarga queda contenida dentro de una estructura agrietada que consume energía para no caer.",
+          "potential": "Realizar una salida o desmontaje controlado antes de que la presión decida el momento.",
+          "tension": "La contención prolongada aumenta fragilidad y vigilancia.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "suspended",
+            "movement": [
+              "bind",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La ruptura se propaga sin discriminación y convierte liberación en devastación.",
+          "potential": "Delimitar el daño, preservar recursos y detener la cadena de reacción.",
+          "tension": "La intensidad puede producir nuevas estructuras defensivas tan rígidas como la anterior.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "complete"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La arquitectura simbólica se derrumba dentro mientras el exterior conserva apariencia de continuidad.",
+          "potential": "Nombrar la crisis, buscar sostén y permitir que la nueva comprensión modifique la vida visible.",
+          "tension": "La discrepancia entre interior y exterior puede generar aislamiento y sobrecarga.",
+          "vector": {
+            "activation": 0,
+            "expansion": -1,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "incubate"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "transformer",
+      "threshold",
+      "closer"
+    ],
+    "amplifies": [
+      "rupture",
+      "truth",
+      "shock",
+      "liberation",
+      "collapse"
+    ],
+    "challenges": [
+      "false-stability",
+      "denial",
+      "rigidity",
+      "oppression"
+    ],
+    "resolves": [
+      "unsustainable-structure",
+      "hidden-falsehood",
+      "blocked-revelation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

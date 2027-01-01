@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-02",
+  "order": 2,
+  "slug": "the-high-priestess",
+  "names": {
+    "es": "La Sacerdotisa",
+    "en": "The High Priestess"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "oracle",
+    "guardian",
+    "contemplative",
+    "keeper-of-mystery"
+  ],
+  "themes": [
+    "intuition",
+    "silence",
+    "hidden-knowledge",
+    "receptivity",
+    "discernment",
+    "patience"
+  ],
+  "symbols": [
+    {
+      "name": "Los pilares blanco y negro",
+      "meaning": "La polaridad que delimita el umbral entre lo visible y lo oculto sin reducirlo a una sola respuesta."
+    },
+    {
+      "name": "El velo con palmas y granadas",
+      "meaning": "La frontera fértil que protege un conocimiento todavía no disponible para la exposición directa."
+    },
+    {
+      "name": "El rollo parcialmente cubierto",
+      "meaning": "La ley o conocimiento que puede leerse solo en parte y exige interpretación."
+    },
+    {
+      "name": "La luna creciente",
+      "meaning": "La percepción cíclica, indirecta y receptiva que madura antes de manifestarse."
+    },
+    {
+      "name": "El manto fluido",
+      "meaning": "La continuidad entre conciencia, emoción e intuición."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "moon"
+    },
+    "numerology": [
+      "two",
+      "polarity",
+      "reflection",
+      "receptivity"
+    ]
+  },
+  "canonical": {
+    "core": "El conocimiento interior que permanece en silencio hasta que existe suficiente receptividad para reconocerlo.",
+    "upright": {
+      "keywords": [
+        "intuition",
+        "mystery",
+        "silence",
+        "wisdom",
+        "receptivity",
+        "discernment"
+      ],
+      "meaning": "Hay información relevante que aún no se presenta de forma directa. La carta pide observar, escuchar y permitir que el sentido madure antes de actuar o revelar.",
+      "opportunity": "Acceder a una comprensión más profunda mediante silencio, estudio, intuición y atención a lo que permanece entre líneas.",
+      "warning": "El silencio puede convertirse en evasión, secretismo o pasividad si nunca encuentra una forma de contraste y expresión."
+    },
+    "reversed": {
+      "keywords": [
+        "surface-knowledge",
+        "conceit",
+        "projection",
+        "secrecy",
+        "disconnection",
+        "impatience"
+      ],
+      "meaning": "La relación con el conocimiento interior se bloquea o se distorsiona. Una impresión parcial puede confundirse con certeza, o el silencio utilizarse para ocultar lo que necesita ser nombrado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "El ruido, la prisa o la desconfianza impiden escuchar una percepción que ya está presente."
+        },
+        {
+          "type": "excess",
+          "text": "La reserva se convierte en aislamiento, inaccesibilidad o acumulación de secretos."
+        },
+        {
+          "type": "internalization",
+          "text": "La comprensión existe, pero todavía no dispone de lenguaje para ser compartida."
+        },
+        {
+          "type": "distortion",
+          "text": "El deseo, el miedo o la proyección se presentan como si fueran intuición."
+        },
+        {
+          "type": "delay",
+          "text": "La espera continúa después de que ya existe información suficiente para responder."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente receptiva concentra la atención hacia el interior y hace perceptibles señales sutiles que la actividad ordinaria oculta.",
+      "potential": "Madurar una comprensión que no necesita ser forzada y reconocer el momento adecuado para revelarla.",
+      "tension": "La profundidad puede cerrarse sobre sí misma y perder contacto con la comprobación externa.",
+      "vector": {
+        "activation": -1,
+        "expansion": 0,
+        "stability": 1,
+        "direction": -2,
+        "intensity": 3,
+        "rhythm": "slow",
+        "movement": [
+          "incubate",
+          "reveal"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La señal interior queda cubierta por ruido, urgencia o desconexión emocional.",
+          "potential": "Reducir estímulos y distinguir una percepción concreta de la masa de pensamientos.",
+          "tension": "La falta de acceso interno favorece decisiones reactivas o dependientes de autoridad externa.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía se repliega hasta convertir la protección del misterio en cierre y separación.",
+          "potential": "Abrir una vía segura de comunicación sin exponer más de lo necesario.",
+          "tension": "El secreto puede acumular poder, distancia y malentendidos.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "bind",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "Las imágenes internas se intensifican sin suficiente contraste con la realidad.",
+          "potential": "Examinar la intuición mediante hechos, tiempo y perspectivas alternativas.",
+          "tension": "La proyección puede parecer revelación y orientar el conjunto hacia una falsa certeza.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "obscure",
+              "incubate"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "guide",
+      "mirror",
+      "threshold",
+      "stabilizer"
+    ],
+    "amplifies": [
+      "intuition",
+      "mystery",
+      "receptivity",
+      "silence",
+      "discernment"
+    ],
+    "challenges": [
+      "haste",
+      "exposure",
+      "superficiality",
+      "certainty"
+    ],
+    "resolves": [
+      "noise",
+      "overactivity",
+      "premature-action"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}

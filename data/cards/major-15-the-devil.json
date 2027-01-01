@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-15",
+  "order": 15,
+  "slug": "the-devil",
+  "names": {
+    "es": "El Diablo",
+    "en": "The Devil"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "tempter",
+    "shadow",
+    "binder",
+    "material-master"
+  ],
+  "themes": [
+    "bondage",
+    "desire",
+    "compulsion",
+    "materialism",
+    "shadow",
+    "power",
+    "dependency"
+  ],
+  "symbols": [
+    {
+      "name": "La figura cornuda",
+      "meaning": "La potencia instintiva y material elevada a una posición de dominio."
+    },
+    {
+      "name": "El pentagrama invertido",
+      "meaning": "La subordinación de conciencia y criterio a impulsos, materia o poder."
+    },
+    {
+      "name": "Las cadenas",
+      "meaning": "Los vínculos de dependencia que parecen inevitables aunque conservan margen de reconocimiento y liberación."
+    },
+    {
+      "name": "La antorcha invertida",
+      "meaning": "La energía dirigida hacia la densidad, el consumo o la reproducción del sometimiento."
+    },
+    {
+      "name": "Las figuras con rasgos animales",
+      "meaning": "La inteligencia humana atrapada en patrones que se presentan como naturaleza inevitable."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "sign",
+      "value": "capricorn"
+    },
+    "numerology": [
+      "fifteen",
+      "bondage",
+      "shadow",
+      "material-force"
+    ]
+  },
+  "canonical": {
+    "core": "La fuerza de deseo, miedo o poder que se convierte en atadura cuando deja de ser reconocida como relación modificable.",
+    "upright": {
+      "keywords": [
+        "bondage",
+        "compulsion",
+        "desire",
+        "materialism",
+        "dependency",
+        "shadow"
+      ],
+      "meaning": "Una dinámica intensa ejerce poder sobre la situación: deseo, miedo, hábito, deuda, dependencia o beneficio material. La cadena se fortalece cuando se interpreta como destino inevitable.",
+      "opportunity": "Hacer visible la atadura, reconocer la propia participación y recuperar capacidad de elección sobre el deseo y el poder.",
+      "warning": "Negar la intensidad del vínculo o moralizarlo sin comprenderlo puede aumentar su control."
+    },
+    "reversed": {
+      "keywords": [
+        "release",
+        "blindness",
+        "weakness",
+        "denial",
+        "relapse",
+        "disempowerment"
+      ],
+      "meaning": "La atadura puede comenzar a aflojarse, pero también puede permanecer oculta bajo negación, debilidad o una sensación de impotencia que impide actuar.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La persona no reconoce margen de elección y experimenta la cadena como fatalidad absoluta."
+        },
+        {
+          "type": "excess",
+          "text": "El deseo, el control o la compulsión intensifican el vínculo y reducen otras áreas de vida."
+        },
+        {
+          "type": "internalization",
+          "text": "La figura de dominio se instala dentro como vergüenza, autocastigo o mandato."
+        },
+        {
+          "type": "distortion",
+          "text": "La dependencia se presenta como libertad, necesidad natural o prueba de poder."
+        },
+        {
+          "type": "release",
+          "text": "La atadura se hace visible y comienza a perder fuerza mediante límite, apoyo y responsabilidad."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente densa concentra deseo y poder alrededor de un vínculo que restringe alternativas.",
+      "potential": "Convertir compulsión inconsciente en conciencia de necesidad, límite y elección.",
+      "tension": "La intensidad produce recompensa inmediata y refuerza la idea de que no existe salida.",
+      "vector": {
+        "activation": 2,
+        "expansion": -1,
+        "stability": -1,
+        "direction": 0,
+        "intensity": 5,
+        "rhythm": "fast",
+        "movement": [
+          "bind",
+          "direct"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía permanece inmovilizada dentro de una relación de impotencia y ceguera.",
+          "potential": "Localizar un margen mínimo de acción y una fuente externa de apoyo.",
+          "tension": "La convicción de no poder elegir reproduce la atadura.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "suspended",
+            "movement": [
+              "bind",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La compulsión acelera y demanda más intensidad para producir el mismo efecto.",
+          "potential": "Interrumpir el circuito, reducir acceso al refuerzo y restaurar límites materiales.",
+          "tension": "La escalada puede aumentar daño, dependencia y pérdida de autonomía.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "bind",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "release",
+          "current": "La cadena pierde tensión porque la dinámica ya puede ser observada y nombrada.",
+          "potential": "Recuperar energía, responsabilidad y alternativas sin negar el deseo que originó el vínculo.",
+          "tension": "La liberación inicial puede activar vacío, recaída o nostalgia de la intensidad.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "transform",
+              "reveal"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "amplifier",
+      "mirror",
+      "threshold"
+    ],
+    "amplifies": [
+      "desire",
+      "power",
+      "dependency",
+      "compulsion",
+      "material-force"
+    ],
+    "challenges": [
+      "freedom",
+      "awareness",
+      "boundary",
+      "self-direction"
+    ],
+    "resolves": [
+      "denied-desire",
+      "hidden-dependency",
+      "unseen-power"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Pendiente de validación editorial."
+  }
+}
