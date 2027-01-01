@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "latin-cross-five",
+  "name": "Cruz latina de cinco cartas",
+  "description": "Tirada manual para relacionar presente, pasado cercano, futuro cercano, entorno y dirección del foco.",
+  "positions": [
+    {
+      "id": "current",
+      "number": 1,
+      "label": "Momento actual",
+      "shortLabel": "Presente",
+      "description": "Núcleo de la situación",
+      "area": "current",
+      "canonicalLead": "En el momento actual",
+      "energeticLead": "En el núcleo del campo",
+      "reversedPreference": ["blockage", "distortion", "internalization", "excess", "delay", "release"]
+    },
+    {
+      "id": "recent-past",
+      "number": 2,
+      "label": "Pasado cercano",
+      "shortLabel": "Pasado",
+      "description": "Origen o corriente de arrastre",
+      "area": "past",
+      "canonicalLead": "En el pasado cercano",
+      "energeticLead": "Como corriente de arrastre",
+      "reversedPreference": ["internalization", "delay", "release", "distortion", "blockage", "excess"]
+    },
+    {
+      "id": "near-future",
+      "number": 3,
+      "label": "Futuro cercano",
+      "shortLabel": "Futuro",
+      "description": "Tendencia que comienza a manifestarse",
+      "area": "future",
+      "canonicalLead": "En el futuro cercano",
+      "energeticLead": "Como corriente emergente",
+      "reversedPreference": ["delay", "blockage", "release", "excess", "distortion", "internalization"]
+    },
+    {
+      "id": "environment",
+      "number": 4,
+      "label": "Entorno",
+      "shortLabel": "Entorno",
+      "description": "Condiciones que rodean el proceso",
+      "area": "environment",
+      "canonicalLead": "En el entorno donde se desarrolla todo",
+      "energeticLead": "En las condiciones que rodean la tirada",
+      "reversedPreference": ["excess", "distortion", "blockage", "release", "delay", "internalization"]
+    },
+    {
+      "id": "focus",
+      "number": 5,
+      "label": "Dirección del foco",
+      "shortLabel": "Foco",
+      "description": "Hacia dónde orientar la atención",
+      "area": "focus",
+      "canonicalLead": "Para dirigir el foco",
+      "energeticLead": "Como vector de orientación",
+      "reversedPreference": ["release", "blockage", "internalization", "distortion", "delay", "excess"]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "recent-past",
+      "to": "current",
+      "label": "pasado → presente"
+    },
+    {
+      "from": "current",
+      "to": "near-future",
+      "label": "presente → futuro"
+    },
+    {
+      "from": "environment",
+      "to": "current",
+      "label": "entorno ↔ presente"
+    },
+    {
+      "from": "current",
+      "to": "focus",
+      "label": "presente → foco"
+    }
+  ]
+}
+

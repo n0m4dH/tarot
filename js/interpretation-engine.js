@@ -1,0 +1,296 @@
+const AXES = ["activation", "expansion", "stability", "direction"];
+
+const MOVEMENT_LABELS = {
+  initiate: "inicio",
+  direct: "dirección",
+  incubate: "incubación",
+  nurture: "crecimiento",
+  structure: "estructuración",
+  transmit: "transmisión",
+  choose: "elección",
+  advance: "avance",
+  regulate: "regulación",
+  withdraw: "retirada",
+  change: "cambio",
+  balance: "equilibrio",
+  suspend: "suspensión",
+  transform: "transformación",
+  integrate: "integración",
+  bind: "vinculación",
+  disrupt: "ruptura",
+  restore: "restauración",
+  obscure: "ocultación",
+  reveal: "revelación",
+  awaken: "despertar",
+  complete: "culminación"
+};
+
+const ORIENTATION_LABELS = {
+  upright: "derecha",
+  reversed: "invertida"
+};
+
+function unique(values) {
+  return [...new Set(values)];
+}
+
+function intersection(left = [], right = []) {
+  const rightSet = new Set(right);
+  return unique(left.filter((item) => rightSet.has(item)));
+}
+
+function lowerFirst(text = "") {
+  return text ? text.charAt(0).toLocaleLowerCase("es") + text.slice(1) : "";
+}
+
+function average(values) {
+  return values.reduce((total, value) => total + value, 0) / values.length;
+}
+
+function rounded(value) {
+  return Math.round(value * 10) / 10;
+}
+
+function orientationFor(card, orientation, position) {
+  if (orientation === "upright") {
+    return {
+      orientation,
+      orientationLabel: ORIENTATION_LABELS[orientation],
+      mode: null,
+      canonical: card.canonical.upright,
+      canonicalMode: null,
+      energetic: card.energetic.upright
+    };
+  }
+
+  const profiles = card.energetic.reversed.profiles;
+  const preferred = position.reversedPreference || [];
+  const energetic = preferred
+    .map((mode) => profiles.find((profile) => profile.mode === mode))
+    .find(Boolean) || profiles[0];
+  const canonicalMode = card.canonical.reversed.modes.find((mode) => mode.type === energetic.mode)
+    || card.canonical.reversed.modes[0];
+
+  return {
+    orientation,
+    orientationLabel: ORIENTATION_LABELS[orientation],
+    mode: energetic.mode,
+    canonical: card.canonical.reversed,
+    canonicalMode,
+    energetic
+  };
+}
+
+function prepareEntries(cards, spread, selections) {
+  const cardMap = new Map(cards.map((card) => [card.id, card]));
+  const selectionMap = new Map(selections.map((selection) => [selection.positionId, selection]));
+  const usedCards = selections.map((selection) => selection.cardId).filter(Boolean);
+
+  if (usedCards.length !== spread.positions.length) {
+    throw new Error("Selecciona una carta para cada una de las cinco posiciones.");
+  }
+
+  if (new Set(usedCards).size !== usedCards.length) {
+    throw new Error("Una misma carta no puede ocupar dos posiciones en la tirada.");
+  }
+
+  return spread.positions.map((position) => {
+    const selection = selectionMap.get(position.id);
+    const card = cardMap.get(selection?.cardId);
+    if (!selection || !card) {
+      throw new Error(`No se ha podido resolver la posición «${position.label}».`);
+    }
+    if (!ORIENTATION_LABELS[selection.orientation]) {
+      throw new Error("La orientación de una carta no es válida.");
+    }
+    return {
+      position,
+      card,
+      ...orientationFor(card, selection.orientation, position)
+    };
+  });
+}
+
+function relationBetween(left, right, label) {
+  const sharedThemes = intersection(left.card.themes, right.card.themes);
+  const support = unique([
+    ...intersection(left.card.combination.amplifies, right.card.themes),
+    ...intersection(right.card.combination.amplifies, left.card.themes)
+  ]);
+  const friction = unique([
+    ...intersection(left.card.combination.challenges, right.card.themes),
+    ...intersection(right.card.combination.challenges, left.card.themes)
+  ]);
+  const distance = AXES.reduce((total, axis) => (
+    total + Math.abs(left.energetic.vector[axis] - right.energetic.vector[axis])
+  ), 0);
+
+  let type = "transition";
+  if (friction.length > 0 || distance >= 6) type = "tension";
+  else if (sharedThemes.length + support.length >= 2) type = "reinforcement";
+
+  const pair = `${left.card.names.es} y ${right.card.names.es}`;
+  const messages = {
+    reinforcement: `${pair} trabajan en una dirección compatible y refuerzan la continuidad del eje ${label}.`,
+    tension: `${pair} introducen un contraste significativo en el eje ${label}; conviene sostener ambas fuerzas sin interpretar una como simple anulación de la otra.`,
+    transition: `${pair} forman un puente en el eje ${label}: el significado cambia de forma al pasar de una posición a la siguiente.`
+  };
+
+  return { type, label, message: messages[type], sharedThemes, support, friction, distance };
+}
+
+function buildRelations(entries, spread) {
+  const entryMap = new Map(entries.map((entry) => [entry.position.id, entry]));
+  return spread.relationships.map((relationship) => relationBetween(
+    entryMap.get(relationship.from),
+    entryMap.get(relationship.to),
+    relationship.label
+  ));
+}
+
+function aggregateEnergy(entries) {
+  const vector = Object.fromEntries(AXES.map((axis) => [
+    axis,
+    rounded(average(entries.map((entry) => entry.energetic.vector[axis])))
+  ]));
+  vector.intensity = rounded(average(entries.map((entry) => entry.energetic.vector.intensity)));
+
+  const movementCounts = new Map();
+  for (const entry of entries) {
+    for (const movement of entry.energetic.vector.movement) {
+      movementCounts.set(movement, (movementCounts.get(movement) || 0) + 1);
+    }
+  }
+  const movements = [...movementCounts.entries()]
+    .sort((left, right) => right[1] - left[1] || left[0].localeCompare(right[0]))
+    .slice(0, 2)
+    .map(([movement]) => movement);
+
+  return { vector, movements };
+}
+
+function activationLabel(value) {
+  if (value >= 0.75) return "activa e impulsora";
+  if (value <= -0.75) return "receptiva y contenida";
+  return "regulada entre acción y espera";
+}
+
+function expansionLabel(value) {
+  if (value >= 0.75) return "expansiva";
+  if (value <= -0.75) return "contractiva";
+  return "concentrada";
+}
+
+function stabilityLabel(value) {
+  if (value >= 0.75) return "estable";
+  if (value <= -0.75) return "volátil";
+  return "en transición";
+}
+
+function directionLabel(value) {
+  if (value >= 0.75) return "orientada hacia el exterior";
+  if (value <= -0.75) return "orientada hacia el interior";
+  return "de dirección relacional";
+}
+
+function intensityLabel(value) {
+  if (value >= 4.3) return "muy alta";
+  if (value >= 3.4) return "alta";
+  if (value >= 2.5) return "media";
+  return "suave";
+}
+
+function positionCanonical(entry) {
+  if (entry.orientation === "upright") {
+    return {
+      number: entry.position.number,
+      position: entry.position.label,
+      card: entry.card.names.es,
+      orientation: entry.orientationLabel,
+      text: `${entry.position.canonicalLead}, ${lowerFirst(entry.canonical.meaning)}`,
+      detail: `Oportunidad: ${entry.canonical.opportunity} Advertencia: ${entry.canonical.warning}`
+    };
+  }
+
+  return {
+    number: entry.position.number,
+    position: entry.position.label,
+    card: entry.card.names.es,
+    orientation: entry.orientationLabel,
+    text: `${entry.position.canonicalLead}, ${lowerFirst(entry.canonical.meaning)}`,
+    detail: `La inversión se expresa aquí como ${entry.mode}: ${lowerFirst(entry.canonicalMode.text)}`
+  };
+}
+
+function positionEnergetic(entry) {
+  return {
+    number: entry.position.number,
+    position: entry.position.label,
+    card: entry.card.names.es,
+    orientation: entry.orientationLabel,
+    text: `${entry.position.energeticLead}, ${lowerFirst(entry.energetic.current)}`,
+    detail: `Potencial: ${entry.energetic.potential} Tensión: ${entry.energetic.tension}`
+  };
+}
+
+function buildCanonical(entries, relations) {
+  const byPosition = new Map(entries.map((entry) => [entry.position.id, entry]));
+  const current = byPosition.get("current");
+  const past = byPosition.get("recent-past");
+  const future = byPosition.get("near-future");
+  const environment = byPosition.get("environment");
+  const focus = byPosition.get("focus");
+
+  return {
+    title: `La tirada se organiza alrededor de ${current.card.names.es}`,
+    summary: `${current.card.canonical.core} El recorrido va de ${past.card.names.es} a ${future.card.names.es}; ${environment.card.names.es} define las condiciones del proceso y ${focus.card.names.es} señala dónde conviene colocar la atención.`,
+    positions: entries.map(positionCanonical),
+    relations,
+    focus: focus.orientation === "upright"
+      ? focus.canonical.opportunity
+      : focus.energetic.potential
+  };
+}
+
+function buildEnergetic(entries) {
+  const aggregate = aggregateEnergy(entries);
+  const vector = aggregate.vector;
+  const focus = entries.find((entry) => entry.position.id === "focus");
+  const movementText = aggregate.movements.map((movement) => MOVEMENT_LABELS[movement] || movement).join(" e ");
+
+  return {
+    title: `Campo ${expansionLabel(vector.expansion)} y ${stabilityLabel(vector.stability)}`,
+    summary: `La tirada presenta una energía ${activationLabel(vector.activation)}, ${expansionLabel(vector.expansion)}, ${stabilityLabel(vector.stability)} y ${directionLabel(vector.direction)}, con intensidad ${intensityLabel(vector.intensity)}. Los movimientos dominantes son ${movementText}.`,
+    positions: entries.map(positionEnergetic),
+    vector,
+    vectorLabels: {
+      activation: activationLabel(vector.activation),
+      expansion: expansionLabel(vector.expansion),
+      stability: stabilityLabel(vector.stability),
+      direction: directionLabel(vector.direction)
+    },
+    movements: aggregate.movements,
+    focus: `${focus.card.names.es} orienta el foco hacia esta posibilidad: ${focus.energetic.potential}`
+  };
+}
+
+export function interpretSpread({ cards, spread, selections, question = "" }) {
+  if (!Array.isArray(cards) || !cards.length) throw new Error("No se han cargado las cartas.");
+  if (!spread?.positions?.length) throw new Error("No se ha cargado la tirada.");
+  const entries = prepareEntries(cards, spread, selections);
+  const relations = buildRelations(entries, spread);
+
+  return {
+    question: question.trim(),
+    generatedAt: new Date().toISOString(),
+    canonical: buildCanonical(entries, relations),
+    energetic: buildEnergetic(entries),
+    entries
+  };
+}
+
+export const labels = {
+  movements: MOVEMENT_LABELS,
+  orientations: ORIENTATION_LABELS
+};
+

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "cards": [
+    "major-00-the-fool.json",
+    "major-01-the-magician.json",
+    "major-02-the-high-priestess.json",
+    "major-03-the-empress.json",
+    "major-04-the-emperor.json",
+    "major-05-the-hierophant.json",
+    "major-06-the-lovers.json",
+    "major-07-the-chariot.json",
+    "major-08-strength.json",
+    "major-09-the-hermit.json",
+    "major-10-wheel-of-fortune.json",
+    "major-11-justice.json",
+    "major-12-the-hanged-man.json",
+    "major-13-death.json",
+    "major-14-temperance.json",
+    "major-15-the-devil.json",
+    "major-16-the-tower.json",
+    "major-17-the-star.json",
+    "major-18-the-moon.json",
+    "major-19-the-sun.json",
+    "major-20-judgement.json",
+    "major-21-the-world.json"
+  ]
+}

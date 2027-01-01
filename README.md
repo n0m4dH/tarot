@@ -97,3 +97,29 @@ Definir el modelo de datos de cada carta y probar manualmente varias combinacion
 1. una lectura canónica consistente;
 2. una lectura energética claramente diferenciada;
 3. una relación comprensible entre ambas.
+
+## Primera versión web
+
+La primera interfaz permite trasladar a la webapp una tirada realizada con una baraja física:
+
+1. introducir manualmente los cinco arcanos;
+2. indicar si cada carta está derecha o invertida;
+3. procesar la cruz íntegramente en el navegador;
+4. obtener una lectura canónica y otra energética.
+
+La aplicación no extrae cartas automáticamente, no necesita cuenta y no envía la consulta ni la tirada a servicios externos.
+
+### Ejecución local
+
+```bash
+npm run serve
+```
+
+Después puede abrirse `http://localhost:4173`.
+
+### Pruebas
+
+```bash
+npm test
+```
+

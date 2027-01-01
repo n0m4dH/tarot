@@ -1,0 +1,237 @@
+import { interpretSpread } from "./interpretation-engine.js";
+
+const form = document.querySelector("#spread-form");
+const spreadGrid = document.querySelector("#spread-grid");
+const template = document.querySelector("#position-template");
+const formMessage = document.querySelector("#form-message");
+const resetButton = document.querySelector("#reset-button");
+const questionInput = document.querySelector("#question");
+const resultsSection = document.querySelector("#results");
+const submitButton = form.querySelector("button[type='submit']");
+
+let cards = [];
+let spread = null;
+
+const roman = ["0", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"];
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+async function loadJson(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`No se ha podido cargar ${path}.`);
+  return response.json();
+}
+
+async function loadData() {
+  submitButton.disabled = true;
+  submitButton.querySelector("span").textContent = "Cargando cartas…";
+  const [manifest, spreadData] = await Promise.all([
+    loadJson("data/cards/manifest.json"),
+    loadJson("data/spreads/latin-cross.json")
+  ]);
+  cards = await Promise.all(manifest.cards.map((filename) => loadJson(`data/cards/${filename}`)));
+  cards.sort((left, right) => left.order - right.order);
+  spread = spreadData;
+  renderSpreadInputs();
+  submitButton.disabled = false;
+  submitButton.querySelector("span").textContent = "Interpretar tirada";
+}
+
+function renderSpreadInputs() {
+  spreadGrid.replaceChildren();
+  for (const position of spread.positions) {
+    const fragment = template.content.cloneNode(true);
+    const fieldset = fragment.querySelector(".card-input");
+    const legend = fragment.querySelector("legend");
+    const number = fragment.querySelector(".position-number");
+    const label = fragment.querySelector(".position-label");
+    const description = fragment.querySelector(".position-description");
+    const cardSelect = fragment.querySelector(".card-select");
+    const orientationSelect = fragment.querySelector(".orientation-select");
+
+    fieldset.dataset.position = position.id;
+    legend.textContent = `Carta ${position.number}: ${position.label}`;
+    number.textContent = position.number;
+    label.textContent = position.label;
+    description.textContent = position.description;
+    cardSelect.name = `card-${position.id}`;
+    cardSelect.id = `card-${position.id}`;
+    cardSelect.dataset.positionId = position.id;
+    orientationSelect.name = `orientation-${position.id}`;
+    orientationSelect.id = `orientation-${position.id}`;
+    orientationSelect.dataset.positionId = position.id;
+
+    for (const card of cards) {
+      const option = document.createElement("option");
+      option.value = card.id;
+      option.textContent = `${roman[card.order]} · ${card.names.es}`;
+      cardSelect.append(option);
+    }
+
+    cardSelect.addEventListener("change", () => {
+      fieldset.dataset.filled = cardSelect.value ? "true" : "false";
+      syncDuplicateOptions();
+      clearMessage();
+    });
+    orientationSelect.addEventListener("change", clearMessage);
+    spreadGrid.append(fragment);
+  }
+}
+
+function syncDuplicateOptions() {
+  const selects = [...spreadGrid.querySelectorAll(".card-select")];
+  const selected = selects.map((select) => select.value).filter(Boolean);
+  for (const select of selects) {
+    for (const option of select.options) {
+      option.disabled = Boolean(option.value)
+        && option.value !== select.value
+        && selected.includes(option.value);
+    }
+  }
+}
+
+function collectSelections() {
+  return spread.positions.map((position) => ({
+    positionId: position.id,
+    cardId: document.querySelector(`#card-${position.id}`).value,
+    orientation: document.querySelector(`#orientation-${position.id}`).value
+  }));
+}
+
+function showMessage(message) {
+  formMessage.textContent = message;
+}
+
+function clearMessage() {
+  formMessage.textContent = "";
+}
+
+function renderSummary(targetId, reading) {
+  const target = document.querySelector(targetId);
+  target.replaceChildren(
+    element("strong", "", reading.title),
+    element("p", "", reading.summary)
+  );
+}
+
+function renderPositions(targetId, positions) {
+  const target = document.querySelector(targetId);
+  target.replaceChildren();
+  for (const reading of positions) {
+    const article = element("article", "position-reading");
+    const number = element("span", "position-reading__number", reading.number);
+    const content = element("div");
+    const heading = element("h4");
+    heading.append(
+      document.createTextNode(reading.card + " "),
+      element("span", "", `· ${reading.position} · ${reading.orientation}`)
+    );
+    content.append(
+      heading,
+      element("p", "", reading.text),
+      element("p", "reading-detail", reading.detail)
+    );
+    article.append(number, content);
+    target.append(article);
+  }
+}
+
+function renderRelations(relations) {
+  const target = document.querySelector("#canonical-relations");
+  target.replaceChildren();
+  target.append(element("h4", "", "Relaciones de la cruz"));
+  const list = element("ul");
+  for (const relation of relations) list.append(element("li", "", relation.message));
+  target.append(list);
+}
+
+function renderVector(energetic) {
+  const target = document.querySelector("#energy-vector");
+  target.replaceChildren();
+  const axes = [
+    ["activation", "Activación"],
+    ["expansion", "Expansión"],
+    ["stability", "Estabilidad"],
+    ["direction", "Dirección"]
+  ];
+
+  for (const [key, label] of axes) {
+    const value = energetic.vector[key];
+    const row = element("div", "vector-row");
+    const track = element("div", "vector-row__track");
+    const fill = element("span", "vector-row__fill");
+    fill.style.width = `${Math.abs(value) * 25}%`;
+    if (value < 0) fill.classList.add("is-negative");
+    track.append(fill);
+    row.append(
+      element("span", "vector-row__label", label),
+      track,
+      element("span", "vector-row__value", energetic.vectorLabels[key])
+    );
+    target.append(row);
+  }
+}
+
+function renderFocus(text) {
+  const target = document.querySelector("#focus-block");
+  target.replaceChildren(
+    element("h4", "", "Dirección del foco"),
+    element("p", "", text)
+  );
+}
+
+function renderReading(reading) {
+  const context = document.querySelector("#reading-context");
+  context.textContent = reading.question
+    ? `Consulta: «${reading.question}»`
+    : "Lectura general sin pregunta asociada";
+
+  renderSummary("#canonical-summary", reading.canonical);
+  renderPositions("#canonical-positions", reading.canonical.positions);
+  renderRelations(reading.canonical.relations);
+  renderSummary("#energetic-summary", reading.energetic);
+  renderVector(reading.energetic);
+  renderPositions("#energetic-positions", reading.energetic.positions);
+  renderFocus(reading.energetic.focus);
+
+  resultsSection.hidden = false;
+  resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  clearMessage();
+  try {
+    const reading = interpretSpread({
+      cards,
+      spread,
+      selections: collectSelections(),
+      question: questionInput.value
+    });
+    renderReading(reading);
+  } catch (error) {
+    resultsSection.hidden = true;
+    showMessage(error.message || "No se ha podido interpretar la tirada.");
+  }
+});
+
+resetButton.addEventListener("click", () => {
+  form.reset();
+  questionInput.value = "";
+  resultsSection.hidden = true;
+  clearMessage();
+  syncDuplicateOptions();
+  spreadGrid.querySelector(".card-select")?.focus();
+});
+
+loadData().catch((error) => {
+  showMessage(error.message || "No se han podido cargar los datos de la baraja.");
+  submitButton.disabled = true;
+  submitButton.querySelector("span").textContent = "Datos no disponibles";
+});
+

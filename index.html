@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lectura simbólica de tarot en cruz latina con interpretación canónica y energética.">
+  <meta name="theme-color" content="#130f1d">
+  <title>Tarot · Cruz latina</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Tarot, inicio">
+      <span class="brand__mark" aria-hidden="true">✦</span>
+      <span>
+        <strong>TAROT</strong>
+        <small>CRUZ LATINA</small>
+      </span>
+    </a>
+    <p class="privacy-note"><span aria-hidden="true">◌</span> Procesamiento local y privado</p>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">LECTURA DE CINCO CARTAS</p>
+      <h1 id="page-title">Introduce tu tirada física</h1>
+      <p class="hero__copy">Coloca las cartas en la cruz, indica si están derechas o invertidas y obtén dos lecturas complementarias: canónica y energética.</p>
+    </section>
+
+    <section class="reading-workspace" aria-labelledby="spread-title">
+      <div class="workspace-heading">
+        <div>
+          <p class="step-label">PASO 1</p>
+          <h2 id="spread-title">Configura la cruz</h2>
+        </div>
+        <p class="workspace-hint">La aplicación no extrae cartas automáticamente.</p>
+      </div>
+
+      <div class="question-field">
+        <label for="question">Tema o pregunta <span>opcional</span></label>
+        <input id="question" type="text" maxlength="180" placeholder="¿Qué necesito comprender en este momento?" autocomplete="off">
+      </div>
+
+      <form id="spread-form" novalidate>
+        <div id="spread-grid" class="spread-grid" aria-label="Tirada en cruz latina de cinco cartas"></div>
+
+        <p id="form-message" class="form-message" role="alert" aria-live="polite"></p>
+
+        <div class="form-actions">
+          <button class="button button--primary" type="submit">
+            <span>Interpretar tirada</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <button id="reset-button" class="button button--ghost" type="button">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="results-title" hidden>
+      <div class="results-heading">
+        <div>
+          <p class="step-label">PASO 2</p>
+          <h2 id="results-title">Lectura de la tirada</h2>
+        </div>
+        <p id="reading-context" class="reading-context"></p>
+      </div>
+
+      <div class="result-grid">
+        <article class="result-panel result-panel--canonical" aria-labelledby="canonical-title">
+          <header class="result-panel__header">
+            <span class="result-icon" aria-hidden="true">Ⅰ</span>
+            <div>
+              <p>TRADICIÓN Y POSICIÓN</p>
+              <h3 id="canonical-title">Lectura canónica</h3>
+            </div>
+          </header>
+          <div id="canonical-summary" class="reading-summary"></div>
+          <div id="canonical-positions" class="position-readings"></div>
+          <div id="canonical-relations" class="relations-block"></div>
+        </article>
+
+        <article class="result-panel result-panel--energetic" aria-labelledby="energetic-title">
+          <header class="result-panel__header">
+            <span class="result-icon" aria-hidden="true">Ⅱ</span>
+            <div>
+              <p>DINÁMICA DEL CONJUNTO</p>
+              <h3 id="energetic-title">Lectura energética</h3>
+            </div>
+          </header>
+          <div id="energetic-summary" class="reading-summary"></div>
+          <div id="energy-vector" class="energy-vector" aria-label="Vector energético de la tirada"></div>
+          <div id="energetic-positions" class="position-readings"></div>
+          <div id="focus-block" class="focus-block"></div>
+        </article>
+      </div>
+
+      <p class="reflection-note">Esta lectura utiliza lenguaje simbólico para facilitar reflexión y no constituye una predicción objetiva.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>n0m4dH · experimento interpretativo</p>
+  </footer>
+
+  <template id="position-template">
+    <fieldset class="card-input">
+      <legend class="sr-only"></legend>
+      <div class="card-input__heading">
+        <span class="position-number"></span>
+        <div>
+          <strong class="position-label"></strong>
+          <small class="position-description"></small>
+        </div>
+      </div>
+      <label class="field-label">
+        <span>Carta</span>
+        <select class="card-select" required>
+          <option value="">Selecciona un arcano…</option>
+        </select>
+      </label>
+      <label class="field-label">
+        <span>Orientación</span>
+        <select class="orientation-select">
+          <option value="upright">Derecha ↑</option>
+          <option value="reversed">Invertida ↓</option>
+        </select>
+      </label>
+    </fieldset>
+  </template>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
+
