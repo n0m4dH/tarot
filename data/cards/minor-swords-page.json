@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-page",
+  "order": 60,
+  "slug": "page-of-swords",
+  "names": {
+    "es": "Sota de Espadas",
+    "en": "Page of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "page-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "inquiry",
+    "alertness",
+    "new-idea"
+  ],
+  "symbols": [
+    {
+      "name": "La espada elevada",
+      "meaning": "Una idea preparada para ser examinada y expresada."
+    },
+    {
+      "name": "Las nubes y aves",
+      "meaning": "Un entorno mental móvil lleno de señales por interpretar."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "court-page",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "La mente joven que observa, pregunta y detecta movimientos antes de comprenderlos por completo.",
+    "upright": {
+      "keywords": [
+        "inquiry",
+        "alertness",
+        "new-idea",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "Llega información o nace una idea que estimula curiosidad, vigilancia y deseo de aprender o comunicar.",
+      "opportunity": "Investigar, contrastar fuentes y usar la pregunta para abrir comprensión.",
+      "warning": "La alerta puede transformarse en sospecha, indiscreción, rumor o discusión sin profundidad."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "page-swords-shadow"
+      ],
+      "meaning": "La dinámica de Sota de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como información confusa, vigilancia ansiosa o comunicación inmadura.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Sota de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como información confusa, vigilancia ansiosa o comunicación inmadura."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando información confusa, vigilancia ansiosa o comunicación inmadura."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la mente joven que observa, pregunta y detecta movimientos antes de comprenderlos por completo.",
+      "potential": "Convertir esa corriente en práctica: investigar, contrastar fuentes y usar la pregunta para abrir comprensión.",
+      "tension": "Si pierde regulación: la alerta puede transformarse en sospecha, indiscreción, rumor o discusión sin profundidad.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": -1,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "fast",
+        "movement": [
+          "reveal",
+          "transmit"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Sota de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con inquiry.",
+          "tension": "La sombra activa puede expresarse como información confusa, vigilancia ansiosa o comunicación inmadura.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Sota de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a inquiry.",
+          "tension": "La sombra activa puede expresarse como información confusa, vigilancia ansiosa o comunicación inmadura.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "reveal",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Sota de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como información confusa, vigilancia ansiosa o comunicación inmadura.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Sota de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como información confusa, vigilancia ansiosa o comunicación inmadura.",
+          "vector": {
+            "activation": 2,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "fast",
+            "movement": [
+              "reveal",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "guide"
+    ],
+    "amplifies": [
+      "inquiry",
+      "alertness",
+      "new-idea",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "page-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "page-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

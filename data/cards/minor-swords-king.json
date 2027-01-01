@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-king",
+  "order": 63,
+  "slug": "king-of-swords",
+  "names": {
+    "es": "Rey de Espadas",
+    "en": "King of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "king-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "reason",
+    "authority",
+    "ethical-judgment"
+  ],
+  "symbols": [
+    {
+      "name": "El trono frontal",
+      "meaning": "Una autoridad que debe responder de forma directa por su criterio."
+    },
+    {
+      "name": "Las mariposas grabadas",
+      "meaning": "La capacidad del pensamiento para transformarse y transformar."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "court-king",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "La autoridad mental que organiza conocimiento y decide desde principios verificables.",
+    "upright": {
+      "keywords": [
+        "reason",
+        "authority",
+        "ethical-judgment",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "La comprensión puede estructurar sistemas, resolver disputas y ofrecer dirección cuando mantiene coherencia entre razón, ética y efectos.",
+      "opportunity": "Ejercer criterio con transparencia, escuchar evidencia contraria y asumir responsabilidad por la decisión.",
+      "warning": "La razón puede convertirse en dogma, control intelectual o autoridad desconectada de cuerpos y vínculos."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "king-swords-shadow"
+      ],
+      "meaning": "La dinámica de Rey de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como abuso de autoridad, juicio rígido o estrategia manipuladora.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Rey de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como abuso de autoridad, juicio rígido o estrategia manipuladora."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando abuso de autoridad, juicio rígido o estrategia manipuladora."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la autoridad mental que organiza conocimiento y decide desde principios verificables.",
+      "potential": "Convertir esa corriente en práctica: ejercer criterio con transparencia, escuchar evidencia contraria y asumir responsabilidad por la decisión.",
+      "tension": "Si pierde regulación: la razón puede convertirse en dogma, control intelectual o autoridad desconectada de cuerpos y vínculos.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "gradual",
+        "movement": [
+          "direct",
+          "structure"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Rey de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con reason.",
+          "tension": "La sombra activa puede expresarse como abuso de autoridad, juicio rígido o estrategia manipuladora.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Rey de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a reason.",
+          "tension": "La sombra activa puede expresarse como abuso de autoridad, juicio rígido o estrategia manipuladora.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "direct",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Rey de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como abuso de autoridad, juicio rígido o estrategia manipuladora.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Rey de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como abuso de autoridad, juicio rígido o estrategia manipuladora.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": 0,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "gradual",
+            "movement": [
+              "direct",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "guide"
+    ],
+    "amplifies": [
+      "reason",
+      "authority",
+      "ethical-judgment",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "king-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "king-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-knight",
+  "order": 47,
+  "slug": "knight-of-cups",
+  "names": {
+    "es": "Caballero de Copas",
+    "en": "Knight of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "knight-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "romance",
+    "invitation",
+    "idealism"
+  ],
+  "symbols": [
+    {
+      "name": "La copa ofrecida",
+      "meaning": "Un sentimiento convertido en propuesta y movimiento hacia otra persona."
+    },
+    {
+      "name": "El caballo pausado",
+      "meaning": "Una acción afectiva deliberada, sensible al ritmo del encuentro."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "court-knight",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "El movimiento afectivo que persigue una visión, una relación o una propuesta significativa.",
+    "upright": {
+      "keywords": [
+        "romance",
+        "invitation",
+        "idealism",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "La emoción se convierte en gesto, invitación y búsqueda; avanza con delicadeza, aunque puede enamorarse de su propia imagen ideal.",
+      "opportunity": "Expresar lo que se ofrece con sinceridad y comprobar que la otra parte puede recibirlo.",
+      "warning": "El idealismo puede producir promesas vacías, seducción evasiva o decepción ante la realidad ordinaria."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "knight-cups-shadow"
+      ],
+      "meaning": "La dinámica de Caballero de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como encanto manipulador, propuesta retirada o idealización romántica.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Caballero de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como encanto manipulador, propuesta retirada o idealización romántica."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando encanto manipulador, propuesta retirada o idealización romántica."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el movimiento afectivo que persigue una visión, una relación o una propuesta significativa.",
+      "potential": "Convertir esa corriente en práctica: expresar lo que se ofrece con sinceridad y comprobar que la otra parte puede recibirlo.",
+      "tension": "Si pierde regulación: el idealismo puede producir promesas vacías, seducción evasiva o decepción ante la realidad ordinaria.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 0,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "advance",
+          "bind"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Caballero de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con romance.",
+          "tension": "La sombra activa puede expresarse como encanto manipulador, propuesta retirada o idealización romántica.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Caballero de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a romance.",
+          "tension": "La sombra activa puede expresarse como encanto manipulador, propuesta retirada o idealización romántica.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "advance",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Caballero de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como encanto manipulador, propuesta retirada o idealización romántica.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Caballero de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como encanto manipulador, propuesta retirada o idealización romántica.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "advance",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "challenger"
+    ],
+    "amplifies": [
+      "romance",
+      "invitation",
+      "idealism",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "knight-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "knight-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

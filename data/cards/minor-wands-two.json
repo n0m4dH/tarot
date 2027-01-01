@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-two",
+  "order": 23,
+  "slug": "two-of-wands",
+  "names": {
+    "es": "Dos de Bastos",
+    "en": "Two of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "two-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "planning",
+    "horizon",
+    "personal-power"
+  ],
+  "symbols": [
+    {
+      "name": "El globo sostenido",
+      "meaning": "La capacidad de imaginar un campo de acción más amplio."
+    },
+    {
+      "name": "Las dos varas",
+      "meaning": "La tensión entre la base conocida y la posibilidad futura."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "two",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "La voluntad que contempla el horizonte y elige una dirección antes de avanzar.",
+    "upright": {
+      "keywords": [
+        "planning",
+        "horizon",
+        "personal-power",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "El impulso inicial ya existe; ahora requiere perspectiva, estrategia y una decisión sobre el territorio que se quiere explorar.",
+      "opportunity": "Comparar posibilidades y comprometerse con una dirección suficientemente clara.",
+      "warning": "Observar todas las rutas puede convertirse en control, demora o miedo a salir de lo conocido."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "two-wands-shadow"
+      ],
+      "meaning": "La dinámica de Dos de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como planificación inmóvil, ambición cerrada o elección evitada.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Dos de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como planificación inmóvil, ambición cerrada o elección evitada."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando planificación inmóvil, ambición cerrada o elección evitada."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la voluntad que contempla el horizonte y elige una dirección antes de avanzar.",
+      "potential": "Convertir esa corriente en práctica: comparar posibilidades y comprometerse con una dirección suficientemente clara.",
+      "tension": "Si pierde regulación: observar todas las rutas puede convertirse en control, demora o miedo a salir de lo conocido.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 2,
+        "intensity": 3,
+        "rhythm": "gradual",
+        "movement": [
+          "choose",
+          "direct"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Dos de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con planning.",
+          "tension": "La sombra activa puede expresarse como planificación inmóvil, ambición cerrada o elección evitada.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Dos de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a planning.",
+          "tension": "La sombra activa puede expresarse como planificación inmóvil, ambición cerrada o elección evitada.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "choose",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Dos de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como planificación inmóvil, ambición cerrada o elección evitada.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Dos de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como planificación inmóvil, ambición cerrada o elección evitada.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 3,
+            "rhythm": "gradual",
+            "movement": [
+              "choose",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "mirror",
+      "threshold"
+    ],
+    "amplifies": [
+      "planning",
+      "horizon",
+      "personal-power",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "two-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "two-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

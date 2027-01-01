@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-ace",
+  "order": 64,
+  "slug": "ace-of-pentacles",
+  "names": {
+    "es": "As de Oros",
+    "en": "Ace of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "ace-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "material-opportunity",
+    "seed",
+    "embodiment"
+  ],
+  "symbols": [
+    {
+      "name": "La moneda sostenida",
+      "meaning": "Un recurso real ofrecido para ser recibido y trabajado."
+    },
+    {
+      "name": "El sendero del jardín",
+      "meaning": "El proceso gradual que conecta oportunidad y realización."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "one",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La aparición de una posibilidad material que puede convertirse en sustento, habilidad o realidad tangible.",
+    "upright": {
+      "keywords": [
+        "material-opportunity",
+        "seed",
+        "embodiment",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "Se ofrece una semilla de estabilidad relacionada con cuerpo, trabajo, hogar, dinero o recursos; su valor depende del cultivo.",
+      "opportunity": "Aceptar la oportunidad y traducirla en una primera práctica concreta y sostenible.",
+      "warning": "Confundir posibilidad con resultado puede producir pasividad, apego o inversión sin fundamento."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "ace-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de As de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como oportunidad perdida, materialismo o semilla sin cultivo.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de As de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como oportunidad perdida, materialismo o semilla sin cultivo."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando oportunidad perdida, materialismo o semilla sin cultivo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la aparición de una posibilidad material que puede convertirse en sustento, habilidad o realidad tangible.",
+      "potential": "Convertir esa corriente en práctica: aceptar la oportunidad y traducirla en una primera práctica concreta y sostenible.",
+      "tension": "Si pierde regulación: confundir posibilidad con resultado puede producir pasividad, apego o inversión sin fundamento.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "gradual",
+        "movement": [
+          "initiate",
+          "structure"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de As de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con material-opportunity.",
+          "tension": "La sombra activa puede expresarse como oportunidad perdida, materialismo o semilla sin cultivo.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de As de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a material-opportunity.",
+          "tension": "La sombra activa puede expresarse como oportunidad perdida, materialismo o semilla sin cultivo.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "initiate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de As de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como oportunidad perdida, materialismo o semilla sin cultivo.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de As de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como oportunidad perdida, materialismo o semilla sin cultivo.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "gradual",
+            "movement": [
+              "initiate",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "threshold"
+    ],
+    "amplifies": [
+      "material-opportunity",
+      "seed",
+      "embodiment",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "ace-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "ace-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

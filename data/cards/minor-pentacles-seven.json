@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-seven",
+  "order": 70,
+  "slug": "seven-of-pentacles",
+  "names": {
+    "es": "Siete de Oros",
+    "en": "Seven of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "seven-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "assessment",
+    "patience",
+    "long-term-growth"
+  ],
+  "symbols": [
+    {
+      "name": "La planta cargada de monedas",
+      "meaning": "Resultados acumulados que aún forman parte de un ciclo vivo."
+    },
+    {
+      "name": "La figura apoyada en la herramienta",
+      "meaning": "El descanso evaluativo dentro de un trabajo prolongado."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "seven",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La pausa productiva que evalúa un proceso de crecimiento antes de seguir invirtiendo.",
+    "upright": {
+      "keywords": [
+        "assessment",
+        "patience",
+        "long-term-growth",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "El trabajo ha generado resultados parciales; ahora conviene observar ritmo, rendimiento y sentido sin exigir una cosecha prematura.",
+      "opportunity": "Medir lo aprendido, ajustar la inversión y sostener aquello cuyo crecimiento sigue siendo viable.",
+      "warning": "La paciencia puede convertirse en espera indefinida o frustración por comparar ritmos incompatibles."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "seven-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Siete de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como impaciencia, inversión estancada o evaluación excesivamente severa.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Siete de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como impaciencia, inversión estancada o evaluación excesivamente severa."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando impaciencia, inversión estancada o evaluación excesivamente severa."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la pausa productiva que evalúa un proceso de crecimiento antes de seguir invirtiendo.",
+      "potential": "Convertir esa corriente en práctica: medir lo aprendido, ajustar la inversión y sostener aquello cuyo crecimiento sigue siendo viable.",
+      "tension": "Si pierde regulación: la paciencia puede convertirse en espera indefinida o frustración por comparar ritmos incompatibles.",
+      "vector": {
+        "activation": 0,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 0,
+        "intensity": 3,
+        "rhythm": "slow",
+        "movement": [
+          "incubate",
+          "nurture"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Siete de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con assessment.",
+          "tension": "La sombra activa puede expresarse como impaciencia, inversión estancada o evaluación excesivamente severa.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Siete de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a assessment.",
+          "tension": "La sombra activa puede expresarse como impaciencia, inversión estancada o evaluación excesivamente severa.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "incubate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Siete de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como impaciencia, inversión estancada o evaluación excesivamente severa.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Siete de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como impaciencia, inversión estancada o evaluación excesivamente severa.",
+          "vector": {
+            "activation": 0,
+            "expansion": -1,
+            "stability": 0,
+            "direction": 0,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "incubate",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "threshold"
+    ],
+    "amplifies": [
+      "assessment",
+      "patience",
+      "long-term-growth",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "seven-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "seven-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

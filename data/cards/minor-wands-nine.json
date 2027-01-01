@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-nine",
+  "order": 30,
+  "slug": "nine-of-wands",
+  "names": {
+    "es": "Nueve de Bastos",
+    "en": "Nine of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "nine-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "resilience",
+    "vigilance",
+    "persistence"
+  ],
+  "symbols": [
+    {
+      "name": "La venda en la cabeza",
+      "meaning": "La memoria corporal de las pruebas ya atravesadas."
+    },
+    {
+      "name": "La barrera de varas",
+      "meaning": "Una defensa útil que puede convertirse en encierro."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "nine",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "La resistencia de quien protege lo construido después de atravesar desgaste.",
+    "upright": {
+      "keywords": [
+        "resilience",
+        "vigilance",
+        "persistence",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "Queda fuerza para sostener el límite, pero la experiencia previa mantiene el sistema en alerta y anticipa un nuevo impacto.",
+      "opportunity": "Distinguir perseverancia de hipervigilancia y reservar energía para lo verdaderamente importante.",
+      "warning": "Convertir la herida en identidad defensiva impide reconocer cuándo el peligro ya ha pasado."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "nine-wands-shadow"
+      ],
+      "meaning": "La dinámica de Nueve de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como agotamiento, cierre defensivo o abandono en el último tramo.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Nueve de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como agotamiento, cierre defensivo o abandono en el último tramo."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando agotamiento, cierre defensivo o abandono en el último tramo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la resistencia de quien protege lo construido después de atravesar desgaste.",
+      "potential": "Convertir esa corriente en práctica: distinguir perseverancia de hipervigilancia y reservar energía para lo verdaderamente importante.",
+      "tension": "Si pierde regulación: convertir la herida en identidad defensiva impide reconocer cuándo el peligro ya ha pasado.",
+      "vector": {
+        "activation": 1,
+        "expansion": -1,
+        "stability": 1,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "suspended",
+        "movement": [
+          "structure",
+          "suspend"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Nueve de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con resilience.",
+          "tension": "La sombra activa puede expresarse como agotamiento, cierre defensivo o abandono en el último tramo.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Nueve de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a resilience.",
+          "tension": "La sombra activa puede expresarse como agotamiento, cierre defensivo o abandono en el último tramo.",
+          "vector": {
+            "activation": 2,
+            "expansion": 0,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "structure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Nueve de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como agotamiento, cierre defensivo o abandono en el último tramo.",
+          "vector": {
+            "activation": 0,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Nueve de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como agotamiento, cierre defensivo o abandono en el último tramo.",
+          "vector": {
+            "activation": 1,
+            "expansion": -2,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "structure",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "closer"
+    ],
+    "amplifies": [
+      "resilience",
+      "vigilance",
+      "persistence",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "nine-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "nine-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

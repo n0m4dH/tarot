@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-knight",
+  "order": 33,
+  "slug": "knight-of-wands",
+  "names": {
+    "es": "Caballero de Bastos",
+    "en": "Knight of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "knight-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "pursuit",
+    "adventure",
+    "impulse"
+  ],
+  "symbols": [
+    {
+      "name": "El caballo encabritado",
+      "meaning": "Movimiento apasionado difícil de contener."
+    },
+    {
+      "name": "El desierto",
+      "meaning": "Un entorno que exige crear dirección sin apoyos abundantes."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "court-knight",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "La fuerza que persigue una visión con velocidad, coraje y deseo de experiencia.",
+    "upright": {
+      "keywords": [
+        "pursuit",
+        "adventure",
+        "impulse",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "La energía avanza sin dificultad para iniciar, arriesgar o movilizar, aunque todavía debe aprender a sostener una trayectoria.",
+      "opportunity": "Usar el impulso para atravesar la inercia y comprometerlo con una dirección real.",
+      "warning": "La intensidad puede convertirse en impulsividad, dramatismo o abandono cuando desaparece la novedad."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "knight-wands-shadow"
+      ],
+      "meaning": "La dinámica de Caballero de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como acción temeraria, energía errática o impulso frustrado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Caballero de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como acción temeraria, energía errática o impulso frustrado."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando acción temeraria, energía errática o impulso frustrado."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la fuerza que persigue una visión con velocidad, coraje y deseo de experiencia.",
+      "potential": "Convertir esa corriente en práctica: usar el impulso para atravesar la inercia y comprometerlo con una dirección real.",
+      "tension": "Si pierde regulación: la intensidad puede convertirse en impulsividad, dramatismo o abandono cuando desaparece la novedad.",
+      "vector": {
+        "activation": 2,
+        "expansion": 2,
+        "stability": -1,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "advance",
+          "disrupt"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Caballero de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con pursuit.",
+          "tension": "La sombra activa puede expresarse como acción temeraria, energía errática o impulso frustrado.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Caballero de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a pursuit.",
+          "tension": "La sombra activa puede expresarse como acción temeraria, energía errática o impulso frustrado.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "advance",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Caballero de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como acción temeraria, energía errática o impulso frustrado.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Caballero de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como acción temeraria, energía errática o impulso frustrado.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "advance",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "challenger"
+    ],
+    "amplifies": [
+      "pursuit",
+      "adventure",
+      "impulse",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "knight-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "knight-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

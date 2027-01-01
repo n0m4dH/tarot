@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-three",
+  "order": 66,
+  "slug": "three-of-pentacles",
+  "names": {
+    "es": "Tres de Oros",
+    "en": "Three of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "three-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "craft",
+    "collaboration",
+    "competence"
+  ],
+  "symbols": [
+    {
+      "name": "La obra arquitectónica",
+      "meaning": "Un resultado que requiere técnica, diseño y continuidad."
+    },
+    {
+      "name": "Las tres figuras",
+      "meaning": "Saberes distintos coordinados alrededor de una tarea común."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "three",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La construcción competente que une oficio, aprendizaje y colaboración.",
+    "upright": {
+      "keywords": [
+        "craft",
+        "collaboration",
+        "competence",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "El trabajo adquiere calidad cuando distintas capacidades dialogan, se someten a revisión y contribuyen a una estructura común.",
+      "opportunity": "Mostrar el proceso, pedir retroalimentación y convertir habilidad individual en resultado compartido.",
+      "warning": "La coordinación puede degradarse en jerarquía estéril, trabajo invisible o conflicto sobre el reconocimiento."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "three-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Tres de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como colaboración fallida, baja calidad o talento no reconocido.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Tres de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como colaboración fallida, baja calidad o talento no reconocido."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando colaboración fallida, baja calidad o talento no reconocido."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la construcción competente que une oficio, aprendizaje y colaboración.",
+      "potential": "Convertir esa corriente en práctica: mostrar el proceso, pedir retroalimentación y convertir habilidad individual en resultado compartido.",
+      "tension": "Si pierde regulación: la coordinación puede degradarse en jerarquía estéril, trabajo invisible o conflicto sobre el reconocimiento.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "structure",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Tres de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con craft.",
+          "tension": "La sombra activa puede expresarse como colaboración fallida, baja calidad o talento no reconocido.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Tres de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a craft.",
+          "tension": "La sombra activa puede expresarse como colaboración fallida, baja calidad o talento no reconocido.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "structure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Tres de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como colaboración fallida, baja calidad o talento no reconocido.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Tres de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como colaboración fallida, baja calidad o talento no reconocido.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "structure",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "integrator"
+    ],
+    "amplifies": [
+      "craft",
+      "collaboration",
+      "competence",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "three-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "three-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

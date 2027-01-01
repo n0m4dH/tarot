@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-five",
+  "order": 54,
+  "slug": "five-of-swords",
+  "names": {
+    "es": "Cinco de Espadas",
+    "en": "Five of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "five-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "defeat",
+    "hostility",
+    "hollow-victory"
+  ],
+  "symbols": [
+    {
+      "name": "Las espadas recogidas",
+      "meaning": "El poder obtenido dentro de una confrontación desigual."
+    },
+    {
+      "name": "Las figuras que se alejan",
+      "meaning": "El coste relacional y emocional de la victoria."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "five",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "El conflicto ganado de una forma que deteriora relación, confianza o sentido.",
+    "upright": {
+      "keywords": [
+        "defeat",
+        "hostility",
+        "hollow-victory",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "La escena obliga a examinar el coste de vencer, humillar o continuar una lucha cuando ya no existe un beneficio compartido.",
+      "opportunity": "Interrumpir la escalada, reconocer daño y decidir si reparar, retirarse o redefinir las reglas.",
+      "warning": "La necesidad de tener razón puede producir aislamiento, resentimiento y repetición del daño."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "five-swords-shadow"
+      ],
+      "meaning": "La dinámica de Cinco de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Cinco de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el conflicto ganado de una forma que deteriora relación, confianza o sentido.",
+      "potential": "Convertir esa corriente en práctica: interrumpir la escalada, reconocer daño y decidir si reparar, retirarse o redefinir las reglas.",
+      "tension": "Si pierde regulación: la necesidad de tener razón puede producir aislamiento, resentimiento y repetición del daño.",
+      "vector": {
+        "activation": 1,
+        "expansion": -1,
+        "stability": -2,
+        "direction": 2,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "disrupt",
+          "withdraw"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Cinco de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con defeat.",
+          "tension": "La sombra activa puede expresarse como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Cinco de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a defeat.",
+          "tension": "La sombra activa puede expresarse como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad.",
+          "vector": {
+            "activation": 2,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Cinco de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad.",
+          "vector": {
+            "activation": 0,
+            "expansion": -1,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Cinco de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como hostilidad encubierta, derrota no asumida o reconciliación sin responsabilidad.",
+          "vector": {
+            "activation": 1,
+            "expansion": -2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "transformer"
+    ],
+    "amplifies": [
+      "defeat",
+      "hostility",
+      "hollow-victory",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "five-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "five-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

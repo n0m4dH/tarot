@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-two",
+  "order": 65,
+  "slug": "two-of-pentacles",
+  "names": {
+    "es": "Dos de Oros",
+    "en": "Two of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "two-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "adaptation",
+    "priorities",
+    "resource-balance"
+  ],
+  "symbols": [
+    {
+      "name": "El lazo infinito",
+      "meaning": "La continuidad dinámica entre recursos y tareas que compiten."
+    },
+    {
+      "name": "Las naves sobre las olas",
+      "meaning": "Un contexto variable que exige adaptación práctica."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "two",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La coordinación flexible de recursos, ritmos y responsabilidades en un entorno cambiante.",
+    "upright": {
+      "keywords": [
+        "adaptation",
+        "priorities",
+        "resource-balance",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "Varias demandas necesitan movimiento continuo; el equilibrio no es inmovilidad, sino capacidad de ajustar sin perder el centro.",
+      "opportunity": "Ordenar prioridades, reconocer límites y crear margen para la variación cotidiana.",
+      "warning": "Sostener demasiados ciclos a la vez puede ocultar precariedad, agotamiento o ausencia de elección."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "two-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Dos de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como desorganización, sobrecarga o rigidez ante el cambio.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Dos de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como desorganización, sobrecarga o rigidez ante el cambio."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando desorganización, sobrecarga o rigidez ante el cambio."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la coordinación flexible de recursos, ritmos y responsabilidades en un entorno cambiante.",
+      "potential": "Convertir esa corriente en práctica: ordenar prioridades, reconocer límites y crear margen para la variación cotidiana.",
+      "tension": "Si pierde regulación: sostener demasiados ciclos a la vez puede ocultar precariedad, agotamiento o ausencia de elección.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 0,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "fast",
+        "movement": [
+          "balance",
+          "regulate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Dos de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con adaptation.",
+          "tension": "La sombra activa puede expresarse como desorganización, sobrecarga o rigidez ante el cambio.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Dos de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a adaptation.",
+          "tension": "La sombra activa puede expresarse como desorganización, sobrecarga o rigidez ante el cambio.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "balance",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Dos de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como desorganización, sobrecarga o rigidez ante el cambio.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Dos de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como desorganización, sobrecarga o rigidez ante el cambio.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "fast",
+            "movement": [
+              "balance",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "mirror",
+      "threshold"
+    ],
+    "amplifies": [
+      "adaptation",
+      "priorities",
+      "resource-balance",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "two-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "two-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

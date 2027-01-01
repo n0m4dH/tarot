@@ -19,10 +19,16 @@ const baseSelections = spread.positions.map((position, index) => ({
   orientation: "upright"
 }));
 
-test("the manifest contains the complete and unique Major Arcana set", () => {
-  assert.equal(cards.length, 22);
-  assert.equal(new Set(cards.map((card) => card.id)).size, 22);
-  assert.deepEqual(cards.map((card) => card.order), [...Array(22).keys()]);
+test("the manifest contains the complete and unique 78-card deck", () => {
+  assert.equal(manifest.cardCount, 78);
+  assert.equal(cards.length, 78);
+  assert.equal(new Set(cards.map((card) => card.id)).size, 78);
+  assert.deepEqual(cards.map((card) => card.order), [...Array(78).keys()]);
+  assert.equal(cards.filter((card) => card.arcana.type === "major").length, 22);
+  assert.equal(cards.filter((card) => card.arcana.type === "minor").length, 56);
+  for (const suit of ["wands", "cups", "swords", "pentacles"]) {
+    assert.equal(cards.filter((card) => card.arcana.suit === suit).length, 14);
+  }
 });
 
 test("a complete physical spread produces both readings", () => {
@@ -61,4 +67,21 @@ test("a reversed card chooses a profile that exists in its data", () => {
   assert.equal(focus.card.id, "major-04");
   assert.equal(focus.mode, "blockage");
   assert.ok(focus.energetic.vector);
+});
+
+test("a spread made only of Minor Arcana is interpreted by the same engine", () => {
+  const minorCards = cards.filter((card) => card.arcana.type === "minor").slice(0, 5);
+  const selections = spread.positions.map((position, index) => ({
+    positionId: position.id,
+    cardId: minorCards[index].id,
+    orientation: index === 2 ? "reversed" : "upright"
+  }));
+
+  const reading = interpretSpread({ cards, spread, selections });
+
+  assert.equal(reading.entries.length, 5);
+  assert.equal(reading.entries[0].card.names.es, "As de Bastos");
+  assert.equal(reading.entries[2].orientation, "reversed");
+  assert.ok(reading.canonical.summary.includes("Bastos"));
+  assert.ok(Number.isFinite(reading.energetic.vector.intensity));
 });

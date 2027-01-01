@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-queen",
+  "order": 48,
+  "slug": "queen-of-cups",
+  "names": {
+    "es": "Reina de Copas",
+    "en": "Queen of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "queen-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "empathy",
+    "emotional-depth"
+  ],
+  "symbols": [
+    {
+      "name": "La copa cerrada y ornamentada",
+      "meaning": "Un mundo emocional complejo que requiere contemplación antes de abrirse."
+    },
+    {
+      "name": "El trono junto al mar",
+      "meaning": "La capacidad de permanecer estable al borde de corrientes intensas."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "court-queen",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "La madurez receptiva que comprende la emoción sin quedar completamente absorbida por ella.",
+    "upright": {
+      "keywords": [
+        "empathy",
+        "intuition",
+        "emotional-depth",
+        "emotion",
+        "relationship"
+      ],
+      "meaning": "La intuición ofrece lectura profunda del campo afectivo y capacidad para sostener cuidado, imaginación y escucha.",
+      "opportunity": "Escuchar la percepción interna, mantener límites porosos y convertir empatía en comprensión practicable.",
+      "warning": "La profundidad puede volverse absorción, espejado o aislamiento dentro del mundo emocional propio."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "queen-cups-shadow"
+      ],
+      "meaning": "La dinámica de Reina de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Reina de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando hipersensibilidad sin límite, intuición confusa o cuidado sacrificial."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la madurez receptiva que comprende la emoción sin quedar completamente absorbida por ella.",
+      "potential": "Convertir esa corriente en práctica: escuchar la percepción interna, mantener límites porosos y convertir empatía en comprensión practicable.",
+      "tension": "Si pierde regulación: la profundidad puede volverse absorción, espejado o aislamiento dentro del mundo emocional propio.",
+      "vector": {
+        "activation": 0,
+        "expansion": 1,
+        "stability": 2,
+        "direction": -2,
+        "intensity": 4,
+        "rhythm": "slow",
+        "movement": [
+          "incubate",
+          "nurture"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Reina de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con empathy.",
+          "tension": "La sombra activa puede expresarse como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Reina de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a empathy.",
+          "tension": "La sombra activa puede expresarse como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "incubate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Reina de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Reina de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como hipersensibilidad sin límite, intuición confusa o cuidado sacrificial.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "incubate",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "integrator",
+      "guide"
+    ],
+    "amplifies": [
+      "empathy",
+      "intuition",
+      "emotional-depth",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "queen-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "queen-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

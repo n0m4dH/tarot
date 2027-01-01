@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-five",
+  "order": 68,
+  "slug": "five-of-pentacles",
+  "names": {
+    "es": "Cinco de Oros",
+    "en": "Five of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "five-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "hardship",
+    "scarcity",
+    "exclusion"
+  ],
+  "symbols": [
+    {
+      "name": "Las figuras en la nieve",
+      "meaning": "La vulnerabilidad corporal y social producida por la carencia."
+    },
+    {
+      "name": "La vidriera iluminada",
+      "meaning": "Un recurso comunitario cercano que todavía no se ha alcanzado."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "five",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La experiencia de carencia que afecta cuerpo, seguridad y sentido de pertenencia.",
+    "upright": {
+      "keywords": [
+        "hardship",
+        "scarcity",
+        "exclusion",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "Existe dificultad material o aislamiento; la escena también pregunta si el apoyo cercano resulta invisible, inaccesible o difícil de pedir.",
+      "opportunity": "Nombrar la necesidad, buscar redes concretas y separar precariedad de valor personal.",
+      "warning": "La vergüenza y la desesperanza pueden impedir reconocer ayuda o construir una salida gradual."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "five-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Cinco de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como escasez prolongada, ayuda rechazada o recuperación material incipiente.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Cinco de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como escasez prolongada, ayuda rechazada o recuperación material incipiente."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando escasez prolongada, ayuda rechazada o recuperación material incipiente."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la experiencia de carencia que afecta cuerpo, seguridad y sentido de pertenencia.",
+      "potential": "Convertir esa corriente en práctica: nombrar la necesidad, buscar redes concretas y separar precariedad de valor personal.",
+      "tension": "Si pierde regulación: la vergüenza y la desesperanza pueden impedir reconocer ayuda o construir una salida gradual.",
+      "vector": {
+        "activation": -2,
+        "expansion": -2,
+        "stability": -2,
+        "direction": -1,
+        "intensity": 5,
+        "rhythm": "slow",
+        "movement": [
+          "withdraw",
+          "restore"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Cinco de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con hardship.",
+          "tension": "La sombra activa puede expresarse como escasez prolongada, ayuda rechazada o recuperación material incipiente.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Cinco de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a hardship.",
+          "tension": "La sombra activa puede expresarse como escasez prolongada, ayuda rechazada o recuperación material incipiente.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "withdraw",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Cinco de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como escasez prolongada, ayuda rechazada o recuperación material incipiente.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Cinco de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como escasez prolongada, ayuda rechazada o recuperación material incipiente.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "suspended",
+            "movement": [
+              "withdraw",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "transformer"
+    ],
+    "amplifies": [
+      "hardship",
+      "scarcity",
+      "exclusion",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "five-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "five-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

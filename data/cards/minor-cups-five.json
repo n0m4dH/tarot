@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-five",
+  "order": 40,
+  "slug": "five-of-cups",
+  "names": {
+    "es": "Cinco de Copas",
+    "en": "Five of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "five-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "grief",
+    "loss",
+    "regret"
+  ],
+  "symbols": [
+    {
+      "name": "Las copas derramadas",
+      "meaning": "Lo que ya no puede recuperarse en su forma anterior."
+    },
+    {
+      "name": "Las dos copas en pie",
+      "meaning": "Vínculos y recursos que sobreviven al acontecimiento de pérdida."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "five",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "El duelo que concentra la mirada en lo perdido mientras algo valioso todavía permanece.",
+    "upright": {
+      "keywords": [
+        "grief",
+        "loss",
+        "regret",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "La tristeza necesita ser reconocida; no obstante, la escena recuerda que la pérdida no agota toda posibilidad de vínculo o continuidad.",
+      "opportunity": "Dar espacio al dolor y, cuando sea posible, volver la mirada hacia los recursos que siguen presentes.",
+      "warning": "Negar la pérdida la enquista, pero identificarse por completo con ella vuelve invisible cualquier resto de vida."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "five-cups-shadow"
+      ],
+      "meaning": "La dinámica de Cinco de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como duelo retenido, culpa circular o dolor evitado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Cinco de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como duelo retenido, culpa circular o dolor evitado."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando duelo retenido, culpa circular o dolor evitado."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el duelo que concentra la mirada en lo perdido mientras algo valioso todavía permanece.",
+      "potential": "Convertir esa corriente en práctica: dar espacio al dolor y, cuando sea posible, volver la mirada hacia los recursos que siguen presentes.",
+      "tension": "Si pierde regulación: negar la pérdida la enquista, pero identificarse por completo con ella vuelve invisible cualquier resto de vida.",
+      "vector": {
+        "activation": -1,
+        "expansion": -2,
+        "stability": -1,
+        "direction": -2,
+        "intensity": 4,
+        "rhythm": "slow",
+        "movement": [
+          "withdraw",
+          "transform"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Cinco de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con grief.",
+          "tension": "La sombra activa puede expresarse como duelo retenido, culpa circular o dolor evitado.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Cinco de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a grief.",
+          "tension": "La sombra activa puede expresarse como duelo retenido, culpa circular o dolor evitado.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "withdraw",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Cinco de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como duelo retenido, culpa circular o dolor evitado.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Cinco de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como duelo retenido, culpa circular o dolor evitado.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "withdraw",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "transformer"
+    ],
+    "amplifies": [
+      "grief",
+      "loss",
+      "regret",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "five-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "five-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

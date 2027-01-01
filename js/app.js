@@ -14,6 +14,14 @@ let spread = null;
 
 const roman = ["0", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"];
 
+const cardGroups = [
+  { key: "major", label: "Arcanos mayores", matches: (card) => card.arcana.type === "major" },
+  { key: "wands", label: "Bastos · Fuego", matches: (card) => card.arcana.suit === "wands" },
+  { key: "cups", label: "Copas · Agua", matches: (card) => card.arcana.suit === "cups" },
+  { key: "swords", label: "Espadas · Aire", matches: (card) => card.arcana.suit === "swords" },
+  { key: "pentacles", label: "Oros · Tierra", matches: (card) => card.arcana.suit === "pentacles" }
+];
+
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -66,11 +74,18 @@ function renderSpreadInputs() {
     orientationSelect.id = `orientation-${position.id}`;
     orientationSelect.dataset.positionId = position.id;
 
-    for (const card of cards) {
-      const option = document.createElement("option");
-      option.value = card.id;
-      option.textContent = `${roman[card.order]} · ${card.names.es}`;
-      cardSelect.append(option);
+    for (const group of cardGroups) {
+      const optgroup = document.createElement("optgroup");
+      optgroup.label = group.label;
+      for (const card of cards.filter(group.matches)) {
+        const option = document.createElement("option");
+        option.value = card.id;
+        option.textContent = card.arcana.type === "major"
+          ? `${roman[card.order]} · ${card.names.es}`
+          : card.names.es;
+        optgroup.append(option);
+      }
+      cardSelect.append(optgroup);
     }
 
     cardSelect.addEventListener("change", () => {

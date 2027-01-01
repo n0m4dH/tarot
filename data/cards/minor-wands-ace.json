@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-ace",
+  "order": 22,
+  "slug": "ace-of-wands",
+  "names": {
+    "es": "As de Bastos",
+    "en": "Ace of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "ace-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "spark",
+    "inspiration",
+    "beginning"
+  ],
+  "symbols": [
+    {
+      "name": "La mano y la vara brotada",
+      "meaning": "Una oportunidad viva que llega antes de estar completamente formada."
+    },
+    {
+      "name": "El paisaje abierto",
+      "meaning": "El espacio real en el que la inspiración tendrá que encarnarse."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "one",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "El nacimiento de una fuerza creativa que pide cauce y acción.",
+    "upright": {
+      "keywords": [
+        "spark",
+        "inspiration",
+        "beginning",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "Aparece una posibilidad fértil, todavía inicial, capaz de encender deseo, iniciativa o vocación.",
+      "opportunity": "Tomar la chispa en serio y darle una primera forma concreta.",
+      "warning": "El entusiasmo sin dirección puede consumirse antes de producir algo sostenible."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "ace-wands-shadow"
+      ],
+      "meaning": "La dinámica de As de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como impulso bloqueado, arranque precipitado o inspiración sin continuidad.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de As de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como impulso bloqueado, arranque precipitado o inspiración sin continuidad."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando impulso bloqueado, arranque precipitado o inspiración sin continuidad."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el nacimiento de una fuerza creativa que pide cauce y acción.",
+      "potential": "Convertir esa corriente en práctica: tomar la chispa en serio y darle una primera forma concreta.",
+      "tension": "Si pierde regulación: el entusiasmo sin dirección puede consumirse antes de producir algo sostenible.",
+      "vector": {
+        "activation": 2,
+        "expansion": 2,
+        "stability": 0,
+        "direction": 2,
+        "intensity": 4,
+        "rhythm": "fast",
+        "movement": [
+          "initiate",
+          "nurture"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de As de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con spark.",
+          "tension": "La sombra activa puede expresarse como impulso bloqueado, arranque precipitado o inspiración sin continuidad.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de As de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a spark.",
+          "tension": "La sombra activa puede expresarse como impulso bloqueado, arranque precipitado o inspiración sin continuidad.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "initiate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de As de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como impulso bloqueado, arranque precipitado o inspiración sin continuidad.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de As de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como impulso bloqueado, arranque precipitado o inspiración sin continuidad.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "fast",
+            "movement": [
+              "initiate",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "threshold"
+    ],
+    "amplifies": [
+      "spark",
+      "inspiration",
+      "beginning",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "ace-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "ace-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-four",
+  "order": 25,
+  "slug": "four-of-wands",
+  "names": {
+    "es": "Cuatro de Bastos",
+    "en": "Four of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "four-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "celebration",
+    "belonging",
+    "foundation"
+  ],
+  "symbols": [
+    {
+      "name": "La guirnalda",
+      "meaning": "El umbral adornado que reconoce una etapa cumplida."
+    },
+    {
+      "name": "Las figuras celebrando",
+      "meaning": "La dimensión comunitaria del sostén y la alegría."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "four",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "La estabilidad compartida que permite celebrar un umbral alcanzado.",
+    "upright": {
+      "keywords": [
+        "celebration",
+        "belonging",
+        "foundation",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "Una base, alianza o comunidad ofrece sostén suficiente para reconocer el avance y habitarlo por un momento.",
+      "opportunity": "Celebrar, consolidar vínculos y convertir un logro temporal en suelo habitable.",
+      "warning": "La armonía visible puede ocultar asuntos pendientes o dependencia de la aprobación del grupo."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "four-wands-shadow"
+      ],
+      "meaning": "La dinámica de Cuatro de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como celebración vacía, pertenencia frágil o base doméstica inestable.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Cuatro de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como celebración vacía, pertenencia frágil o base doméstica inestable."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando celebración vacía, pertenencia frágil o base doméstica inestable."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la estabilidad compartida que permite celebrar un umbral alcanzado.",
+      "potential": "Convertir esa corriente en práctica: celebrar, consolidar vínculos y convertir un logro temporal en suelo habitable.",
+      "tension": "Si pierde regulación: la armonía visible puede ocultar asuntos pendientes o dependencia de la aprobación del grupo.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "gradual",
+        "movement": [
+          "structure",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Cuatro de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con celebration.",
+          "tension": "La sombra activa puede expresarse como celebración vacía, pertenencia frágil o base doméstica inestable.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Cuatro de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a celebration.",
+          "tension": "La sombra activa puede expresarse como celebración vacía, pertenencia frágil o base doméstica inestable.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "structure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Cuatro de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como celebración vacía, pertenencia frágil o base doméstica inestable.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Cuatro de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como celebración vacía, pertenencia frágil o base doméstica inestable.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "gradual",
+            "movement": [
+              "structure",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer"
+    ],
+    "amplifies": [
+      "celebration",
+      "belonging",
+      "foundation",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "four-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "four-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

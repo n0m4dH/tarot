@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-six",
+  "order": 55,
+  "slug": "six-of-swords",
+  "names": {
+    "es": "Seis de Espadas",
+    "en": "Six of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "six-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "transition",
+    "passage",
+    "moving-on"
+  ],
+  "symbols": [
+    {
+      "name": "La barca",
+      "meaning": "Un vehículo de paso entre dos estados de conciencia."
+    },
+    {
+      "name": "Las seis espadas transportadas",
+      "meaning": "Ideas y heridas que acompañan el cambio y necesitan integración."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "six",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "El tránsito consciente desde un campo turbulento hacia otro más habitable.",
+    "upright": {
+      "keywords": [
+        "transition",
+        "passage",
+        "moving-on",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "El dolor no ha desaparecido, pero existe dirección, apoyo y distancia suficiente para comenzar una recuperación gradual.",
+      "opportunity": "Aceptar ayuda, transportar el aprendizaje útil y permitir que el cambio tenga un ritmo lento.",
+      "warning": "Llevar intacto todo el conflicto al nuevo lugar puede reproducir allí la misma estructura."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "six-swords-shadow"
+      ],
+      "meaning": "La dinámica de Seis de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como transición bloqueada, equipaje mental excesivo o cambio impuesto.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Seis de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como transición bloqueada, equipaje mental excesivo o cambio impuesto."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando transición bloqueada, equipaje mental excesivo o cambio impuesto."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el tránsito consciente desde un campo turbulento hacia otro más habitable.",
+      "potential": "Convertir esa corriente en práctica: aceptar ayuda, transportar el aprendizaje útil y permitir que el cambio tenga un ritmo lento.",
+      "tension": "Si pierde regulación: llevar intacto todo el conflicto al nuevo lugar puede reproducir allí la misma estructura.",
+      "vector": {
+        "activation": -1,
+        "expansion": 0,
+        "stability": 1,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "slow",
+        "movement": [
+          "advance",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Seis de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con transition.",
+          "tension": "La sombra activa puede expresarse como transición bloqueada, equipaje mental excesivo o cambio impuesto.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Seis de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a transition.",
+          "tension": "La sombra activa puede expresarse como transición bloqueada, equipaje mental excesivo o cambio impuesto.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "advance",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Seis de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como transición bloqueada, equipaje mental excesivo o cambio impuesto.",
+          "vector": {
+            "activation": -2,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Seis de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como transición bloqueada, equipaje mental excesivo o cambio impuesto.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "advance",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "integrator",
+      "guide"
+    ],
+    "amplifies": [
+      "transition",
+      "passage",
+      "moving-on",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "six-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "six-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

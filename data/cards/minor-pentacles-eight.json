@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-eight",
+  "order": 71,
+  "slug": "eight-of-pentacles",
+  "names": {
+    "es": "Ocho de Oros",
+    "en": "Eight of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "eight-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "practice",
+    "apprenticeship",
+    "dedication"
+  ],
+  "symbols": [
+    {
+      "name": "Las monedas talladas",
+      "meaning": "Resultados sucesivos de una práctica que acumula competencia."
+    },
+    {
+      "name": "El banco de trabajo",
+      "meaning": "Un entorno preparado para concentrar atención y oficio."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "eight",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La maestría que se construye mediante repetición consciente, atención y mejora gradual.",
+    "upright": {
+      "keywords": [
+        "practice",
+        "apprenticeship",
+        "dedication",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "El trabajo se concentra en una habilidad concreta; cada repetición integra técnica, error y conocimiento corporal.",
+      "opportunity": "Mantener una práctica deliberada, visible y suficientemente pequeña para sostener continuidad.",
+      "warning": "La disciplina puede volverse perfeccionismo, monotonía o producción desconectada de propósito."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "eight-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Ocho de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como falta de constancia, trabajo mecánico o perfeccionismo improductivo.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Ocho de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como falta de constancia, trabajo mecánico o perfeccionismo improductivo."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando falta de constancia, trabajo mecánico o perfeccionismo improductivo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la maestría que se construye mediante repetición consciente, atención y mejora gradual.",
+      "potential": "Convertir esa corriente en práctica: mantener una práctica deliberada, visible y suficientemente pequeña para sostener continuidad.",
+      "tension": "Si pierde regulación: la disciplina puede volverse perfeccionismo, monotonía o producción desconectada de propósito.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "structure",
+          "nurture"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Ocho de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con practice.",
+          "tension": "La sombra activa puede expresarse como falta de constancia, trabajo mecánico o perfeccionismo improductivo.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Ocho de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a practice.",
+          "tension": "La sombra activa puede expresarse como falta de constancia, trabajo mecánico o perfeccionismo improductivo.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "structure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Ocho de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como falta de constancia, trabajo mecánico o perfeccionismo improductivo.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Ocho de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como falta de constancia, trabajo mecánico o perfeccionismo improductivo.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "structure",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "transformer"
+    ],
+    "amplifies": [
+      "practice",
+      "apprenticeship",
+      "dedication",
+      "stability"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "eight-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "eight-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

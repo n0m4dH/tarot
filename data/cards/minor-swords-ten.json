@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-ten",
+  "order": 59,
+  "slug": "ten-of-swords",
+  "names": {
+    "es": "Diez de Espadas",
+    "en": "Ten of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "ten-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "ending",
+    "collapse",
+    "finality"
+  ],
+  "symbols": [
+    {
+      "name": "Las diez espadas",
+      "meaning": "Una forma completamente agotada que no admite otra extensión."
+    },
+    {
+      "name": "El amanecer",
+      "meaning": "La continuidad de la vida después de un cierre extremo."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "ten",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "El final inequívoco de una estructura mental, conflicto o relato que ya no puede sostenerse.",
+    "upright": {
+      "keywords": [
+        "ending",
+        "collapse",
+        "finality",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "La culminación es dolorosa y total, pero precisamente por ello impide continuar negando el cierre y abre un amanecer posterior.",
+      "opportunity": "Aceptar lo terminado, detener la repetición y orientar los primeros recursos hacia recuperación.",
+      "warning": "Dramatizar el final puede ocultar la ayuda disponible; resistirlo prolonga una forma ya agotada."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "ten-swords-shadow"
+      ],
+      "meaning": "La dinámica de Diez de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como final resistido, victimización o recuperación que comienza tras el colapso.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Diez de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como final resistido, victimización o recuperación que comienza tras el colapso."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando final resistido, victimización o recuperación que comienza tras el colapso."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el final inequívoco de una estructura mental, conflicto o relato que ya no puede sostenerse.",
+      "potential": "Convertir esa corriente en práctica: aceptar lo terminado, detener la repetición y orientar los primeros recursos hacia recuperación.",
+      "tension": "Si pierde regulación: dramatizar el final puede ocultar la ayuda disponible; resistirlo prolonga una forma ya agotada.",
+      "vector": {
+        "activation": -2,
+        "expansion": -2,
+        "stability": -2,
+        "direction": -1,
+        "intensity": 5,
+        "rhythm": "abrupt",
+        "movement": [
+          "complete",
+          "transform"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Diez de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con ending.",
+          "tension": "La sombra activa puede expresarse como final resistido, victimización o recuperación que comienza tras el colapso.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Diez de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a ending.",
+          "tension": "La sombra activa puede expresarse como final resistido, victimización o recuperación que comienza tras el colapso.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "complete",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Diez de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como final resistido, victimización o recuperación que comienza tras el colapso.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Diez de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como final resistido, victimización o recuperación que comienza tras el colapso.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "complete",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "closer",
+      "transformer"
+    ],
+    "amplifies": [
+      "ending",
+      "collapse",
+      "finality",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "ten-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "ten-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

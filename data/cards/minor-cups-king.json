@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-king",
+  "order": 49,
+  "slug": "king-of-cups",
+  "names": {
+    "es": "Rey de Copas",
+    "en": "King of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "king-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "emotional-mastery",
+    "diplomacy",
+    "compassion"
+  ],
+  "symbols": [
+    {
+      "name": "El trono sobre el agua",
+      "meaning": "Estabilidad consciente dentro de un campo emocional móvil."
+    },
+    {
+      "name": "La nave y el pez",
+      "meaning": "La vida afectiva continúa circulando más allá del centro de control."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "court-king",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "La autoridad emocional que sostiene intensidad, vínculo y criterio sin negar ninguno.",
+    "upright": {
+      "keywords": [
+        "emotional-mastery",
+        "diplomacy",
+        "compassion",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "Los sentimientos son reconocidos y regulados, permitiendo responder con compasión, diplomacia y estabilidad relacional.",
+      "opportunity": "Conducir el clima emocional sin controlarlo y ofrecer seguridad sin ocultar vulnerabilidad.",
+      "warning": "La regulación puede degradarse en frialdad, manipulación afectiva o serenidad usada como máscara."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "king-cups-shadow"
+      ],
+      "meaning": "La dinámica de Rey de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Rey de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la autoridad emocional que sostiene intensidad, vínculo y criterio sin negar ninguno.",
+      "potential": "Convertir esa corriente en práctica: conducir el clima emocional sin controlarlo y ofrecer seguridad sin ocultar vulnerabilidad.",
+      "tension": "Si pierde regulación: la regulación puede degradarse en frialdad, manipulación afectiva o serenidad usada como máscara.",
+      "vector": {
+        "activation": 0,
+        "expansion": 1,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "regulate",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Rey de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con emotional-mastery.",
+          "tension": "La sombra activa puede expresarse como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Rey de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a emotional-mastery.",
+          "tension": "La sombra activa puede expresarse como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena.",
+          "vector": {
+            "activation": 1,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "regulate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Rey de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Rey de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como emociones reprimidas, control afectivo o inestabilidad bajo apariencia serena.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "regulate",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "stabilizer",
+      "guide"
+    ],
+    "amplifies": [
+      "emotional-mastery",
+      "diplomacy",
+      "compassion",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "king-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "king-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

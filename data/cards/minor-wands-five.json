@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-wands-five",
+  "order": 26,
+  "slug": "five-of-wands",
+  "names": {
+    "es": "Cinco de Bastos",
+    "en": "Five of Wands"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "wands"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "pioneer",
+    "five-wands"
+  ],
+  "themes": [
+    "will",
+    "creativity",
+    "action",
+    "vitality",
+    "competition",
+    "friction",
+    "testing"
+  ],
+  "symbols": [
+    {
+      "name": "Las varas cruzadas",
+      "meaning": "Impulsos que se interfieren mientras buscan posición."
+    },
+    {
+      "name": "Los jóvenes en movimiento",
+      "meaning": "Una confrontación todavía abierta entre juego, práctica y disputa."
+    }
+  ],
+  "correspondences": {
+    "element": "fire",
+    "astrology": {
+      "type": "element",
+      "value": "fire"
+    },
+    "numerology": [
+      "five",
+      "wands"
+    ]
+  },
+  "canonical": {
+    "core": "La fricción entre voluntades que obliga a diferenciar fuerza, juego y conflicto.",
+    "upright": {
+      "keywords": [
+        "competition",
+        "friction",
+        "testing",
+        "will",
+        "creativity",
+        "action"
+      ],
+      "meaning": "Varias energías compiten por espacio; la situación puede entrenar capacidades o dispersarlas en una lucha sin centro.",
+      "opportunity": "Usar el contraste para ensayar, negociar reglas y reconocer la fuerza propia y ajena.",
+      "warning": "La rivalidad puede escalar y convertir una diferencia fértil en desgaste colectivo."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "five-wands-shadow"
+      ],
+      "meaning": "La dinámica de Cinco de Bastos pierde regulación: puede bloquearse, exagerarse o replegarse como conflicto evitado, competencia destructiva o energía dispersa.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Cinco de Bastos no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como conflicto evitado, competencia destructiva o energía dispersa."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando conflicto evitado, competencia destructiva o energía dispersa."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la fricción entre voluntades que obliga a diferenciar fuerza, juego y conflicto.",
+      "potential": "Convertir esa corriente en práctica: usar el contraste para ensayar, negociar reglas y reconocer la fuerza propia y ajena.",
+      "tension": "Si pierde regulación: la rivalidad puede escalar y convertir una diferencia fértil en desgaste colectivo.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": -2,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "abrupt",
+        "movement": [
+          "disrupt",
+          "change"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Cinco de Bastos encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con competition.",
+          "tension": "La sombra activa puede expresarse como conflicto evitado, competencia destructiva o energía dispersa.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Cinco de Bastos se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a competition.",
+          "tension": "La sombra activa puede expresarse como conflicto evitado, competencia destructiva o energía dispersa.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Cinco de Bastos se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como conflicto evitado, competencia destructiva o energía dispersa.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -2,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Cinco de Bastos conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como conflicto evitado, competencia destructiva o energía dispersa.",
+          "vector": {
+            "activation": 2,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "disrupt",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "transformer"
+    ],
+    "amplifies": [
+      "competition",
+      "friction",
+      "testing",
+      "initiative",
+      "passion"
+    ],
+    "challenges": [
+      "passivity",
+      "apathy",
+      "stagnation",
+      "five-wands-shadow"
+    ],
+    "resolves": [
+      "inertia",
+      "lack-of-motivation",
+      "five-wands-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

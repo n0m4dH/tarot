@@ -68,11 +68,11 @@ No será una repetición poética de la lectura canónica, sino una interpretaci
 ## Alcance de la primera versión
 
 - Tradición simbólica inicial: **Rider–Waite–Smith**.
-- Baraja inicial: **22 arcanos mayores**.
+- Baraja completa: **78 cartas** —22 arcanos mayores y 56 arcanos menores—.
 - Tirada única: **cruz latina de cinco cartas**.
 - Cartas derechas e invertidas.
 - Pregunta o intención opcional.
-- Introducción manual de cartas o extracción aleatoria.
+- Introducción manual de las cartas extraídas físicamente.
 - Lectura canónica y lectura energética claramente separadas.
 - Funcionamiento local en el navegador.
 - Sin cuentas, backend, sincronización ni servicios externos.
@@ -90,9 +90,22 @@ No será una repetición poética de la lectura canónica, sino una interpretaci
 
 Tarot es una herramienta experimental de interpretación simbólica y reflexión personal. Sus lecturas no sustituyen decisiones profesionales, médicas, psicológicas, jurídicas o financieras.
 
-## Siguiente fase
+## Modelo de la baraja
 
-Definir el modelo de datos de cada carta y probar manualmente varias combinaciones. El primer hito se alcanzará cuando una misma tirada pueda generar:
+Las 78 cartas comparten el mismo modelo interpretativo. Cada registro contiene:
+
+- identidad, arcano y palo;
+- arquetipos, temas, símbolos y correspondencias;
+- significado canónico derecho e invertido;
+- corriente energética, potencial, tensión y vector;
+- perfiles de inversión y reglas de combinación;
+- fuentes, versión y estado de revisión.
+
+**El Loco** y **El Mago** están validados. Los demás arcanos mayores y los 56 menores permanecen como borradores pendientes de revisión por Arya.
+
+## Hito interpretativo
+
+El motor debe conseguir que una misma tirada produzca:
 
 1. una lectura canónica consistente;
 2. una lectura energética claramente diferenciada;
@@ -122,4 +135,5 @@ Después puede abrirse `http://localhost:4173`.
 ```bash
 npm test
 ```
+
 

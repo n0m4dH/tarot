@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-pentacles-knight",
+  "order": 75,
+  "slug": "knight-of-pentacles",
+  "names": {
+    "es": "Caballero de Oros",
+    "en": "Knight of Pentacles"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "pentacles"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "builder",
+    "steward",
+    "knight-pentacles"
+  ],
+  "themes": [
+    "matter",
+    "body",
+    "work",
+    "resources",
+    "reliability",
+    "routine",
+    "steady-effort"
+  ],
+  "symbols": [
+    {
+      "name": "El caballo inmóvil",
+      "meaning": "Una fuerza disponible que prioriza evaluación y firmeza sobre velocidad."
+    },
+    {
+      "name": "Los campos arados",
+      "meaning": "El resultado acumulativo de una labor paciente y regular."
+    }
+  ],
+  "correspondences": {
+    "element": "earth",
+    "astrology": {
+      "type": "element",
+      "value": "earth"
+    },
+    "numerology": [
+      "court-knight",
+      "pentacles"
+    ]
+  },
+  "canonical": {
+    "core": "La constancia que avanza lentamente y cumple mediante método, cuidado y responsabilidad.",
+    "upright": {
+      "keywords": [
+        "reliability",
+        "routine",
+        "steady-effort",
+        "matter",
+        "body",
+        "work"
+      ],
+      "meaning": "La energía no busca velocidad sino continuidad; construye confianza porque vuelve, repite y termina lo acordado.",
+      "opportunity": "Crear una rutina realista y permitir que la repetición produzca seguridad y oficio.",
+      "warning": "La estabilidad puede endurecerse como estancamiento, terquedad o trabajo sin revisión."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "knight-pentacles-shadow"
+      ],
+      "meaning": "La dinámica de Caballero de Oros pierde regulación: puede bloquearse, exagerarse o replegarse como inercia, perfeccionismo lento o compromiso incumplido.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Caballero de Oros no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como inercia, perfeccionismo lento o compromiso incumplido."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando inercia, perfeccionismo lento o compromiso incumplido."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la constancia que avanza lentamente y cumple mediante método, cuidado y responsabilidad.",
+      "potential": "Convertir esa corriente en práctica: crear una rutina realista y permitir que la repetición produzca seguridad y oficio.",
+      "tension": "Si pierde regulación: la estabilidad puede endurecerse como estancamiento, terquedad o trabajo sin revisión.",
+      "vector": {
+        "activation": 0,
+        "expansion": -1,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 3,
+        "rhythm": "slow",
+        "movement": [
+          "structure",
+          "advance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Caballero de Oros encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con reliability.",
+          "tension": "La sombra activa puede expresarse como inercia, perfeccionismo lento o compromiso incumplido.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 2,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Caballero de Oros se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a reliability.",
+          "tension": "La sombra activa puede expresarse como inercia, perfeccionismo lento o compromiso incumplido.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "abrupt",
+            "movement": [
+              "structure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Caballero de Oros se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como inercia, perfeccionismo lento o compromiso incumplido.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 2,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Caballero de Oros conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como inercia, perfeccionismo lento o compromiso incumplido.",
+          "vector": {
+            "activation": 0,
+            "expansion": -2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "structure",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "challenger"
+    ],
+    "amplifies": [
+      "reliability",
+      "routine",
+      "steady-effort",
+      "stability",
+      "practice"
+    ],
+    "challenges": [
+      "instability",
+      "impracticality",
+      "neglect",
+      "knight-pentacles-shadow"
+    ],
+    "resolves": [
+      "scarcity",
+      "lack-of-foundation",
+      "knight-pentacles-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-two",
+  "order": 37,
+  "slug": "two-of-cups",
+  "names": {
+    "es": "Dos de Copas",
+    "en": "Two of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "two-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "union",
+    "reciprocity",
+    "attraction"
+  ],
+  "symbols": [
+    {
+      "name": "Las copas intercambiadas",
+      "meaning": "La reciprocidad consciente entre dos partes."
+    },
+    {
+      "name": "El caduceo alado",
+      "meaning": "La fuerza transformadora y compleja que emerge del vínculo."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "two",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "El encuentro recíproco entre dos centros que se reconocen sin dejar de ser distintos.",
+    "upright": {
+      "keywords": [
+        "union",
+        "reciprocity",
+        "attraction",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "La carta señala alianza, atracción o acuerdo cuando existe intercambio, consentimiento y capacidad de mirarse en igualdad.",
+      "opportunity": "Nombrar la reciprocidad y construir un vínculo donde dar y recibir puedan circular.",
+      "warning": "La conexión puede convertirse en fusión, proyección o dependencia de confirmación mutua."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "two-cups-shadow"
+      ],
+      "meaning": "La dinámica de Dos de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como desencuentro, desequilibrio relacional o vínculo fusionado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Dos de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como desencuentro, desequilibrio relacional o vínculo fusionado."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando desencuentro, desequilibrio relacional o vínculo fusionado."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: el encuentro recíproco entre dos centros que se reconocen sin dejar de ser distintos.",
+      "potential": "Convertir esa corriente en práctica: nombrar la reciprocidad y construir un vínculo donde dar y recibir puedan circular.",
+      "tension": "Si pierde regulación: la conexión puede convertirse en fusión, proyección o dependencia de confirmación mutua.",
+      "vector": {
+        "activation": 1,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 0,
+        "intensity": 4,
+        "rhythm": "gradual",
+        "movement": [
+          "bind",
+          "balance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Dos de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con union.",
+          "tension": "La sombra activa puede expresarse como desencuentro, desequilibrio relacional o vínculo fusionado.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Dos de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a union.",
+          "tension": "La sombra activa puede expresarse como desencuentro, desequilibrio relacional o vínculo fusionado.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -1,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "bind",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Dos de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como desencuentro, desequilibrio relacional o vínculo fusionado.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Dos de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como desencuentro, desequilibrio relacional o vínculo fusionado.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": -1,
+            "direction": 0,
+            "intensity": 4,
+            "rhythm": "gradual",
+            "movement": [
+              "bind",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "mirror",
+      "threshold"
+    ],
+    "amplifies": [
+      "union",
+      "reciprocity",
+      "attraction",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "two-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "two-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-ten",
+  "order": 45,
+  "slug": "ten-of-cups",
+  "names": {
+    "es": "Diez de Copas",
+    "en": "Ten of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "ten-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "emotional-fulfillment",
+    "family",
+    "harmony"
+  ],
+  "symbols": [
+    {
+      "name": "El arco de diez copas",
+      "meaning": "Una totalidad emocional que cubre y conecta el paisaje común."
+    },
+    {
+      "name": "La familia bajo el arco",
+      "meaning": "La alegría vivida como red, hogar y continuidad."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "ten",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "La plenitud afectiva que se construye como pertenencia, confianza y horizonte compartido.",
+    "upright": {
+      "keywords": [
+        "emotional-fulfillment",
+        "family",
+        "harmony",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "Los vínculos encuentran una forma de continuidad que incluye alegría, hogar simbólico y reconocimiento mutuo.",
+      "opportunity": "Cuidar la red relacional como práctica cotidiana y celebrar la diversidad de quienes la componen.",
+      "warning": "La imagen de armonía puede imponer un ideal familiar, negar conflictos o exigir felicidad permanente."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "ten-cups-shadow"
+      ],
+      "meaning": "La dinámica de Diez de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Diez de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando armonía rota, ideal familiar opresivo o desconexión dentro del vínculo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la plenitud afectiva que se construye como pertenencia, confianza y horizonte compartido.",
+      "potential": "Convertir esa corriente en práctica: cuidar la red relacional como práctica cotidiana y celebrar la diversidad de quienes la componen.",
+      "tension": "Si pierde regulación: la imagen de armonía puede imponer un ideal familiar, negar conflictos o exigir felicidad permanente.",
+      "vector": {
+        "activation": 1,
+        "expansion": 2,
+        "stability": 2,
+        "direction": 1,
+        "intensity": 5,
+        "rhythm": "gradual",
+        "movement": [
+          "complete",
+          "integrate"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Diez de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con emotional-fulfillment.",
+          "tension": "La sombra activa puede expresarse como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo.",
+          "vector": {
+            "activation": -1,
+            "expansion": 0,
+            "stability": 1,
+            "direction": -1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Diez de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a emotional-fulfillment.",
+          "tension": "La sombra activa puede expresarse como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "complete",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Diez de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 2,
+            "direction": -2,
+            "intensity": 4,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Diez de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como armonía rota, ideal familiar opresivo o desconexión dentro del vínculo.",
+          "vector": {
+            "activation": 1,
+            "expansion": 1,
+            "stability": 0,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "gradual",
+            "movement": [
+              "complete",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "closer",
+      "transformer"
+    ],
+    "amplifies": [
+      "emotional-fulfillment",
+      "family",
+      "harmony",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "ten-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "ten-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/n0m4dH/tarot/schemas/card.schema.json",
   "title": "Tarot card",
-  "description": "Modelo de datos para una carta del motor interpretativo de Tarot.",
+  "description": "Modelo de datos para una carta del motor interpretativo de Tarot: arcanos mayores y menores.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -30,13 +30,13 @@
     },
     "id": {
       "type": "string",
-      "pattern": "^major-(0[0-9]|1[0-9]|2[0-1])$",
+      "pattern": "^(?:major-(?:0[0-9]|1[0-9]|2[0-1])|minor-(?:wands|cups|swords|pentacles)-(?:ace|two|three|four|five|six|seven|eight|nine|ten|page|knight|queen|king))$",
       "description": "Identificador estable de la carta."
     },
     "order": {
       "type": "integer",
       "minimum": 0,
-      "maximum": 21
+      "maximum": 77
     },
     "slug": {
       "type": "string",
@@ -69,12 +69,54 @@
       ],
       "properties": {
         "type": {
-          "const": "major"
+          "type": "string",
+          "enum": [
+            "major",
+            "minor"
+          ]
         },
         "suit": {
-          "type": "null"
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "wands",
+            "cups",
+            "swords",
+            "pentacles",
+            null
+          ]
         }
-      }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "type": {
+              "const": "major"
+            },
+            "suit": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "minor"
+            },
+            "suit": {
+              "type": "string",
+              "enum": [
+                "wands",
+                "cups",
+                "swords",
+                "pentacles"
+              ]
+            }
+          }
+        }
+      ]
     },
     "tradition": {
       "type": "string",

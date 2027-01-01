@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-swords-seven",
+  "order": 56,
+  "slug": "seven-of-swords",
+  "names": {
+    "es": "Siete de Espadas",
+    "en": "Seven of Swords"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "swords"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "thinker",
+    "truth-seeker",
+    "seven-swords"
+  ],
+  "themes": [
+    "thought",
+    "truth",
+    "decision",
+    "conflict",
+    "strategy",
+    "secrecy",
+    "independence"
+  ],
+  "symbols": [
+    {
+      "name": "Las espadas tomadas a escondidas",
+      "meaning": "La acción estratégica separada del acuerdo colectivo."
+    },
+    {
+      "name": "Las dos espadas restantes",
+      "meaning": "Aquello que no puede controlarse o llevarse sin consecuencias."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "seven",
+      "swords"
+    ]
+  },
+  "canonical": {
+    "core": "La estrategia individual que actúa fuera de la mirada común y exige revisar intención y ética.",
+    "upright": {
+      "keywords": [
+        "strategy",
+        "secrecy",
+        "independence",
+        "thought",
+        "truth",
+        "decision"
+      ],
+      "meaning": "Puede ser necesario pensar de forma no convencional, reservar información o abandonar una estructura; también puede existir engaño o evasión de responsabilidad.",
+      "opportunity": "Distinguir autonomía de deslealtad y elegir una estrategia cuyos efectos puedan sostenerse.",
+      "warning": "La inteligencia táctica se distorsiona cuando ocultar sustituye a negociar o reparar."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "seven-swords-shadow"
+      ],
+      "meaning": "La dinámica de Siete de Espadas pierde regulación: puede bloquearse, exagerarse o replegarse como engaño expuesto, autoengaño o estrategia que pierde coherencia.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Siete de Espadas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como engaño expuesto, autoengaño o estrategia que pierde coherencia."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando engaño expuesto, autoengaño o estrategia que pierde coherencia."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la estrategia individual que actúa fuera de la mirada común y exige revisar intención y ética.",
+      "potential": "Convertir esa corriente en práctica: distinguir autonomía de deslealtad y elegir una estrategia cuyos efectos puedan sostenerse.",
+      "tension": "Si pierde regulación: la inteligencia táctica se distorsiona cuando ocultar sustituye a negociar o reparar.",
+      "vector": {
+        "activation": 1,
+        "expansion": 0,
+        "stability": -1,
+        "direction": 2,
+        "intensity": 4,
+        "rhythm": "fast",
+        "movement": [
+          "obscure",
+          "withdraw"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Siete de Espadas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con strategy.",
+          "tension": "La sombra activa puede expresarse como engaño expuesto, autoengaño o estrategia que pierde coherencia.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Siete de Espadas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a strategy.",
+          "tension": "La sombra activa puede expresarse como engaño expuesto, autoengaño o estrategia que pierde coherencia.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "obscure",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Siete de Espadas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como engaño expuesto, autoengaño o estrategia que pierde coherencia.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Siete de Espadas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como engaño expuesto, autoengaño o estrategia que pierde coherencia.",
+          "vector": {
+            "activation": 1,
+            "expansion": -1,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "fast",
+            "movement": [
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "challenger",
+      "threshold"
+    ],
+    "amplifies": [
+      "strategy",
+      "secrecy",
+      "independence",
+      "clarity",
+      "analysis"
+    ],
+    "challenges": [
+      "confusion",
+      "denial",
+      "indecision",
+      "seven-swords-shadow"
+    ],
+    "resolves": [
+      "ambiguity",
+      "lack-of-clarity",
+      "seven-swords-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}

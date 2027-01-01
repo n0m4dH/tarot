@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "minor-cups-eight",
+  "order": 43,
+  "slug": "eight-of-cups",
+  "names": {
+    "es": "Ocho de Copas",
+    "en": "Eight of Cups"
+  },
+  "arcana": {
+    "type": "minor",
+    "suit": "cups"
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "feeler",
+    "connector",
+    "eight-cups"
+  ],
+  "themes": [
+    "emotion",
+    "relationship",
+    "intuition",
+    "receptivity",
+    "departure",
+    "disillusionment",
+    "search"
+  ],
+  "symbols": [
+    {
+      "name": "Las copas ordenadas con un hueco",
+      "meaning": "Una estructura casi completa que no satisface la necesidad central."
+    },
+    {
+      "name": "La figura que se aleja",
+      "meaning": "El valor de abandonar lo conocido para buscar profundidad."
+    }
+  ],
+  "correspondences": {
+    "element": "water",
+    "astrology": {
+      "type": "element",
+      "value": "water"
+    },
+    "numerology": [
+      "eight",
+      "cups"
+    ]
+  },
+  "canonical": {
+    "core": "La decisión de dejar una situación emocionalmente agotada para buscar un sentido más profundo.",
+    "upright": {
+      "keywords": [
+        "departure",
+        "disillusionment",
+        "search",
+        "emotion",
+        "relationship",
+        "intuition"
+      ],
+      "meaning": "Aunque existe inversión afectiva, algo esencial falta; la retirada no niega lo vivido, sino que reconoce que ya no basta.",
+      "opportunity": "Aceptar el vacío, cerrar con honestidad y orientar el movimiento hacia una necesidad más verdadera.",
+      "warning": "Marcharse puede ser un acto de claridad o una repetición evasiva si no se comprende qué se abandona."
+    },
+    "reversed": {
+      "keywords": [
+        "blockage",
+        "excess",
+        "internalization",
+        "eight-cups-shadow"
+      ],
+      "meaning": "La dinámica de Ocho de Copas pierde regulación: puede bloquearse, exagerarse o replegarse como salida aplazada, huida repetitiva o retorno a lo agotado.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La cualidad central de Ocho de Copas no encuentra una vía practicable y queda detenida antes de producir cambio."
+        },
+        {
+          "type": "excess",
+          "text": "La dinámica ocupa demasiado espacio y expresa su sombra como salida aplazada, huida repetitiva o retorno a lo agotado."
+        },
+        {
+          "type": "internalization",
+          "text": "El proceso permanece dentro como percepción, deseo o preocupación, pero todavía no se traduce en relación o acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La cualidad original se desvía de su propósito y termina reforzando salida aplazada, huida repetitiva o retorno a lo agotado."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "La carta concentra el campo en su dinámica central: la decisión de dejar una situación emocionalmente agotada para buscar un sentido más profundo.",
+      "potential": "Convertir esa corriente en práctica: aceptar el vacío, cerrar con honestidad y orientar el movimiento hacia una necesidad más verdadera.",
+      "tension": "Si pierde regulación: marcharse puede ser un acto de claridad o una repetición evasiva si no se comprende qué se abandona.",
+      "vector": {
+        "activation": -1,
+        "expansion": -1,
+        "stability": 0,
+        "direction": 1,
+        "intensity": 4,
+        "rhythm": "slow",
+        "movement": [
+          "withdraw",
+          "advance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente de Ocho de Copas encuentra resistencia y no logra circular hacia una forma concreta.",
+          "potential": "Localizar el punto exacto de resistencia y recuperar un movimiento mínimo relacionado con departure.",
+          "tension": "La sombra activa puede expresarse como salida aplazada, huida repetitiva o retorno a lo agotado.",
+          "vector": {
+            "activation": -2,
+            "expansion": -2,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La corriente de Ocho de Copas se intensifica sin suficiente regulación y ocupa más espacio del que el campo puede integrar.",
+          "potential": "Reducir intensidad y devolver proporción, límite y escucha a departure.",
+          "tension": "La sombra activa puede expresarse como salida aplazada, huida repetitiva o retorno a lo agotado.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "withdraw",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La corriente de Ocho de Copas se repliega hacia el interior como experiencia todavía no expresada.",
+          "potential": "Dar lenguaje a la experiencia interna y elegir una vía segura para hacerla visible.",
+          "tension": "La sombra activa puede expresarse como salida aplazada, huida repetitiva o retorno a lo agotado.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La corriente de Ocho de Copas conserva fuerza, pero se orienta hacia una forma que contradice su sentido central.",
+          "potential": "Restablecer coherencia entre intención, medios y efectos antes de continuar.",
+          "tension": "La sombra activa puede expresarse como salida aplazada, huida repetitiva o retorno a lo agotado.",
+          "vector": {
+            "activation": -1,
+            "expansion": -2,
+            "stability": -2,
+            "direction": 1,
+            "intensity": 4,
+            "rhythm": "suspended",
+            "movement": [
+              "withdraw",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "amplifier",
+      "transformer"
+    ],
+    "amplifies": [
+      "departure",
+      "disillusionment",
+      "search",
+      "empathy",
+      "bonding"
+    ],
+    "challenges": [
+      "detachment",
+      "emotional-avoidance",
+      "isolation",
+      "eight-cups-shadow"
+    ],
+    "resolves": [
+      "disconnection",
+      "emotional-silence",
+      "eight-cups-stagnation"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Borrador de arcano menor pendiente de revisión y validación por Arya."
+  }
+}
