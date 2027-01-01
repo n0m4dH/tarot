@@ -249,8 +249,8 @@
     "golden-dawn-book-t-1912"
   ],
   "review": {
-    "status": "draft",
-    "contentVersion": "0.1.0",
-    "notes": "Segunda carta del conjunto. Pendiente de validación editorial."
+    "status": "validated",
+    "contentVersion": "1.0.0",
+    "notes": "Contenido validado por Arya el 2027-01-01."
   }
 }
