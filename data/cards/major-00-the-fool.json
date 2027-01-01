@@ -226,8 +226,8 @@
     "waite-pictorial-key-1910"
   ],
   "review": {
-    "status": "draft",
-    "contentVersion": "0.1.0",
-    "notes": "Primera carta utilizada para probar y refinar el modelo de datos. Pendiente de validación editorial."
+    "status": "validated",
+    "contentVersion": "1.0.0",
+    "notes": "Contenido validado por Arya el 2027-01-01."
   }
 }
