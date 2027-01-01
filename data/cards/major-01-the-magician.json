@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "major-01",
+  "order": 1,
+  "slug": "the-magician",
+  "names": {
+    "es": "El Mago",
+    "en": "The Magician"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "creator",
+    "channel",
+    "craftsperson",
+    "communicator",
+    "agent"
+  ],
+  "themes": [
+    "will",
+    "skill",
+    "focus",
+    "agency",
+    "manifestation",
+    "resourcefulness",
+    "communication",
+    "alignment"
+  ],
+  "symbols": [
+    {
+      "name": "El signo del infinito",
+      "meaning": "La continuidad del potencial y la posibilidad de sostener el proceso de realización más allá de un único acto."
+    },
+    {
+      "name": "El cinturón-serpiente",
+      "meaning": "El ciclo de renovación que enlaza poder, aprendizaje y transformación continua."
+    },
+    {
+      "name": "La vara elevada y la mano dirigida a la tierra",
+      "meaning": "La función de canal: recibir una intención, conducirla y convertirla en expresión concreta."
+    },
+    {
+      "name": "Los cuatro símbolos del tarot sobre la mesa",
+      "meaning": "Los recursos de la vida material, emocional, mental y creativa disponibles para ser combinados conscientemente."
+    },
+    {
+      "name": "Las rosas y los lirios",
+      "meaning": "La aspiración cultivada mediante la integración del deseo, la claridad y la disciplina."
+    },
+    {
+      "name": "La mesa de trabajo",
+      "meaning": "El espacio donde el potencial deja de ser abstracto y se organiza como acción, técnica y resultado."
+    }
+  ],
+  "correspondences": {
+    "element": null,
+    "astrology": {
+      "type": "planet",
+      "value": "mercury"
+    },
+    "numerology": [
+      "one",
+      "unity",
+      "focused-will",
+      "manifestation"
+    ]
+  },
+  "canonical": {
+    "core": "La capacidad de concentrar voluntad, conocimiento y recursos para convertir una posibilidad en una acción consciente.",
+    "upright": {
+      "keywords": [
+        "will",
+        "skill",
+        "focus",
+        "initiative",
+        "resourcefulness",
+        "manifestation",
+        "communication"
+      ],
+      "meaning": "La voluntad se vuelve operativa. Existen recursos, conocimiento o capacidad suficientes para intervenir en la situación, combinarlos con intención y producir una modificación concreta.",
+      "opportunity": "Definir con claridad qué se quiere realizar, reunir los medios disponibles y dar forma visible a la intención mediante una acción competente.",
+      "warning": "La confianza en la propia capacidad puede ocultar límites, convertir la habilidad en artificio o utilizar la comunicación para controlar en lugar de crear."
+    },
+    "reversed": {
+      "keywords": [
+        "manipulation",
+        "disquiet",
+        "misdirection",
+        "scattered-will",
+        "self-doubt",
+        "deception",
+        "misuse-of-skill"
+      ],
+      "meaning": "La conexión entre intención, recursos y acción se debilita o se distorsiona. La capacidad puede quedar bloqueada por inseguridad y dispersión, o utilizarse para imponer, aparentar o manipular.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La duda o la inquietud impiden reconocer y utilizar capacidades que ya están disponibles."
+        },
+        {
+          "type": "excess",
+          "text": "La voluntad intenta dominar la situación y reduce a las demás personas o elementos a simples instrumentos."
+        },
+        {
+          "type": "internalization",
+          "text": "La capacidad permanece en forma de planificación, ensayo mental o identidad potencial sin convertirse todavía en acción."
+        },
+        {
+          "type": "distortion",
+          "text": "La técnica y la comunicación se emplean para construir apariencia, confusión o engaño en vez de coherencia."
+        },
+        {
+          "type": "delay",
+          "text": "La dispersión entre demasiados recursos, ideas o estrategias impide materializar una dirección."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente concentrada enlaza intención, conocimiento y materia, orientando los recursos disponibles hacia un resultado.",
+      "potential": "Transformar una posibilidad difusa en una acción definida, comunicable y capaz de modificar el entorno.",
+      "tension": "La concentración puede endurecerse como control y hacer que el resultado importe más que la relación con aquello que se transforma.",
+      "vector": {
+        "activation": 2,
+        "expansion": 1,
+        "stability": 1,
+        "direction": 2,
+        "intensity": 4,
+        "rhythm": "fast",
+        "movement": [
+          "direct",
+          "initiate",
+          "structure"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La energía no logra atravesar el canal entre intención y acción; los recursos permanecen accesibles pero desconectados.",
+          "potential": "Reducir el ruido, reconocer una capacidad concreta y devolverle una dirección verificable.",
+          "tension": "La inseguridad puede presentarse como incapacidad aunque el verdadero problema sea la falta de concentración.",
+          "vector": {
+            "activation": -1,
+            "expansion": -1,
+            "stability": -1,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La voluntad se proyecta con demasiada fuerza y trata de ordenar todo el campo desde un único centro de control.",
+          "potential": "Convertir dominio en coordinación y utilizar la capacidad para facilitar en lugar de imponer.",
+          "tension": "La eficacia puede transformarse en manipulación, instrumentalización o incapacidad para escuchar otras fuerzas.",
+          "vector": {
+            "activation": 2,
+            "expansion": 1,
+            "stability": -1,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "fast",
+            "movement": [
+              "direct",
+              "bind"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "La capacidad se concentra en el interior como idea, preparación o autodefinición, pero todavía no circula hacia el mundo.",
+          "potential": "Usar la preparación para construir una primera acción pequeña que ponga a prueba la intención.",
+          "tension": "El pensamiento puede producir una sensación de avance que sustituya a la transformación real.",
+          "vector": {
+            "activation": 0,
+            "expansion": 0,
+            "stability": 0,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        },
+        {
+          "mode": "distortion",
+          "current": "La energía conserva potencia y dirección, pero se desvía hacia la apariencia, el artificio o la confusión.",
+          "potential": "Recuperar la coherencia entre intención declarada, medios utilizados y efectos producidos.",
+          "tension": "La habilidad puede ocultar la falta de verdad interna y hacer convincente una dirección que no es sostenible.",
+          "vector": {
+            "activation": 1,
+            "expansion": 0,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 4,
+            "rhythm": "fast",
+            "movement": [
+              "direct",
+              "obscure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "amplifier",
+      "transformer",
+      "guide"
+    ],
+    "amplifies": [
+      "will",
+      "skill",
+      "focus",
+      "manifestation",
+      "communication",
+      "agency"
+    ],
+    "challenges": [
+      "passivity",
+      "dispersion",
+      "powerlessness",
+      "incoherence",
+      "unused-potential"
+    ],
+    "resolves": [
+      "indecision",
+      "lack-of-direction",
+      "unexpressed-intention",
+      "unused-resources"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910",
+    "golden-dawn-book-t-1912"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Segunda carta del conjunto. Pendiente de validación editorial."
+  }
+}
