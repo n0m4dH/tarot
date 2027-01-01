@@ -1,0 +1,524 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/n0m4dH/tarot/schemas/card.schema.json",
+  "title": "Tarot card",
+  "description": "Modelo de datos para una carta del motor interpretativo de Tarot.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "order",
+    "slug",
+    "names",
+    "arcana",
+    "tradition",
+    "archetypes",
+    "themes",
+    "symbols",
+    "correspondences",
+    "canonical",
+    "energetic",
+    "combination",
+    "sourceRefs",
+    "review"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^major-(0[0-9]|1[0-9]|2[0-1])$",
+      "description": "Identificador estable de la carta."
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 21
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "names": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "es",
+        "en"
+      ],
+      "properties": {
+        "es": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "arcana": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "suit"
+      ],
+      "properties": {
+        "type": {
+          "const": "major"
+        },
+        "suit": {
+          "type": "null"
+        }
+      }
+    },
+    "tradition": {
+      "type": "string",
+      "const": "rider-waite-smith"
+    },
+    "archetypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/tag"
+      }
+    },
+    "themes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/tag"
+      }
+    },
+    "symbols": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "meaning"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "correspondences": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "element",
+        "astrology",
+        "numerology"
+      ],
+      "properties": {
+        "element": {
+          "type": "string",
+          "enum": [
+            "air",
+            "fire",
+            "water",
+            "earth",
+            "spirit"
+          ]
+        },
+        "astrology": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "value"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "planet",
+                "sign",
+                "element",
+                "none"
+              ]
+            },
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "numerology": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        }
+      }
+    },
+    "canonical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "core",
+        "upright",
+        "reversed"
+      ],
+      "properties": {
+        "core": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upright": {
+          "$ref": "#/$defs/canonicalUpright"
+        },
+        "reversed": {
+          "$ref": "#/$defs/canonicalReversed"
+        }
+      }
+    },
+    "energetic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "upright",
+        "reversed"
+      ],
+      "properties": {
+        "upright": {
+          "$ref": "#/$defs/energeticOrientation"
+        },
+        "reversed": {
+          "$ref": "#/$defs/energeticOrientation"
+        }
+      }
+    },
+    "combination": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "roles",
+        "amplifies",
+        "challenges",
+        "resolves"
+      ],
+      "properties": {
+        "roles": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "initiator",
+              "amplifier",
+              "stabilizer",
+              "challenger",
+              "transformer",
+              "integrator",
+              "closer",
+              "mirror",
+              "guide",
+              "threshold"
+            ]
+          }
+        },
+        "amplifies": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        },
+        "challenges": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        },
+        "resolves": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        }
+      }
+    },
+    "artwork": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "src",
+        "alt",
+        "credit",
+        "license"
+      ],
+      "properties": {
+        "src": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sourceRefs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/tag"
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "contentVersion",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "reviewed",
+            "validated"
+          ]
+        },
+        "contentVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "tag": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "canonicalUpright": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "keywords",
+        "meaning",
+        "opportunity",
+        "warning"
+      ],
+      "properties": {
+        "keywords": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "opportunity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "warning": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "canonicalReversed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "keywords",
+        "meaning",
+        "modes"
+      ],
+      "properties": {
+        "keywords": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/tag"
+          }
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "text"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "blockage",
+                  "excess",
+                  "internalization",
+                  "distortion",
+                  "delay",
+                  "release"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "energeticOrientation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "current",
+        "potential",
+        "tension",
+        "vector"
+      ],
+      "properties": {
+        "current": {
+          "type": "string",
+          "minLength": 1
+        },
+        "potential": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tension": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vector": {
+          "$ref": "#/$defs/energyVector"
+        }
+      }
+    },
+    "energyVector": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "activation",
+        "expansion",
+        "stability",
+        "direction",
+        "intensity",
+        "rhythm",
+        "movement"
+      ],
+      "properties": {
+        "activation": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "expansion": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "stability": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "direction": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "intensity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "rhythm": {
+          "type": "string",
+          "enum": [
+            "suspended",
+            "slow",
+            "gradual",
+            "fast",
+            "abrupt"
+          ]
+        },
+        "movement": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "initiate",
+              "direct",
+              "incubate",
+              "nurture",
+              "structure",
+              "transmit",
+              "choose",
+              "advance",
+              "regulate",
+              "withdraw",
+              "change",
+              "balance",
+              "suspend",
+              "transform",
+              "integrate",
+              "bind",
+              "disrupt",
+              "restore",
+              "obscure",
+              "reveal",
+              "awaken",
+              "complete"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
