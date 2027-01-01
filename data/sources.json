@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "id": "waite-pictorial-key-1910",
+      "type": "primary",
+      "title": "The Pictorial Key to the Tarot",
+      "author": "Arthur Edward Waite",
+      "illustrator": "Pamela Colman Smith",
+      "firstPublished": 1910,
+      "editionUsed": "Transcripción validada en Wikisource de la reimpresión de 1922",
+      "urls": {
+        "work": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot",
+        "innerSymbolism": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "divinatoryMeanings": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3"
+      },
+      "accessedAt": "2027-01-01",
+      "license": "Public domain",
+      "notes": "Fuente primaria para la descripción visual, el simbolismo interior y los significados divinatorios atribuidos por Waite."
+    }
+  ]
+}
