@@ -107,14 +107,17 @@ Esto evita tratar todas las inversiones como automáticamente negativas.
 
 La energía es aquí un **lenguaje simbólico operacional**, no una magnitud física ni una afirmación objetiva sobre fuerzas medibles.
 
-Cada orientación contiene:
+La posición derecha contiene un perfil principal. La posición invertida contiene uno o varios perfiles asociados a sus posibles modos de manifestación —por ejemplo, bloqueo o exceso— porque una inversión puede alterar la energía en direcciones opuestas.
 
 | Campo | Función |
 |---|---|
+| `mode` | Forma de inversión; solo aparece en los perfiles invertidos |
 | `current` | Corriente que introduce la carta |
 | `potential` | Capacidad de desarrollo o apertura |
 | `tension` | Fricción, bloqueo o coste asociado |
 | `vector` | Firma estructurada que el motor puede comparar |
+
+El contexto de la pregunta, la posición y las cartas relacionadas permitirán que el motor seleccione el perfil invertido más coherente. Esta estructura se incorporó en la versión `1.1.0` del esquema al comprobar que El Loco invertido podía expresar tanto apatía como impulsividad.
 
 ### Vector energético
 
