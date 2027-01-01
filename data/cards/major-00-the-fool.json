@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "major-00",
+  "order": 0,
+  "slug": "the-fool",
+  "names": {
+    "es": "El Loco",
+    "en": "The Fool"
+  },
+  "arcana": {
+    "type": "major",
+    "suit": null
+  },
+  "tradition": "rider-waite-smith",
+  "archetypes": [
+    "traveler",
+    "beginner",
+    "seeker",
+    "free-spirit"
+  ],
+  "themes": [
+    "beginning",
+    "freedom",
+    "openness",
+    "trust",
+    "risk",
+    "experience",
+    "potential"
+  ],
+  "symbols": [
+    {
+      "name": "El precipicio",
+      "meaning": "El umbral entre el terreno conocido y una experiencia que todavía no puede anticiparse por completo."
+    },
+    {
+      "name": "El perro",
+      "meaning": "El instinto que acompaña, anima y al mismo tiempo advierte de los límites inmediatos."
+    },
+    {
+      "name": "La rosa blanca",
+      "meaning": "La apertura y la intención todavía no cargadas por la experiencia."
+    },
+    {
+      "name": "El hatillo",
+      "meaning": "La memoria y los recursos latentes que la persona lleva consigo aunque aún no los haya desplegado."
+    },
+    {
+      "name": "El sol",
+      "meaning": "La continuidad interior que ilumina el origen del viaje incluso cuando el destino aún no es visible."
+    },
+    {
+      "name": "Las montañas",
+      "meaning": "La dimensión elevada y exigente del camino que se abre más allá del primer paso."
+    },
+    {
+      "name": "La mirada elevada",
+      "meaning": "La atención orientada hacia la posibilidad y el horizonte, con el riesgo de perder contacto con el suelo inmediato."
+    }
+  ],
+  "correspondences": {
+    "element": "air",
+    "astrology": {
+      "type": "element",
+      "value": "air"
+    },
+    "numerology": [
+      "zero",
+      "pure-potential",
+      "cycle-before-form"
+    ]
+  },
+  "canonical": {
+    "core": "El impulso de salir de lo conocido para buscar experiencia, movido por apertura, confianza y un potencial que todavía no ha adquirido forma.",
+    "upright": {
+      "keywords": [
+        "beginning",
+        "freedom",
+        "openness",
+        "spontaneity",
+        "trust",
+        "exploration"
+      ],
+      "meaning": "Se abre una experiencia nueva que pide disponibilidad, curiosidad y voluntad de avanzar sin disponer todavía de todas las respuestas. La carta habla menos de un destino cerrado que del gesto de comenzar.",
+      "opportunity": "Explorar una posibilidad, abandonar una estructura agotada y aprender mediante la experiencia directa.",
+      "warning": "La confianza no elimina las consecuencias. La libertad puede convertirse en imprudencia si el entusiasmo desconecta de los límites y del contexto."
+    },
+    "reversed": {
+      "keywords": [
+        "carelessness",
+        "dispersion",
+        "apathy",
+        "recklessness",
+        "avoidance",
+        "vanity"
+      ],
+      "meaning": "El impulso de comenzar pierde su centro: puede quedar bloqueado por ausencia o apatía, dispersarse sin dirección o precipitarse sin reconocer los límites.",
+      "modes": [
+        {
+          "type": "blockage",
+          "text": "La inseguridad o la apatía detienen el paso antes de atravesar el umbral."
+        },
+        {
+          "type": "excess",
+          "text": "El entusiasmo se convierte en impulsividad y actúa como si el riesgo no existiera."
+        },
+        {
+          "type": "internalization",
+          "text": "La posibilidad de comenzar permanece como fantasía interior y todavía no encuentra una acción concreta."
+        },
+        {
+          "type": "distortion",
+          "text": "La libertad se confunde con ausencia de responsabilidad, atención o compromiso."
+        },
+        {
+          "type": "delay",
+          "text": "La dispersión y la falta de presencia aplazan repetidamente el comienzo."
+        }
+      ]
+    }
+  },
+  "energetic": {
+    "upright": {
+      "current": "Una corriente abierta y ascendente desplaza la atención desde lo conocido hacia una posibilidad que todavía no tiene forma.",
+      "potential": "Liberar movimiento, curiosidad y capacidad de experimentar sin quedar aprisionada por certezas previas.",
+      "tension": "La ligereza puede separar la conciencia del terreno inmediato y transformar apertura en exposición innecesaria.",
+      "vector": {
+        "activation": 2,
+        "expansion": 2,
+        "stability": -1,
+        "direction": 2,
+        "intensity": 4,
+        "rhythm": "fast",
+        "movement": [
+          "initiate",
+          "advance"
+        ]
+      }
+    },
+    "reversed": {
+      "profiles": [
+        {
+          "mode": "blockage",
+          "current": "La corriente se detiene ante el umbral y la energía disponible pierde impulso antes de convertirse en experiencia.",
+          "potential": "Reconocer qué temor o desconexión está inmovilizando el comienzo y reducir el paso a una acción mínima.",
+          "tension": "La suspensión prolongada puede transformarse en apatía, ausencia o renuncia silenciosa.",
+          "vector": {
+            "activation": -2,
+            "expansion": -1,
+            "stability": 0,
+            "direction": -1,
+            "intensity": 3,
+            "rhythm": "suspended",
+            "movement": [
+              "suspend",
+              "withdraw"
+            ]
+          }
+        },
+        {
+          "mode": "excess",
+          "current": "La energía irrumpe hacia fuera sin integrar información suficiente sobre el terreno que atraviesa.",
+          "potential": "Conservar la frescura del impulso mientras se recuperan presencia, límite y capacidad de elección.",
+          "tension": "La aceleración, la dispersión y la sensación de invulnerabilidad aumentan la exposición al error.",
+          "vector": {
+            "activation": 2,
+            "expansion": 2,
+            "stability": -2,
+            "direction": 2,
+            "intensity": 5,
+            "rhythm": "abrupt",
+            "movement": [
+              "initiate",
+              "disrupt"
+            ]
+          }
+        },
+        {
+          "mode": "internalization",
+          "current": "El movimiento existe como imagen, deseo o posibilidad interior, pero aún no encuentra una vía de expresión.",
+          "potential": "Usar la incubación para distinguir una llamada auténtica de una fantasía evasiva.",
+          "tension": "La imaginación puede sustituir indefinidamente al primer contacto con la realidad.",
+          "vector": {
+            "activation": 0,
+            "expansion": 1,
+            "stability": -1,
+            "direction": -2,
+            "intensity": 3,
+            "rhythm": "slow",
+            "movement": [
+              "incubate",
+              "suspend"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "combination": {
+    "roles": [
+      "initiator",
+      "challenger",
+      "threshold"
+    ],
+    "amplifies": [
+      "beginning",
+      "freedom",
+      "change",
+      "risk",
+      "spontaneity",
+      "possibility"
+    ],
+    "challenges": [
+      "control",
+      "routine",
+      "certainty",
+      "immobility",
+      "rigidity"
+    ],
+    "resolves": [
+      "stagnation",
+      "fear-of-change",
+      "overplanning"
+    ]
+  },
+  "sourceRefs": [
+    "waite-pictorial-key-1910"
+  ],
+  "review": {
+    "status": "draft",
+    "contentVersion": "0.1.0",
+    "notes": "Primera carta utilizada para probar y refinar el modelo de datos. Pendiente de validación editorial."
+  }
+}
