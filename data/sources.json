@@ -17,6 +17,22 @@
       "accessedAt": "2027-01-01",
       "license": "Public domain",
       "notes": "Fuente primaria para la descripción visual, el simbolismo interior y los significados divinatorios atribuidos por Waite."
+    },
+    {
+      "id": "golden-dawn-book-t-1912",
+      "type": "primary",
+      "title": "Book T: A Description of the Cards of the Tarot",
+      "author": "Hermetic Order of the Golden Dawn",
+      "editor": "Aleister Crowley",
+      "firstPublished": 1912,
+      "editionUsed": "Transcripción de la edición publicada en The Equinox I(8)",
+      "urls": {
+        "work": "https://tarot.recursive.eco/pages/book-t.html",
+        "scan": "https://jantetteroo.com/wp-content/uploads/2023/02/Mathers_and_felkin_golden_dawn_book_t_th.pdf"
+      },
+      "accessedAt": "2027-01-01",
+      "license": "Public domain",
+      "notes": "Fuente primaria para las atribuciones astrológicas y elementales de los arcanos."
     }
   ]
 }
