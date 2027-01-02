@@ -175,12 +175,12 @@ function relationshipByLabel(relations, label) {
 
 function bridgeFor(relation, destination) {
   if (relation?.type === "reinforcement") {
-    return `Esa corriente llega a ${destination} con continuidad y se refuerza`;
+    return `Esa corriente llega ${destination} con continuidad y se refuerza`;
   }
   if (relation?.type === "tension") {
-    return `Al llegar a ${destination} aparece un contraste que obliga a reajustar la dirección`;
+    return `Al llegar ${destination} aparece un contraste que obliga a reajustar la dirección`;
   }
-  return `Al llegar a ${destination}, esa corriente cambia de forma`;
+  return `Al llegar ${destination}, esa corriente cambia de forma`;
 }
 
 function buildSpreadPattern(entries, relations) {
@@ -310,7 +310,7 @@ function positionCanonical(entry) {
       card: entry.card.names.es,
       orientation: entry.orientationLabel,
       text: `${entry.position.canonicalLead}: ${entry.canonical.meaning}`,
-      detail: `Puede abrir ${asClause(entry.canonical.opportunity)}. Conviene vigilar ${asClause(entry.canonical.warning)}.`
+      detail: `Oportunidad: ${entry.canonical.opportunity} Advertencia: ${entry.canonical.warning}`
     };
   }
 
@@ -331,7 +331,7 @@ function positionEnergetic(entry) {
     card: entry.card.names.es,
     orientation: entry.orientationLabel,
     text: `${entry.position.energeticLead}: ${entry.energetic.current}`,
-    detail: `El potencial consiste en ${asClause(entry.energetic.potential)}. La tensión aparece cuando ${asClause(entry.energetic.tension)}.`
+    detail: `Potencial: ${entry.energetic.potential} Tensión: ${entry.energetic.tension}`
   };
 }
 
@@ -352,8 +352,8 @@ function buildCanonical(entries, relations, pattern, question) {
 
   const trajectory = [
     `${past.card.names.es} muestra el antecedente: ${asClause(selectedCanonical(past))}.`,
-    `${bridgeFor(pastCurrent, "el presente")}: ${current.card.names.es} señala ${asClause(selectedCanonical(current))}.`,
-    `${bridgeFor(currentFuture, "el futuro cercano")}: ${future.card.names.es} apunta hacia ${asClause(selectedCanonical(future))}.`
+    `${bridgeFor(pastCurrent, "al presente")}: ${current.card.names.es} indica que ${asClause(selectedCanonical(current))}.`,
+    `${bridgeFor(currentFuture, "al futuro cercano")}: ${future.card.names.es} indica que ${asClause(selectedCanonical(future))}.`
   ].join(" ");
 
   const environmentBridge = environmentCurrent?.type === "tension"
