@@ -52,7 +52,7 @@
 
         <div class="form-actions">
           <button class="button button--primary" type="submit">
-            <span>Interpretar tirada</span>
+            <span>Preparar lectura</span>
             <span aria-hidden="true">→</span>
           </button>
           <button id="reset-button" class="button button--ghost" type="button">Limpiar</button>
@@ -64,41 +64,70 @@
       <div class="results-heading">
         <div>
           <p class="step-label">PASO 2</p>
-          <h2 id="results-title">Lectura de la tirada</h2>
+          <h2 id="results-title">Explora tu tirada</h2>
         </div>
         <p id="reading-context" class="reading-context"></p>
       </div>
 
-      <div class="result-grid">
-        <article class="result-panel result-panel--canonical" aria-labelledby="canonical-title">
-          <header class="result-panel__header">
-            <span class="result-icon" aria-hidden="true">Ⅰ</span>
-            <div>
-              <p>TRADICIÓN Y POSICIÓN</p>
-              <h3 id="canonical-title">Lectura canónica</h3>
-            </div>
-          </header>
-          <div id="canonical-summary" class="reading-summary"></div>
-          <div id="canonical-positions" class="position-readings"></div>
-          <div id="canonical-relations" class="relations-block"></div>
-        </article>
-
-        <article class="result-panel result-panel--energetic" aria-labelledby="energetic-title">
-          <header class="result-panel__header">
-            <span class="result-icon" aria-hidden="true">Ⅱ</span>
-            <div>
-              <p>DINÁMICA DEL CONJUNTO</p>
-              <h3 id="energetic-title">Lectura energética</h3>
-            </div>
-          </header>
-          <div id="energetic-summary" class="reading-summary"></div>
-          <div id="energy-vector" class="energy-vector" aria-label="Vector energético de la tirada"></div>
-          <div id="energetic-positions" class="position-readings"></div>
-          <div id="focus-block" class="focus-block"></div>
-        </article>
+      <div class="learning-intro">
+        <p class="eyebrow">MODO APRENDIZAJE</p>
+        <h3>Lee primero las cartas con tu propia voz</h3>
+        <p>Observa cómo cambia cada significado según su posición y orientación. Después escribe tu lectura del conjunto antes de consultar la síntesis de NHT.</p>
       </div>
 
-      <p class="reflection-note">Esta lectura utiliza lenguaje simbólico para facilitar reflexión y no constituye una predicción objetiva.</p>
+      <div id="study-cards" class="study-cards" aria-label="Significados de las cartas seleccionadas"></div>
+
+      <div class="personal-reading">
+        <label for="personal-interpretation">Mi interpretación de la tirada</label>
+        <p>¿Qué historia forman las cartas? Busca el recorrido pasado–presente–futuro, la influencia del entorno y la dirección que propone el foco.</p>
+        <textarea id="personal-interpretation" rows="7" maxlength="4000" placeholder="Escribe aquí tu lectura antes de ver la interpretación de NHT…"></textarea>
+      </div>
+
+      <div class="interpretation-actions">
+        <button id="toggle-interpretation" class="button button--secondary" type="button" aria-expanded="false" aria-controls="nht-interpretation">
+          <span>Mostrar interpretación de NHT</span>
+          <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+
+      <div id="nht-interpretation" class="nht-interpretation" hidden>
+        <div class="nht-heading">
+          <p class="step-label">PASO 3</p>
+          <h3>Contrasta tu lectura con NHT</h3>
+          <p>NHT relaciona posiciones, orientaciones, tensiones y continuidades. No sustituye tu interpretación: ofrece una segunda estructura para compararla.</p>
+        </div>
+
+        <div class="result-grid">
+          <article class="result-panel result-panel--canonical" aria-labelledby="canonical-title">
+            <header class="result-panel__header">
+              <span class="result-icon" aria-hidden="true">Ⅰ</span>
+              <div>
+                <p>TRADICIÓN Y POSICIÓN</p>
+                <h3 id="canonical-title">Lectura canónica</h3>
+              </div>
+            </header>
+            <div id="canonical-summary" class="reading-summary"></div>
+            <div id="canonical-positions" class="position-readings"></div>
+            <div id="canonical-relations" class="relations-block"></div>
+          </article>
+
+          <article class="result-panel result-panel--energetic" aria-labelledby="energetic-title">
+            <header class="result-panel__header">
+              <span class="result-icon" aria-hidden="true">Ⅱ</span>
+              <div>
+                <p>DINÁMICA DEL CONJUNTO</p>
+                <h3 id="energetic-title">Lectura energética</h3>
+              </div>
+            </header>
+            <div id="energetic-summary" class="reading-summary"></div>
+            <div id="energy-vector" class="energy-vector" aria-label="Vector energético de la tirada"></div>
+            <div id="energetic-positions" class="position-readings"></div>
+            <div id="focus-block" class="focus-block"></div>
+          </article>
+        </div>
+
+        <p class="reflection-note">Esta lectura utiliza lenguaje simbólico para facilitar reflexión y no constituye una predicción objetiva.</p>
+      </div>
     </section>
   </main>
 

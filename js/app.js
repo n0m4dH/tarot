@@ -8,6 +8,10 @@ const resetButton = document.querySelector("#reset-button");
 const questionInput = document.querySelector("#question");
 const resultsSection = document.querySelector("#results");
 const submitButton = form.querySelector("button[type='submit']");
+const studyCards = document.querySelector("#study-cards");
+const personalInterpretation = document.querySelector("#personal-interpretation");
+const toggleInterpretationButton = document.querySelector("#toggle-interpretation");
+const nhtInterpretation = document.querySelector("#nht-interpretation");
 
 let cards = [];
 let cardById = new Map();
@@ -49,7 +53,7 @@ async function loadData() {
   spread = spreadData;
   renderSpreadInputs();
   submitButton.disabled = false;
-  submitButton.querySelector("span").textContent = "Interpretar tirada";
+  submitButton.querySelector("span").textContent = "Preparar lectura";
 }
 
 function renderSpreadInputs() {
@@ -178,10 +182,78 @@ function clearMessage() {
 
 function renderSummary(targetId, reading) {
   const target = document.querySelector(targetId);
-  target.replaceChildren(
-    element("strong", "", reading.title),
-    element("p", "", reading.summary)
+  const content = [
+    [reading.summary, ""],
+    [reading.trajectory, "reading-summary__trajectory"],
+    [reading.synthesis, "reading-summary__synthesis"],
+    [reading.pattern, "reading-summary__pattern"]
+  ].filter(([text]) => text);
+
+  target.replaceChildren(element("strong", "", reading.title));
+  for (const [text, className] of content) {
+    target.append(element("p", className, text));
+  }
+}
+
+function detailRow(label, text) {
+  const wrapper = element("div", "study-card__detail");
+  wrapper.append(
+    element("dt", "", label),
+    element("dd", "", text)
   );
+  return wrapper;
+}
+
+function renderStudyCards(reading) {
+  studyCards.replaceChildren();
+
+  for (const entry of reading.entries) {
+    const article = element("article", "study-card");
+    const figure = element("figure", "study-card__figure");
+    const image = element("img", "study-card__image");
+    image.src = entry.card.artwork.src;
+    image.alt = entry.card.artwork.alt;
+    image.loading = "lazy";
+    image.decoding = "async";
+    if (entry.orientation === "reversed") image.classList.add("is-reversed");
+    figure.append(image);
+
+    const content = element("div", "study-card__content");
+    const heading = element("div", "study-card__heading");
+    const headingText = element("div");
+    headingText.append(
+      element("p", "step-label", `CARTA ${entry.position.number} · ${entry.position.label.toLocaleUpperCase("es")}`),
+      element("h3", "", `${entry.card.names.es} · ${entry.orientationLabel}`)
+    );
+    heading.append(
+      element("span", "study-card__number", entry.position.number),
+      headingText
+    );
+
+    const positionContext = element("p", "study-card__position");
+    positionContext.append(
+      element("strong", "", "Función en la cruz: "),
+      document.createTextNode(entry.position.description)
+    );
+
+    const canonicalText = entry.orientation === "upright"
+      ? entry.canonical.meaning
+      : `${entry.canonical.meaning} En esta posición se expresa como ${entry.mode}: ${entry.canonicalMode.text}`;
+    const practicalText = entry.orientation === "upright"
+      ? entry.canonical.opportunity
+      : entry.energetic.potential;
+    const details = element("dl", "study-card__details");
+    details.append(
+      detailRow("Significado canónico", canonicalText),
+      detailRow("Movimiento energético", entry.energetic.current),
+      detailRow("Posibilidad que abre", practicalText),
+      detailRow("Tensión que conviene observar", entry.energetic.tension)
+    );
+
+    content.append(heading, positionContext, details);
+    article.append(figure, content);
+    studyCards.append(article);
+  }
 }
 
 function renderPositions(targetId, positions) {
@@ -263,10 +335,28 @@ function renderReading(reading) {
   renderVector(reading.energetic);
   renderPositions("#energetic-positions", reading.energetic.positions);
   renderFocus(reading.energetic.focus);
+  renderStudyCards(reading);
+
+  personalInterpretation.value = "";
+  nhtInterpretation.hidden = true;
+  toggleInterpretationButton.setAttribute("aria-expanded", "false");
+  toggleInterpretationButton.querySelector("span:first-child").textContent = "Mostrar interpretación de NHT";
+  toggleInterpretationButton.querySelector("span:last-child").textContent = "↓";
 
   resultsSection.hidden = false;
   resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
 }
+
+toggleInterpretationButton.addEventListener("click", () => {
+  const willShow = nhtInterpretation.hidden;
+  nhtInterpretation.hidden = !willShow;
+  toggleInterpretationButton.setAttribute("aria-expanded", String(willShow));
+  toggleInterpretationButton.querySelector("span:first-child").textContent = willShow
+    ? "Ocultar interpretación de NHT"
+    : "Mostrar interpretación de NHT";
+  toggleInterpretationButton.querySelector("span:last-child").textContent = willShow ? "↑" : "↓";
+  if (willShow) nhtInterpretation.scrollIntoView({ behavior: "smooth", block: "start" });
+});
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -289,6 +379,9 @@ resetButton.addEventListener("click", () => {
   form.reset();
   questionInput.value = "";
   resultsSection.hidden = true;
+  nhtInterpretation.hidden = true;
+  personalInterpretation.value = "";
+  studyCards.replaceChildren();
   clearMessage();
   for (const fieldset of spreadGrid.querySelectorAll(".card-input")) {
     fieldset.dataset.filled = "false";

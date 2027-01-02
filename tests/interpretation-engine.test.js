@@ -47,6 +47,10 @@ test("the browser tab identifies the project as NHT Tarot", async () => {
   const html = await readFile(new URL("index.html", root), "utf8");
   assert.ok(html.includes("<title>NHT | Tarot</title>"));
   assert.ok(html.includes('class="card-preview__image"'));
+  assert.ok(html.includes('id="study-cards"'));
+  assert.ok(html.includes('id="personal-interpretation"'));
+  assert.ok(html.includes('id="toggle-interpretation"'));
+  assert.ok(html.includes('id="nht-interpretation" class="nht-interpretation" hidden'));
 });
 
 test("a complete physical spread produces both readings", () => {
@@ -63,6 +67,12 @@ test("a complete physical spread produces both readings", () => {
   assert.equal(reading.question, "¿Qué necesita atención?");
   assert.ok(Number.isFinite(reading.energetic.vector.activation));
   assert.ok(reading.canonical.title.includes("El Loco"));
+  assert.ok(reading.canonical.summary.includes("Respecto a «¿Qué necesita atención?»"));
+  assert.ok(reading.canonical.trajectory.includes("El Mago"));
+  assert.ok(reading.canonical.synthesis.includes("El Emperador"));
+  assert.ok(reading.energetic.trajectory.includes("La Sacerdotisa"));
+  assert.equal(reading.pattern.majorCount, 5);
+  assert.match(reading.pattern.summary, /arcanos mayores/i);
 });
 
 test("duplicate cards are rejected", () => {
