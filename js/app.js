@@ -1,4 +1,4 @@
-import { interpretSpread } from "./interpretation-engine.js";
+import { interpretSpread } from "./interpretation-engine.js?v=20270102-2";
 
 const form = document.querySelector("#spread-form");
 const spreadGrid = document.querySelector("#spread-grid");
